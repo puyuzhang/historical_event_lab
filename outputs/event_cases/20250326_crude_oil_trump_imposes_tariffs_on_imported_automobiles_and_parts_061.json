@@ -1,0 +1,88 @@
+{
+  "event_id": "20250326_crude_oil_trump_imposes_tariffs_on_imported_automobiles_and_parts_061",
+  "observation_id": "20250326_trump_imposes_tariffs_on_imported_automobiles_and_parts_061_crude_oil_02",
+  "event_instance_id": "20250326_trump_imposes_tariffs_on_imported_automobiles_and_parts_061",
+  "parent_event_id": "20250326_trump_imposes_tariffs_on_imported_automobiles_and_parts_061",
+  "asset_impact_id": "20250326_trump_imposes_tariffs_on_imported_automobiles_and_parts_061_crude_oil_02",
+  "event_importance_score": 0.795,
+  "source_reliability_score": 0.8,
+  "trigger_date_confidence": 0.65,
+  "mapping_confidence": 0.25,
+  "production_ready": false,
+  "market_scope": "A-share",
+  "event_theme": "trump_related_events",
+  "event_name": "Trump imposes tariffs on imported automobiles and parts",
+  "first_trigger": {
+    "date": "2025-03-26",
+    "title": "Adjusting imports of automobiles and automobile parts into the United States",
+    "source": "White House",
+    "url": "https://www.whitehouse.gov/presidential-actions/2025/03/adjusting-imports-of-automobiles-and-autombile-parts-into-the-united-states/",
+    "summary": "Trump imposed Section 232 tariffs on imported automobiles and auto parts.",
+    "confidence": 0.65,
+    "manual_check_required": true,
+    "additional_sources": [
+      {
+        "source": "White House",
+        "url": "https://www.whitehouse.gov/presidential-actions/2025/03/adjusting-imports-of-automobiles-and-autombile-parts-into-the-united-states/",
+        "title": "Adjusting imports of automobiles and automobile parts into the United States"
+      }
+    ]
+  },
+  "asset": {
+    "asset_id": "crude_oil",
+    "asset_name": "南方原油LOF",
+    "asset_region": "China",
+    "asset_market": "QDII-FOF-LOF",
+    "asset_code": "501018",
+    "exchange": "SH",
+    "data_source": "local_csv_or_akshare_or_eastmoney_or_manual_csv",
+    "proxy_reason": "用于观察全球原油事件对A股可交易原油相关资产的影响。重要 caveat: 南方原油LOF不是纯原油ETF，存在QDII/FOF/LOF结构、NAV滞后、折溢价以及海外市场交易时段差异，收益解释需谨慎。",
+    "asset_proxy_reason": "用于观察全球原油事件对A股可交易原油相关资产的影响。重要 caveat: 南方原油LOF不是纯原油ETF，存在QDII/FOF/LOF结构、NAV滞后、折溢价以及海外市场交易时段差异，收益解释需谨慎。"
+  },
+  "asset_impact": {
+    "asset_impact_id": "20250326_trump_imposes_tariffs_on_imported_automobiles_and_parts_061_crude_oil_02",
+    "parent_event_id": "20250326_trump_imposes_tariffs_on_imported_automobiles_and_parts_061",
+    "asset_id": "crude_oil",
+    "impact_summary": "Auto tariff shock mapped to oil-demand uncertainty.",
+    "mapping_confidence": 0.25
+  },
+  "signal": {
+    "direction": "uncertain",
+    "reasoning": "Auto tariffs can alter vehicle demand and fuel demand, but direction is unclear.",
+    "confidence": 0.25
+  },
+  "price_data": {
+    "frequency": "daily",
+    "source": "local_raw_prices:ASHARE_CRUDE_OIL_PROXY.csv",
+    "entry_rule": "first_china_trading_day_open_after_event",
+    "entry_date": "2025-03-27",
+    "entry_price": 1.239,
+    "price_check_required": false
+  },
+  "returns": {
+    "return_1d": 0.0,
+    "return_3d": 0.02502,
+    "return_5d": 0.000807,
+    "return_10d": -0.076675,
+    "return_20d": -0.05569,
+    "return_60d": -0.006457,
+    "return_120d": -0.03067,
+    "max_return_120d": 0.163035,
+    "max_drawdown_120d": -0.176266
+  },
+  "audit": {
+    "news_verified": true,
+    "price_verified": true,
+    "source_count": 1,
+    "source_quality": "official",
+    "selection_criteria": [
+      "tariffs",
+      "major_company_industry_policy",
+      "market_moving_official_statement"
+    ],
+    "merged_candidate_ids": [
+      "exp_trump_20250326_auto_tariffs"
+    ],
+    "notes": "Current-term Trump multi-asset candidate. | Proxy caveat: 用于观察全球原油事件对A股可交易原油相关资产的影响。重要 caveat: 南方原油LOF不是纯原油ETF，存在QDII/FOF/LOF结构、NAV滞后、折溢价以及海外市场交易时段差异，收益解释需谨慎。"
+  }
+}

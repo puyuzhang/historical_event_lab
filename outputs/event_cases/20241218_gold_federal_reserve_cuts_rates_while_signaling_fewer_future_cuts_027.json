@@ -1,0 +1,87 @@
+{
+  "event_id": "20241218_gold_federal_reserve_cuts_rates_while_signaling_fewer_future_cuts_027",
+  "observation_id": "20241218_federal_reserve_cuts_rates_while_signaling_fewer_future_cuts_027_gold_01",
+  "event_instance_id": "20241218_federal_reserve_cuts_rates_while_signaling_fewer_future_cuts_027",
+  "parent_event_id": "20241218_federal_reserve_cuts_rates_while_signaling_fewer_future_cuts_027",
+  "asset_impact_id": "20241218_federal_reserve_cuts_rates_while_signaling_fewer_future_cuts_027_gold_01",
+  "event_importance_score": 0.72,
+  "source_reliability_score": 0.8,
+  "trigger_date_confidence": 0.65,
+  "mapping_confidence": 0.3,
+  "production_ready": false,
+  "market_scope": "A-share",
+  "event_theme": "gold_related_events",
+  "event_name": "Federal Reserve cuts rates while signaling fewer future cuts",
+  "first_trigger": {
+    "date": "2024-12-18",
+    "title": "Federal Reserve issues FOMC statement",
+    "source": "Federal Reserve",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20241218a.htm",
+    "summary": "The Federal Reserve cut rates but markets focused on a less dovish forward path.",
+    "confidence": 0.65,
+    "manual_check_required": true,
+    "additional_sources": [
+      {
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20241218a.htm",
+        "title": "Federal Reserve issues FOMC statement"
+      }
+    ]
+  },
+  "asset": {
+    "asset_id": "gold",
+    "asset_name": "华安黄金ETF",
+    "asset_region": "China",
+    "asset_market": "A-share ETF",
+    "asset_code": "518880",
+    "exchange": "SH",
+    "data_source": "local_csv_or_akshare_or_eastmoney_or_manual_csv",
+    "proxy_reason": "用于观察全球黄金事件对A股黄金相关资产的影响",
+    "asset_proxy_reason": "用于观察全球黄金事件对A股黄金相关资产的影响"
+  },
+  "asset_impact": {
+    "asset_impact_id": "20241218_federal_reserve_cuts_rates_while_signaling_fewer_future_cuts_027_gold_01",
+    "parent_event_id": "20241218_federal_reserve_cuts_rates_while_signaling_fewer_future_cuts_027",
+    "asset_id": "gold",
+    "impact_summary": "The Federal Reserve cut rates but markets focused on a less dovish forward path.",
+    "mapping_confidence": 0.3
+  },
+  "signal": {
+    "direction": "uncertain",
+    "reasoning": "A rate cut supports gold, but a less dovish expected path can offset that support.",
+    "confidence": 0.3
+  },
+  "price_data": {
+    "frequency": "daily",
+    "source": "local_raw_prices:ASHARE_GOLD_PROXY.csv",
+    "entry_rule": "first_china_trading_day_open_after_event",
+    "entry_date": "2024-12-19",
+    "entry_price": 5.867,
+    "price_check_required": false
+  },
+  "returns": {
+    "return_1d": 0.004261,
+    "return_3d": 0.009204,
+    "return_5d": 0.012442,
+    "return_10d": 0.027612,
+    "return_20d": 0.046361,
+    "return_60d": 0.155616,
+    "return_120d": 0.2722,
+    "max_return_120d": 0.360491,
+    "max_drawdown_120d": -0.115259
+  },
+  "audit": {
+    "news_verified": true,
+    "price_verified": true,
+    "source_count": 1,
+    "source_quality": "official",
+    "selection_criteria": [
+      "monetary_policy",
+      "market_moving_official_statement"
+    ],
+    "merged_candidate_ids": [
+      "exp_gold_20241218_fed_hawkish_cut"
+    ],
+    "notes": "Expansion candidate; source URL should be manually reviewed before production use."
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "event_id": "20220331_crude_oil_us_announces_historic_180_million_barrel_spr_release_034",
+  "observation_id": "20220331_us_announces_historic_180_million_barrel_spr_release_034_crude_oil_01",
+  "event_instance_id": "20220331_us_announces_historic_180_million_barrel_spr_release_034",
+  "parent_event_id": "20220331_us_announces_historic_180_million_barrel_spr_release_034",
+  "asset_impact_id": "20220331_us_announces_historic_180_million_barrel_spr_release_034_crude_oil_01",
+  "event_importance_score": 0.81,
+  "source_reliability_score": 0.8,
+  "trigger_date_confidence": 0.65,
+  "mapping_confidence": 0.5,
+  "production_ready": false,
+  "market_scope": "A-share",
+  "event_theme": "crude_oil_related_events",
+  "event_name": "US announces historic 180 million barrel SPR release",
+  "first_trigger": {
+    "date": "2022-03-31",
+    "title": "History of SPR releases",
+    "source": "US Department of Energy",
+    "url": "https://www.energy.gov/fe/services/petroleum-reserves/strategic-petroleum-reserve/releasing-oil-spr",
+    "summary": "The United States announced a large Strategic Petroleum Reserve release to address supply disruption and gasoline prices.",
+    "confidence": 0.65,
+    "manual_check_required": true,
+    "additional_sources": [
+      {
+        "source": "US Department of Energy",
+        "url": "https://www.energy.gov/fe/services/petroleum-reserves/strategic-petroleum-reserve/releasing-oil-spr",
+        "title": "History of SPR releases"
+      }
+    ]
+  },
+  "asset": {
+    "asset_id": "crude_oil",
+    "asset_name": "南方原油LOF",
+    "asset_region": "China",
+    "asset_market": "QDII-FOF-LOF",
+    "asset_code": "501018",
+    "exchange": "SH",
+    "data_source": "local_csv_or_akshare_or_eastmoney_or_manual_csv",
+    "proxy_reason": "用于观察全球原油事件对A股可交易原油相关资产的影响。重要 caveat: 南方原油LOF不是纯原油ETF，存在QDII/FOF/LOF结构、NAV滞后、折溢价以及海外市场交易时段差异，收益解释需谨慎。",
+    "asset_proxy_reason": "用于观察全球原油事件对A股可交易原油相关资产的影响。重要 caveat: 南方原油LOF不是纯原油ETF，存在QDII/FOF/LOF结构、NAV滞后、折溢价以及海外市场交易时段差异，收益解释需谨慎。"
+  },
+  "asset_impact": {
+    "asset_impact_id": "20220331_us_announces_historic_180_million_barrel_spr_release_034_crude_oil_01",
+    "parent_event_id": "20220331_us_announces_historic_180_million_barrel_spr_release_034",
+    "asset_id": "crude_oil",
+    "impact_summary": "The United States announced a large Strategic Petroleum Reserve release to address supply disruption and gasoline prices.",
+    "mapping_confidence": 0.5
+  },
+  "signal": {
+    "direction": "bearish",
+    "reasoning": "Large emergency stock releases can increase available supply and pressure crude prices.",
+    "confidence": 0.5
+  },
+  "price_data": {
+    "frequency": "daily",
+    "source": "local_raw_prices:ASHARE_CRUDE_OIL_PROXY.csv",
+    "entry_rule": "first_china_trading_day_open_after_event",
+    "entry_date": "2022-04-01",
+    "entry_price": 1.167,
+    "price_check_required": false
+  },
+  "returns": {
+    "return_1d": 0.041131,
+    "return_3d": 0.006855,
+    "return_5d": 0.01371,
+    "return_10d": 0.077978,
+    "return_20d": 0.131105,
+    "return_60d": 0.150814,
+    "return_120d": -0.006855,
+    "max_return_120d": 0.266495,
+    "max_drawdown_120d": -0.215832
+  },
+  "audit": {
+    "news_verified": true,
+    "price_verified": true,
+    "source_count": 1,
+    "source_quality": "official",
+    "selection_criteria": [
+      "supply",
+      "war_geopolitics",
+      "market_moving_official_statement"
+    ],
+    "merged_candidate_ids": [
+      "exp_oil_20220331_spr_180m_release"
+    ],
+    "notes": "Expansion candidate. 501018 is only an A-share proxy, not direct crude exposure. | Proxy caveat: 用于观察全球原油事件对A股可交易原油相关资产的影响。重要 caveat: 南方原油LOF不是纯原油ETF，存在QDII/FOF/LOF结构、NAV滞后、折溢价以及海外市场交易时段差异，收益解释需谨慎。"
+  }
+}

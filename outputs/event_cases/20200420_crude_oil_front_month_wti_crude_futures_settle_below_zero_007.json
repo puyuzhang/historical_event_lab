@@ -1,0 +1,88 @@
+{
+  "event_id": "20200420_crude_oil_front_month_wti_crude_futures_settle_below_zero_007",
+  "observation_id": "20200420_front_month_wti_crude_futures_settle_below_zero_007_crude_oil_01",
+  "event_instance_id": "20200420_front_month_wti_crude_futures_settle_below_zero_007",
+  "parent_event_id": "20200420_front_month_wti_crude_futures_settle_below_zero_007",
+  "asset_impact_id": "20200420_front_month_wti_crude_futures_settle_below_zero_007_crude_oil_01",
+  "event_importance_score": 0.93,
+  "source_reliability_score": 0.95,
+  "trigger_date_confidence": 0.75,
+  "mapping_confidence": 0.7,
+  "production_ready": false,
+  "market_scope": "A-share",
+  "event_theme": "crude_oil_related_events",
+  "event_name": "Front-month WTI crude futures settle below zero",
+  "first_trigger": {
+    "date": "2020-04-20",
+    "title": "The April 20, 2020 collapse in WTI crude oil futures",
+    "source": "US Energy Information Administration",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=46336",
+    "summary": "The May 2020 WTI futures contract settled at a negative price amid storage and demand stress.",
+    "confidence": 0.75,
+    "manual_check_required": true,
+    "additional_sources": [
+      {
+        "source": "US Energy Information Administration",
+        "url": "https://www.eia.gov/todayinenergy/detail.php?id=46336",
+        "title": "The April 20, 2020 collapse in WTI crude oil futures"
+      }
+    ]
+  },
+  "asset": {
+    "asset_id": "crude_oil",
+    "asset_name": "南方原油LOF",
+    "asset_region": "China",
+    "asset_market": "QDII-FOF-LOF",
+    "asset_code": "501018",
+    "exchange": "SH",
+    "data_source": "local_csv_or_akshare_or_eastmoney_or_manual_csv",
+    "proxy_reason": "用于观察全球原油事件对A股可交易原油相关资产的影响。重要 caveat: 南方原油LOF不是纯原油ETF，存在QDII/FOF/LOF结构、NAV滞后、折溢价以及海外市场交易时段差异，收益解释需谨慎。",
+    "asset_proxy_reason": "用于观察全球原油事件对A股可交易原油相关资产的影响。重要 caveat: 南方原油LOF不是纯原油ETF，存在QDII/FOF/LOF结构、NAV滞后、折溢价以及海外市场交易时段差异，收益解释需谨慎。"
+  },
+  "asset_impact": {
+    "asset_impact_id": "20200420_front_month_wti_crude_futures_settle_below_zero_007_crude_oil_01",
+    "parent_event_id": "20200420_front_month_wti_crude_futures_settle_below_zero_007",
+    "asset_id": "crude_oil",
+    "impact_summary": "The May 2020 WTI futures contract settled at a negative price amid storage and demand stress.",
+    "mapping_confidence": 0.7
+  },
+  "signal": {
+    "direction": "bearish",
+    "reasoning": "Negative front-month futures reflected severe demand/storage stress and an abnormal price event.",
+    "confidence": 0.7
+  },
+  "price_data": {
+    "frequency": "daily",
+    "source": "local_raw_prices:ASHARE_CRUDE_OIL_PROXY.csv",
+    "entry_rule": "first_china_trading_day_open_after_event",
+    "entry_date": "2020-04-21",
+    "entry_price": 0.782,
+    "price_check_required": false
+  },
+  "returns": {
+    "return_1d": -0.031969,
+    "return_3d": -0.042199,
+    "return_5d": -0.106138,
+    "return_10d": -0.147059,
+    "return_20d": -0.199488,
+    "return_60d": -0.212276,
+    "return_120d": -0.30179,
+    "max_return_120d": 0.003836,
+    "max_drawdown_120d": -0.304459
+  },
+  "audit": {
+    "news_verified": true,
+    "price_verified": true,
+    "source_count": 2,
+    "source_quality": "official_plus_financial_news",
+    "selection_criteria": [
+      "demand",
+      "supply_storage",
+      "abnormal_price_movement"
+    ],
+    "merged_candidate_ids": [
+      "raw_oil_20200420_negative_wti"
+    ],
+    "notes": "Collected as an extreme crude-oil market structure event. | Proxy caveat: 用于观察全球原油事件对A股可交易原油相关资产的影响。重要 caveat: 南方原油LOF不是纯原油ETF，存在QDII/FOF/LOF结构、NAV滞后、折溢价以及海外市场交易时段差异，收益解释需谨慎。"
+  }
+}

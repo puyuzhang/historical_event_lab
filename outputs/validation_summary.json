@@ -1,0 +1,19 @@
+{
+  "knowledge_base_rows": 83,
+  "return_audit_rows": 83,
+  "manual_review_queue_rows": 83,
+  "signal_summary_rows": 16,
+  "unique_parent_event_count": 70,
+  "unique_observation_id_count": 83,
+  "observation_id_unique": true,
+  "observation_id_equals_asset_impact_id": true,
+  "has_us_etf_in_main_output": false,
+  "main_asset_codes": [
+    "501018",
+    "512480",
+    "518880"
+  ],
+  "price_verified_count": 83,
+  "manual_check_required_count": 83,
+  "production_ready_count": 0
+}

@@ -1,0 +1,87 @@
+{
+  "event_id": "20240602_crude_oil_opec_extends_collective_crude_production_cuts_into_2025_041",
+  "observation_id": "20240602_opec_extends_collective_crude_production_cuts_into_2025_041_crude_oil_01",
+  "event_instance_id": "20240602_opec_extends_collective_crude_production_cuts_into_2025_041",
+  "parent_event_id": "20240602_opec_extends_collective_crude_production_cuts_into_2025_041",
+  "asset_impact_id": "20240602_opec_extends_collective_crude_production_cuts_into_2025_041_crude_oil_01",
+  "event_importance_score": 0.735,
+  "source_reliability_score": 0.65,
+  "trigger_date_confidence": 0.6,
+  "mapping_confidence": 0.45,
+  "production_ready": false,
+  "market_scope": "A-share",
+  "event_theme": "crude_oil_related_events",
+  "event_name": "OPEC+ extends collective crude production cuts into 2025",
+  "first_trigger": {
+    "date": "2024-06-02",
+    "title": "Oil alliance OPEC+ extends collective crude production cuts into 2025",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2024/06/02/opec-oil-alliance-sets-crude-production-quotas-for-2025.html",
+    "summary": "OPEC+ extended supply-management commitments and voluntary cuts into 2025.",
+    "confidence": 0.6,
+    "manual_check_required": true,
+    "additional_sources": [
+      {
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2024/06/02/opec-oil-alliance-sets-crude-production-quotas-for-2025.html",
+        "title": "Oil alliance OPEC+ extends collective crude production cuts into 2025"
+      }
+    ]
+  },
+  "asset": {
+    "asset_id": "crude_oil",
+    "asset_name": "南方原油LOF",
+    "asset_region": "China",
+    "asset_market": "QDII-FOF-LOF",
+    "asset_code": "501018",
+    "exchange": "SH",
+    "data_source": "local_csv_or_akshare_or_eastmoney_or_manual_csv",
+    "proxy_reason": "用于观察全球原油事件对A股可交易原油相关资产的影响。重要 caveat: 南方原油LOF不是纯原油ETF，存在QDII/FOF/LOF结构、NAV滞后、折溢价以及海外市场交易时段差异，收益解释需谨慎。",
+    "asset_proxy_reason": "用于观察全球原油事件对A股可交易原油相关资产的影响。重要 caveat: 南方原油LOF不是纯原油ETF，存在QDII/FOF/LOF结构、NAV滞后、折溢价以及海外市场交易时段差异，收益解释需谨慎。"
+  },
+  "asset_impact": {
+    "asset_impact_id": "20240602_opec_extends_collective_crude_production_cuts_into_2025_041_crude_oil_01",
+    "parent_event_id": "20240602_opec_extends_collective_crude_production_cuts_into_2025_041",
+    "asset_id": "crude_oil",
+    "impact_summary": "OPEC+ extended supply-management commitments and voluntary cuts into 2025.",
+    "mapping_confidence": 0.45
+  },
+  "signal": {
+    "direction": "bullish",
+    "reasoning": "Extended production cuts can support crude prices through tighter expected supply.",
+    "confidence": 0.45
+  },
+  "price_data": {
+    "frequency": "daily",
+    "source": "local_raw_prices:ASHARE_CRUDE_OIL_PROXY.csv",
+    "entry_rule": "first_china_trading_day_open_after_event",
+    "entry_date": "2024-06-03",
+    "entry_price": 1.273,
+    "price_check_required": false
+  },
+  "returns": {
+    "return_1d": -0.026709,
+    "return_3d": -0.023566,
+    "return_5d": -0.009427,
+    "return_10d": 0.00707,
+    "return_20d": 0.054203,
+    "return_60d": 0.007855,
+    "return_120d": -0.056559,
+    "max_return_120d": 0.059701,
+    "max_drawdown_120d": -0.137139
+  },
+  "audit": {
+    "news_verified": true,
+    "price_verified": true,
+    "source_count": 1,
+    "source_quality": "financial_news",
+    "selection_criteria": [
+      "supply",
+      "market_moving_financial_news"
+    ],
+    "merged_candidate_ids": [
+      "exp_oil_20240602_opec_extends_2025"
+    ],
+    "notes": "Expansion candidate. 501018 is only an A-share proxy, not direct crude exposure. | Proxy caveat: 用于观察全球原油事件对A股可交易原油相关资产的影响。重要 caveat: 南方原油LOF不是纯原油ETF，存在QDII/FOF/LOF结构、NAV滞后、折溢价以及海外市场交易时段差异，收益解释需谨慎。"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "created_at": "2026-06-03T17:57:32.901083+00:00",
+  "market_scope": "A-share",
+  "audit_count": 3,
+  "audits": [
+    {
+      "asset_id": "gold",
+      "asset_code": "518880",
+      "asset_name": "华安黄金ETF",
+      "exchange": "SH",
+      "file_path": "D:\\EventAgent\\historical_event_lab\\data\\raw_prices\\ASHARE_GOLD_PROXY.csv",
+      "first_date": "2020-01-02",
+      "last_date": "2026-06-03",
+      "row_count": 1553,
+      "duplicate_date_count": 0,
+      "missing_open_count": 0,
+      "missing_close_count": 0,
+      "missing_high_low_count": 0,
+      "missing_volume_count": 0,
+      "suspected_price_anomalies": {
+        "count": 0,
+        "blocking_count": 0,
+        "items": []
+      },
+      "data_source": "eastmoney:push2his",
+      "audit_passed": true
+    },
+    {
+      "asset_id": "crude_oil",
+      "asset_code": "501018",
+      "asset_name": "南方原油LOF",
+      "exchange": "SH",
+      "file_path": "D:\\EventAgent\\historical_event_lab\\data\\raw_prices\\ASHARE_CRUDE_OIL_PROXY.csv",
+      "first_date": "2020-01-02",
+      "last_date": "2026-06-03",
+      "row_count": 1551,
+      "duplicate_date_count": 0,
+      "missing_open_count": 0,
+      "missing_close_count": 0,
+      "missing_high_low_count": 0,
+      "missing_volume_count": 0,
+      "suspected_price_anomalies": {
+        "count": 0,
+        "blocking_count": 0,
+        "items": []
+      },
+      "data_source": "eastmoney:push2his",
+      "audit_passed": true
+    },
+    {
+      "asset_id": "semiconductor",
+      "asset_code": "512480",
+      "asset_name": "国联安半导体ETF",
+      "exchange": "SH",
+      "file_path": "D:\\EventAgent\\historical_event_lab\\data\\raw_prices\\ASHARE_SEMICONDUCTOR_PROXY.csv",
+      "first_date": "2020-01-02",
+      "last_date": "2026-06-03",
+      "row_count": 1552,
+      "duplicate_date_count": 0,
+      "missing_open_count": 0,
+      "missing_close_count": 0,
+      "missing_high_low_count": 0,
+      "missing_volume_count": 0,
+      "suspected_price_anomalies": {
+        "count": 1,
+        "blocking_count": 0,
+        "items": [
+          {
+            "date": "2021-03-29",
+            "type": "large_close_to_close_move_gt_30pct",
+            "return": -0.489043,
+            "blocking": false
+          }
+        ]
+      },
+      "data_source": "eastmoney:push2his",
+      "audit_passed": true
+    }
+  ]
+}

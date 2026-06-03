@@ -1,0 +1,290 @@
+{
+  "run_time": "2026-06-03T17:57:32.276591+00:00",
+  "market_scope": "A-share",
+  "candidate_count": 73,
+  "deduped_count": 70,
+  "final_asset_impact_observation_count": 83,
+  "total_events": 83,
+  "total_events_detected": 73,
+  "total_candidates_raw": 73,
+  "total_candidates_deduped": 70,
+  "total_events_exported": 83,
+  "coverage_note": "Curated MVP coverage only; this run does not claim complete historical coverage.",
+  "candidate_files_loaded": [
+    "D:\\EventAgent\\historical_event_lab\\config\\event_candidates.json",
+    "D:\\EventAgent\\historical_event_lab\\config\\event_candidates_expansion.json"
+  ],
+  "event_counts_by_category": {
+    "gold_related_events": 16,
+    "crude_oil_related_events": 17,
+    "semiconductor_related_events": 16,
+    "trump_related_events": 21
+  },
+  "asset_impact_observation_counts_by_category": {
+    "gold_related_events": 16,
+    "crude_oil_related_events": 17,
+    "semiconductor_related_events": 16,
+    "trump_related_events": 34
+  },
+  "verified_source_count": 70,
+  "successful_price_data_count": 83,
+  "calculated_returns_count": 83,
+  "events_with_valid_price": 83,
+  "events_with_valid_returns": 83,
+  "events_with_valid_ashare_returns": 83,
+  "events_with_us_benchmark_data": 0,
+  "number_events_that_still_only_have_us_benchmark_data": 0,
+  "events_missing_price": 0,
+  "missing_news_count": 0,
+  "missing_price_count": 0,
+  "fallback_price_count": 0,
+  "selected_ashare_proxies": {
+    "gold": {
+      "asset_name": "华安黄金ETF",
+      "asset_region": "China",
+      "asset_market": "A-share ETF",
+      "asset_code": "518880",
+      "exchange": "SH",
+      "data_source": "local_csv_or_akshare_or_eastmoney_or_manual_csv",
+      "local_csv_name": "ASHARE_GOLD_PROXY.csv",
+      "proxy_reason": "用于观察全球黄金事件对A股黄金相关资产的影响",
+      "code_confirmed": true
+    },
+    "crude_oil": {
+      "asset_name": "南方原油LOF",
+      "asset_region": "China",
+      "asset_market": "QDII-FOF-LOF",
+      "asset_code": "501018",
+      "exchange": "SH",
+      "data_source": "local_csv_or_akshare_or_eastmoney_or_manual_csv",
+      "local_csv_name": "ASHARE_CRUDE_OIL_PROXY.csv",
+      "proxy_reason": "用于观察全球原油事件对A股可交易原油相关资产的影响。重要 caveat: 南方原油LOF不是纯原油ETF，存在QDII/FOF/LOF结构、NAV滞后、折溢价以及海外市场交易时段差异，收益解释需谨慎。",
+      "code_confirmed": true
+    },
+    "semiconductor": {
+      "asset_name": "国联安半导体ETF",
+      "asset_region": "China",
+      "asset_market": "A-share ETF",
+      "asset_code": "512480",
+      "exchange": "SH",
+      "data_source": "local_csv_or_akshare_or_eastmoney_or_manual_csv",
+      "local_csv_name": "ASHARE_SEMICONDUCTOR_PROXY.csv",
+      "proxy_reason": "用于观察全球半导体事件对A股半导体板块的影响",
+      "code_confirmed": true
+    }
+  },
+  "ashare_proxy_price_file_status": [
+    {
+      "asset_id": "gold",
+      "asset_code": "518880",
+      "exchange": "SH",
+      "path": "D:\\EventAgent\\historical_event_lab\\data\\raw_prices\\ASHARE_GOLD_PROXY.csv",
+      "rows": 1553,
+      "first_date": "2020-01-02",
+      "last_date": "2026-06-03",
+      "source": "local_csv_existing",
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "asset_id": "crude_oil",
+      "asset_code": "501018",
+      "exchange": "SH",
+      "path": "D:\\EventAgent\\historical_event_lab\\data\\raw_prices\\ASHARE_CRUDE_OIL_PROXY.csv",
+      "rows": 1551,
+      "first_date": "2020-01-02",
+      "last_date": "2026-06-03",
+      "source": "local_csv_existing",
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "asset_id": "semiconductor",
+      "asset_code": "512480",
+      "exchange": "SH",
+      "path": "D:\\EventAgent\\historical_event_lab\\data\\raw_prices\\ASHARE_SEMICONDUCTOR_PROXY.csv",
+      "rows": 1552,
+      "first_date": "2020-01-02",
+      "last_date": "2026-06-03",
+      "source": "local_csv_existing",
+      "warnings": [],
+      "errors": []
+    }
+  ],
+  "ashare_proxy_price_status": {
+    "gold": {
+      "asset_code": "518880",
+      "exchange": "SH",
+      "valid_price_data": true,
+      "events_observed": 23,
+      "events_with_entry_price": 23,
+      "events_with_returns": 23,
+      "sources_used": [
+        "local_raw_prices:ASHARE_GOLD_PROXY.csv"
+      ],
+      "issues": [
+        "Insufficient future bars for return_60d.",
+        "Insufficient future bars for return_120d.",
+        "Insufficient future bars for max_return_120d and max_drawdown_120d."
+      ]
+    },
+    "crude_oil": {
+      "asset_code": "501018",
+      "exchange": "SH",
+      "valid_price_data": true,
+      "events_observed": 28,
+      "events_with_entry_price": 28,
+      "events_with_returns": 28,
+      "sources_used": [
+        "local_raw_prices:ASHARE_CRUDE_OIL_PROXY.csv"
+      ],
+      "issues": [
+        "Insufficient future bars for return_60d.",
+        "Insufficient future bars for return_120d.",
+        "Insufficient future bars for max_return_120d and max_drawdown_120d."
+      ]
+    },
+    "semiconductor": {
+      "asset_code": "512480",
+      "exchange": "SH",
+      "valid_price_data": true,
+      "events_observed": 32,
+      "events_with_entry_price": 32,
+      "events_with_returns": 32,
+      "sources_used": [
+        "local_raw_prices:ASHARE_SEMICONDUCTOR_PROXY.csv"
+      ],
+      "issues": [
+        "Insufficient future bars for return_60d.",
+        "Insufficient future bars for return_120d.",
+        "Insufficient future bars for max_return_120d and max_drawdown_120d."
+      ]
+    }
+  },
+  "us_benchmark_misuse_warnings": [],
+  "failed_events": [],
+  "events_with_incomplete_return_windows": [
+    {
+      "event_id": "20260323_gold_trump_says_iran_talks_are_underway_reducing_immediate_conflict_f_005",
+      "issue": "insufficient_future_price_bars_for_some_return_windows",
+      "details": [
+        "Insufficient future bars for return_60d.",
+        "Insufficient future bars for return_120d.",
+        "Insufficient future bars for max_return_120d and max_drawdown_120d."
+      ]
+    },
+    {
+      "event_id": "20260323_crude_oil_trump_says_iran_talks_are_underway_crude_oil_falls_on_lower_conf_009",
+      "issue": "insufficient_future_price_bars_for_some_return_windows",
+      "details": [
+        "Insufficient future bars for return_60d.",
+        "Insufficient future bars for return_120d.",
+        "Insufficient future bars for max_return_120d and max_drawdown_120d."
+      ]
+    },
+    {
+      "event_id": "20260323_semiconductor_trump_says_iran_talks_are_underway_stocks_rally_on_lower_conflic_018",
+      "issue": "insufficient_future_price_bars_for_some_return_windows",
+      "details": [
+        "Insufficient future bars for return_60d.",
+        "Insufficient future bars for return_120d.",
+        "Insufficient future bars for max_return_120d and max_drawdown_120d."
+      ]
+    },
+    {
+      "event_id": "20260319_semiconductor_trump_announces_us_japan_alliance_economic_security_initiatives_068",
+      "issue": "insufficient_future_price_bars_for_some_return_windows",
+      "details": [
+        "Insufficient future bars for return_60d.",
+        "Insufficient future bars for return_120d.",
+        "Insufficient future bars for max_return_120d and max_drawdown_120d."
+      ]
+    },
+    {
+      "event_id": "20260319_crude_oil_trump_announces_us_japan_alliance_economic_security_initiatives_068",
+      "issue": "insufficient_future_price_bars_for_some_return_windows",
+      "details": [
+        "Insufficient future bars for return_60d.",
+        "Insufficient future bars for return_120d.",
+        "Insufficient future bars for max_return_120d and max_drawdown_120d."
+      ]
+    },
+    {
+      "event_id": "20260402_gold_trump_strengthens_tariffs_on_steel_aluminum_and_copper_imports_069",
+      "issue": "insufficient_future_price_bars_for_some_return_windows",
+      "details": [
+        "Insufficient future bars for return_60d.",
+        "Insufficient future bars for return_120d.",
+        "Insufficient future bars for max_return_120d and max_drawdown_120d."
+      ]
+    },
+    {
+      "event_id": "20260402_semiconductor_trump_strengthens_tariffs_on_steel_aluminum_and_copper_imports_069",
+      "issue": "insufficient_future_price_bars_for_some_return_windows",
+      "details": [
+        "Insufficient future bars for return_60d.",
+        "Insufficient future bars for return_120d.",
+        "Insufficient future bars for max_return_120d and max_drawdown_120d."
+      ]
+    },
+    {
+      "event_id": "20260415_crude_oil_trump_issues_dpa_determination_for_large_scale_energy_infrastruc_070",
+      "issue": "insufficient_future_price_bars_for_some_return_windows",
+      "details": [
+        "Insufficient future bars for return_60d.",
+        "Insufficient future bars for return_120d.",
+        "Insufficient future bars for max_return_120d and max_drawdown_120d."
+      ]
+    }
+  ],
+  "duplicate_candidates": [
+    {
+      "dedupe_key": "2025-04-02|policy_multi_asset|reciprocal_tariffs",
+      "kept_candidate_id": "raw_trump_20250402_reciprocal_tariffs",
+      "merged_candidate_id": "raw_trump_dup_20250402_reciprocal_tariffs",
+      "merged_event_name": "Trump announces reciprocal tariff policy"
+    },
+    {
+      "dedupe_key": "2025-03-03|semiconductor|tsmc_100_billion_dollar_investment",
+      "kept_candidate_id": "exp_semi_20250303_tsmc_trump_investment",
+      "merged_candidate_id": "exp_trump_20250303_tsmc_investment",
+      "merged_event_name": "Trump announces TSMC 100 billion dollar US investment"
+    },
+    {
+      "dedupe_key": "2025-08-29|semiconductor|bis_closes_export_control_loophole_forei",
+      "kept_candidate_id": "exp_semi_20250829_bis_fab_loophole",
+      "merged_candidate_id": "exp_trump_20250829_bis_fab_loophole",
+      "merged_event_name": "BIS closes export-control loophole for foreign-owned semiconductor fabs in China"
+    }
+  ],
+  "warnings": [
+    "Deduplicated 3 duplicate candidate(s)."
+  ],
+  "known_limitations": [
+    "Coverage is curated MVP coverage, not a complete history of all market-moving events.",
+    "Every event still has manual_check_required=true so a human can review source date, source URL, and asset mapping.",
+    "Some recent events have null longer-horizon windows because the required future China trading days are not available yet.",
+    "No US-listed benchmark ETF data was used for the A-share main output."
+  ],
+  "fix_suggestions": [
+    "Confirm the A-share proxy asset_code and exchange values in historical_event_lab/config/ashare_assets.json.",
+    "Place audited A-share daily OHLCV CSV files under historical_event_lab/data/raw_prices/ using names like ASHARE_GOLD_PROXY.csv, ASHARE_CRUDE_OIL_PROXY.csv, and ASHARE_SEMICONDUCTOR_PROXY.csv.",
+    "CSV files should include date/open/high/low/close/volume columns; Chinese AKShare-style columns 日期/开盘/最高/最低/收盘/成交量 are also accepted.",
+    "Alternatively install akshare in the Python environment and run with network access enabled for mainland-market daily bars."
+  ],
+  "data_sources_used": [
+    "curated_event_candidates",
+    "local_raw_prices"
+  ],
+  "audit_outputs": {
+    "price_data_audit_report_csv": "D:\\EventAgent\\historical_event_lab\\outputs\\price_data_audit_report.csv",
+    "price_data_audit_report_json": "D:\\EventAgent\\historical_event_lab\\outputs\\price_data_audit_report.json",
+    "return_calculation_audit_csv": "D:\\EventAgent\\historical_event_lab\\outputs\\return_calculation_audit.csv",
+    "signal_performance_summary_csv": "D:\\EventAgent\\historical_event_lab\\outputs\\signal_performance_summary.csv",
+    "signal_performance_summary_json": "D:\\EventAgent\\historical_event_lab\\outputs\\signal_performance_summary.json",
+    "manual_review_queue_csv": "D:\\EventAgent\\historical_event_lab\\outputs\\manual_review_queue.csv",
+    "manual_review_queue_count": "83"
+  },
+  "manual_review_queue_count": 83,
+  "production_ready_count": 0
+}

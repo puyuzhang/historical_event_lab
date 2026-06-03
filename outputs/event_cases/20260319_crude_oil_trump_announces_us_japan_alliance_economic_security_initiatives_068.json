@@ -1,0 +1,88 @@
+{
+  "event_id": "20260319_crude_oil_trump_announces_us_japan_alliance_economic_security_initiatives_068",
+  "observation_id": "20260319_trump_announces_us_japan_alliance_economic_security_initiatives_068_crude_oil_02",
+  "event_instance_id": "20260319_trump_announces_us_japan_alliance_economic_security_initiatives_068",
+  "parent_event_id": "20260319_trump_announces_us_japan_alliance_economic_security_initiatives_068",
+  "asset_impact_id": "20260319_trump_announces_us_japan_alliance_economic_security_initiatives_068_crude_oil_02",
+  "event_importance_score": 0.785,
+  "source_reliability_score": 0.8,
+  "trigger_date_confidence": 0.55,
+  "mapping_confidence": 0.25,
+  "production_ready": false,
+  "market_scope": "A-share",
+  "event_theme": "trump_related_events",
+  "event_name": "Trump announces US-Japan alliance economic-security initiatives",
+  "first_trigger": {
+    "date": "2026-03-19",
+    "title": "Trump strengthens US-Japan alliance for the benefit of all Americans",
+    "source": "White House",
+    "url": "https://www.whitehouse.gov/fact-sheets/2026/03/fact-sheet-president-donald-j-trump-strengthens-u-s-japan-alliance-for-the-benefit-of-all-americans/",
+    "summary": "Trump and Japan announced initiatives linked to economic security, energy, and investment.",
+    "confidence": 0.55,
+    "manual_check_required": true,
+    "additional_sources": [
+      {
+        "source": "White House",
+        "url": "https://www.whitehouse.gov/fact-sheets/2026/03/fact-sheet-president-donald-j-trump-strengthens-u-s-japan-alliance-for-the-benefit-of-all-americans/",
+        "title": "Trump strengthens US-Japan alliance for the benefit of all Americans"
+      }
+    ]
+  },
+  "asset": {
+    "asset_id": "crude_oil",
+    "asset_name": "南方原油LOF",
+    "asset_region": "China",
+    "asset_market": "QDII-FOF-LOF",
+    "asset_code": "501018",
+    "exchange": "SH",
+    "data_source": "local_csv_or_akshare_or_eastmoney_or_manual_csv",
+    "proxy_reason": "用于观察全球原油事件对A股可交易原油相关资产的影响。重要 caveat: 南方原油LOF不是纯原油ETF，存在QDII/FOF/LOF结构、NAV滞后、折溢价以及海外市场交易时段差异，收益解释需谨慎。",
+    "asset_proxy_reason": "用于观察全球原油事件对A股可交易原油相关资产的影响。重要 caveat: 南方原油LOF不是纯原油ETF，存在QDII/FOF/LOF结构、NAV滞后、折溢价以及海外市场交易时段差异，收益解释需谨慎。"
+  },
+  "asset_impact": {
+    "asset_impact_id": "20260319_trump_announces_us_japan_alliance_economic_security_initiatives_068_crude_oil_02",
+    "parent_event_id": "20260319_trump_announces_us_japan_alliance_economic_security_initiatives_068",
+    "asset_id": "crude_oil",
+    "impact_summary": "Energy-investment component mapped to oil proxy.",
+    "mapping_confidence": 0.25
+  },
+  "signal": {
+    "direction": "bullish",
+    "reasoning": "Energy investment references can support demand/infrastructure expectations.",
+    "confidence": 0.25
+  },
+  "price_data": {
+    "frequency": "daily",
+    "source": "local_raw_prices:ASHARE_CRUDE_OIL_PROXY.csv",
+    "entry_rule": "first_china_trading_day_open_after_event",
+    "entry_date": "2026-03-20",
+    "entry_price": 2.088,
+    "price_check_required": true
+  },
+  "returns": {
+    "return_1d": 0.225096,
+    "return_3d": 0.159483,
+    "return_5d": 0.166188,
+    "return_10d": 0.237548,
+    "return_20d": -0.039751,
+    "return_60d": null,
+    "return_120d": null,
+    "max_return_120d": null,
+    "max_drawdown_120d": null
+  },
+  "audit": {
+    "news_verified": true,
+    "price_verified": true,
+    "source_count": 1,
+    "source_quality": "official",
+    "selection_criteria": [
+      "major_company_industry_policy",
+      "demand",
+      "market_moving_official_statement"
+    ],
+    "merged_candidate_ids": [
+      "exp_trump_20260319_us_japan_alliance"
+    ],
+    "notes": "Current-term Trump multi-asset candidate; some return windows may be unavailable because it is recent. | Proxy caveat: 用于观察全球原油事件对A股可交易原油相关资产的影响。重要 caveat: 南方原油LOF不是纯原油ETF，存在QDII/FOF/LOF结构、NAV滞后、折溢价以及海外市场交易时段差异，收益解释需谨慎。 | Insufficient future bars for return_60d. | Insufficient future bars for return_120d. | Insufficient future bars for max_return_120d and max_drawdown_120d."
+  }
+}

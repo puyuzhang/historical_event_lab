@@ -1,0 +1,88 @@
+{
+  "event_id": "20250306_semiconductor_trump_adjusts_canada_and_mexico_tariffs_to_reduce_auto_industry__060",
+  "observation_id": "20250306_trump_adjusts_canada_and_mexico_tariffs_to_reduce_auto_industry_disrupti_060_semiconductor_02",
+  "event_instance_id": "20250306_trump_adjusts_canada_and_mexico_tariffs_to_reduce_auto_industry_disrupti_060",
+  "parent_event_id": "20250306_trump_adjusts_canada_and_mexico_tariffs_to_reduce_auto_industry_disrupti_060",
+  "asset_impact_id": "20250306_trump_adjusts_canada_and_mexico_tariffs_to_reduce_auto_industry_disrupti_060_semiconductor_02",
+  "event_importance_score": 0.64,
+  "source_reliability_score": 0.8,
+  "trigger_date_confidence": 0.65,
+  "mapping_confidence": 0.25,
+  "production_ready": false,
+  "market_scope": "A-share",
+  "event_theme": "trump_related_events",
+  "event_name": "Trump adjusts Canada and Mexico tariffs to reduce auto-industry disruption",
+  "first_trigger": {
+    "date": "2025-03-06",
+    "title": "Trump adjusts tariffs on Canada and Mexico to minimize disruption to the automotive industry",
+    "source": "White House",
+    "url": "https://www.whitehouse.gov/fact-sheets/2025/03/fact-sheet-president-donald-j-trump-adjusts-tariffs-on-canada-and-mexico-to-minimize-disruption-to-the-automotive-industry/",
+    "summary": "The White House announced adjustments to tariffs on Canada and Mexico linked to automotive supply chains and energy products.",
+    "confidence": 0.65,
+    "manual_check_required": true,
+    "additional_sources": [
+      {
+        "source": "White House",
+        "url": "https://www.whitehouse.gov/fact-sheets/2025/03/fact-sheet-president-donald-j-trump-adjusts-tariffs-on-canada-and-mexico-to-minimize-disruption-to-the-automotive-industry/",
+        "title": "Trump adjusts tariffs on Canada and Mexico to minimize disruption to the automotive industry"
+      }
+    ]
+  },
+  "asset": {
+    "asset_id": "semiconductor",
+    "asset_name": "国联安半导体ETF",
+    "asset_region": "China",
+    "asset_market": "A-share ETF",
+    "asset_code": "512480",
+    "exchange": "SH",
+    "data_source": "local_csv_or_akshare_or_eastmoney_or_manual_csv",
+    "proxy_reason": "用于观察全球半导体事件对A股半导体板块的影响",
+    "asset_proxy_reason": "用于观察全球半导体事件对A股半导体板块的影响"
+  },
+  "asset_impact": {
+    "asset_impact_id": "20250306_trump_adjusts_canada_and_mexico_tariffs_to_reduce_auto_industry_disrupti_060_semiconductor_02",
+    "parent_event_id": "20250306_trump_adjusts_canada_and_mexico_tariffs_to_reduce_auto_industry_disrupti_060",
+    "asset_id": "semiconductor",
+    "impact_summary": "Auto tariff adjustment mapped to semiconductor demand.",
+    "mapping_confidence": 0.25
+  },
+  "signal": {
+    "direction": "bullish",
+    "reasoning": "Reduced auto-supply disruption can modestly support auto-chip demand sentiment.",
+    "confidence": 0.25
+  },
+  "price_data": {
+    "frequency": "daily",
+    "source": "local_raw_prices:ASHARE_SEMICONDUCTOR_PROXY.csv",
+    "entry_rule": "first_china_trading_day_open_after_event",
+    "entry_date": "2025-03-07",
+    "entry_price": 1.15,
+    "price_check_required": false
+  },
+  "returns": {
+    "return_1d": -0.007826,
+    "return_3d": -0.01913,
+    "return_5d": -0.028696,
+    "return_10d": -0.074783,
+    "return_20d": -0.17913,
+    "return_60d": -0.106957,
+    "return_120d": 0.2,
+    "max_return_120d": 0.231304,
+    "max_drawdown_120d": -0.17913
+  },
+  "audit": {
+    "news_verified": true,
+    "price_verified": true,
+    "source_count": 1,
+    "source_quality": "official",
+    "selection_criteria": [
+      "tariffs",
+      "demand",
+      "major_company_industry_policy"
+    ],
+    "merged_candidate_ids": [
+      "exp_trump_20250306_auto_tariff_adjustment"
+    ],
+    "notes": "Current-term Trump multi-asset candidate."
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "event_id": "20240408_semiconductor_commerce_announces_preliminary_chips_terms_with_tsmc_arizona_050",
+  "observation_id": "20240408_commerce_announces_preliminary_chips_terms_with_tsmc_arizona_050_semiconductor_01",
+  "event_instance_id": "20240408_commerce_announces_preliminary_chips_terms_with_tsmc_arizona_050",
+  "parent_event_id": "20240408_commerce_announces_preliminary_chips_terms_with_tsmc_arizona_050",
+  "asset_impact_id": "20240408_commerce_announces_preliminary_chips_terms_with_tsmc_arizona_050_semiconductor_01",
+  "event_importance_score": 0.58,
+  "source_reliability_score": 0.8,
+  "trigger_date_confidence": 0.65,
+  "mapping_confidence": 0.4,
+  "production_ready": false,
+  "market_scope": "A-share",
+  "event_theme": "semiconductor_related_events",
+  "event_name": "Commerce announces preliminary CHIPS terms with TSMC Arizona",
+  "first_trigger": {
+    "date": "2024-04-08",
+    "title": "Commerce announces preliminary terms with TSMC",
+    "source": "US Department of Commerce",
+    "url": "https://www.commerce.gov/news/press-releases/2024/04/biden-harris-administration-announces-preliminary-terms-tsmc-expanded",
+    "summary": "Commerce announced preliminary CHIPS Act terms with TSMC Arizona and expanded US advanced-node investment.",
+    "confidence": 0.65,
+    "manual_check_required": true,
+    "additional_sources": [
+      {
+        "source": "US Department of Commerce",
+        "url": "https://www.commerce.gov/news/press-releases/2024/04/biden-harris-administration-announces-preliminary-terms-tsmc-expanded",
+        "title": "Commerce announces preliminary terms with TSMC"
+      }
+    ]
+  },
+  "asset": {
+    "asset_id": "semiconductor",
+    "asset_name": "国联安半导体ETF",
+    "asset_region": "China",
+    "asset_market": "A-share ETF",
+    "asset_code": "512480",
+    "exchange": "SH",
+    "data_source": "local_csv_or_akshare_or_eastmoney_or_manual_csv",
+    "proxy_reason": "用于观察全球半导体事件对A股半导体板块的影响",
+    "asset_proxy_reason": "用于观察全球半导体事件对A股半导体板块的影响"
+  },
+  "asset_impact": {
+    "asset_impact_id": "20240408_commerce_announces_preliminary_chips_terms_with_tsmc_arizona_050_semiconductor_01",
+    "parent_event_id": "20240408_commerce_announces_preliminary_chips_terms_with_tsmc_arizona_050",
+    "asset_id": "semiconductor",
+    "impact_summary": "Commerce announced preliminary CHIPS Act terms with TSMC Arizona and expanded US advanced-node investment.",
+    "mapping_confidence": 0.4
+  },
+  "signal": {
+    "direction": "bullish",
+    "reasoning": "Major industrial-policy support and advanced-node investment can support semiconductor sentiment.",
+    "confidence": 0.4
+  },
+  "price_data": {
+    "frequency": "daily",
+    "source": "local_raw_prices:ASHARE_SEMICONDUCTOR_PROXY.csv",
+    "entry_rule": "first_china_trading_day_open_after_event",
+    "entry_date": "2024-04-09",
+    "entry_price": 0.677,
+    "price_check_required": false
+  },
+  "returns": {
+    "return_1d": -0.017725,
+    "return_3d": -0.011817,
+    "return_5d": -0.036928,
+    "return_10d": -0.032496,
+    "return_20d": 0.029542,
+    "return_60d": 0.017725,
+    "return_120d": 0.418021,
+    "max_return_120d": 0.418021,
+    "max_drawdown_120d": -0.196104
+  },
+  "audit": {
+    "news_verified": true,
+    "price_verified": true,
+    "source_count": 1,
+    "source_quality": "official",
+    "selection_criteria": [
+      "major_company_industry_policy",
+      "market_moving_official_statement"
+    ],
+    "merged_candidate_ids": [
+      "exp_semi_20240408_tsmc_chips_terms"
+    ],
+    "notes": "Expansion candidate; source URL should be manually reviewed before production use."
+  }
+}

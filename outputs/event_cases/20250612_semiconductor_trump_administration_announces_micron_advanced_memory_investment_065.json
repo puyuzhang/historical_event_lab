@@ -1,0 +1,87 @@
+{
+  "event_id": "20250612_semiconductor_trump_administration_announces_micron_advanced_memory_investment_065",
+  "observation_id": "20250612_trump_administration_announces_micron_advanced_memory_investment_065_semiconductor_01",
+  "event_instance_id": "20250612_trump_administration_announces_micron_advanced_memory_investment_065",
+  "parent_event_id": "20250612_trump_administration_announces_micron_advanced_memory_investment_065",
+  "asset_impact_id": "20250612_trump_administration_announces_micron_advanced_memory_investment_065_semiconductor_01",
+  "event_importance_score": 0.58,
+  "source_reliability_score": 0.8,
+  "trigger_date_confidence": 0.65,
+  "mapping_confidence": 0.4,
+  "production_ready": false,
+  "market_scope": "A-share",
+  "event_theme": "trump_related_events",
+  "event_name": "Trump administration announces Micron advanced memory investment",
+  "first_trigger": {
+    "date": "2025-06-12",
+    "title": "Micron announces massive chips investment, onshoring production",
+    "source": "White House",
+    "url": "https://www.whitehouse.gov/releases/2025/06/micron-announces-massive-chips-investment-onshoring-production/",
+    "summary": "The Trump administration announced Micron's $200 billion investment commitment tied to advanced memory production.",
+    "confidence": 0.65,
+    "manual_check_required": true,
+    "additional_sources": [
+      {
+        "source": "White House",
+        "url": "https://www.whitehouse.gov/releases/2025/06/micron-announces-massive-chips-investment-onshoring-production/",
+        "title": "Micron announces massive chips investment, onshoring production"
+      }
+    ]
+  },
+  "asset": {
+    "asset_id": "semiconductor",
+    "asset_name": "国联安半导体ETF",
+    "asset_region": "China",
+    "asset_market": "A-share ETF",
+    "asset_code": "512480",
+    "exchange": "SH",
+    "data_source": "local_csv_or_akshare_or_eastmoney_or_manual_csv",
+    "proxy_reason": "用于观察全球半导体事件对A股半导体板块的影响",
+    "asset_proxy_reason": "用于观察全球半导体事件对A股半导体板块的影响"
+  },
+  "asset_impact": {
+    "asset_impact_id": "20250612_trump_administration_announces_micron_advanced_memory_investment_065_semiconductor_01",
+    "parent_event_id": "20250612_trump_administration_announces_micron_advanced_memory_investment_065",
+    "asset_id": "semiconductor",
+    "impact_summary": "The Trump administration announced Micron's $200 billion investment commitment tied to advanced memory production.",
+    "mapping_confidence": 0.4
+  },
+  "signal": {
+    "direction": "bullish",
+    "reasoning": "Large advanced-memory investment can support semiconductor industrial-policy sentiment.",
+    "confidence": 0.4
+  },
+  "price_data": {
+    "frequency": "daily",
+    "source": "local_raw_prices:ASHARE_SEMICONDUCTOR_PROXY.csv",
+    "entry_rule": "first_china_trading_day_open_after_event",
+    "entry_date": "2025-06-13",
+    "entry_price": 0.992,
+    "price_check_required": false
+  },
+  "returns": {
+    "return_1d": 0.004032,
+    "return_3d": 0.007056,
+    "return_5d": 0.0,
+    "return_10d": 0.041331,
+    "return_20d": 0.039315,
+    "return_60d": 0.287298,
+    "return_120d": 0.452621,
+    "max_return_120d": 0.634073,
+    "max_drawdown_120d": -0.184454
+  },
+  "audit": {
+    "news_verified": true,
+    "price_verified": true,
+    "source_count": 1,
+    "source_quality": "official",
+    "selection_criteria": [
+      "major_company_industry_policy",
+      "market_moving_official_statement"
+    ],
+    "merged_candidate_ids": [
+      "exp_trump_20250612_micron_investment"
+    ],
+    "notes": "Current-term Trump event."
+  }
+}

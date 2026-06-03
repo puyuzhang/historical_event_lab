@@ -1,0 +1,87 @@
+{
+  "event_id": "20250409_semiconductor_trump_modifies_reciprocal_tariff_rates_after_retaliation_and_ali_062",
+  "observation_id": "20250409_trump_modifies_reciprocal_tariff_rates_after_retaliation_and_alignment_062_semiconductor_02",
+  "event_instance_id": "20250409_trump_modifies_reciprocal_tariff_rates_after_retaliation_and_alignment_062",
+  "parent_event_id": "20250409_trump_modifies_reciprocal_tariff_rates_after_retaliation_and_alignment_062",
+  "asset_impact_id": "20250409_trump_modifies_reciprocal_tariff_rates_after_retaliation_and_alignment_062_semiconductor_02",
+  "event_importance_score": 0.725,
+  "source_reliability_score": 0.8,
+  "trigger_date_confidence": 0.65,
+  "mapping_confidence": 0.3,
+  "production_ready": false,
+  "market_scope": "A-share",
+  "event_theme": "trump_related_events",
+  "event_name": "Trump modifies reciprocal tariff rates after retaliation and alignment",
+  "first_trigger": {
+    "date": "2025-04-09",
+    "title": "Modifying reciprocal tariff rates to reflect trading partner retaliation and alignment",
+    "source": "White House",
+    "url": "https://www.whitehouse.gov/presidential-actions/2025/04/modifying-reciprocal-tariff-rates-to-reflect-trading-partner-retaliation-and-alignment/",
+    "summary": "Trump modified reciprocal tariff rates after retaliation by China and alignment steps by other trading partners.",
+    "confidence": 0.65,
+    "manual_check_required": true,
+    "additional_sources": [
+      {
+        "source": "White House",
+        "url": "https://www.whitehouse.gov/presidential-actions/2025/04/modifying-reciprocal-tariff-rates-to-reflect-trading-partner-retaliation-and-alignment/",
+        "title": "Modifying reciprocal tariff rates to reflect trading partner retaliation and alignment"
+      }
+    ]
+  },
+  "asset": {
+    "asset_id": "semiconductor",
+    "asset_name": "国联安半导体ETF",
+    "asset_region": "China",
+    "asset_market": "A-share ETF",
+    "asset_code": "512480",
+    "exchange": "SH",
+    "data_source": "local_csv_or_akshare_or_eastmoney_or_manual_csv",
+    "proxy_reason": "用于观察全球半导体事件对A股半导体板块的影响",
+    "asset_proxy_reason": "用于观察全球半导体事件对A股半导体板块的影响"
+  },
+  "asset_impact": {
+    "asset_impact_id": "20250409_trump_modifies_reciprocal_tariff_rates_after_retaliation_and_alignment_062_semiconductor_02",
+    "parent_event_id": "20250409_trump_modifies_reciprocal_tariff_rates_after_retaliation_and_alignment_062",
+    "asset_id": "semiconductor",
+    "impact_summary": "Tariff modification mapped to semiconductor supply-chain uncertainty.",
+    "mapping_confidence": 0.3
+  },
+  "signal": {
+    "direction": "uncertain",
+    "reasoning": "Tariff modification changes supply-chain risk but direction depends on country exposure.",
+    "confidence": 0.3
+  },
+  "price_data": {
+    "frequency": "daily",
+    "source": "local_raw_prices:ASHARE_SEMICONDUCTOR_PROXY.csv",
+    "entry_rule": "first_china_trading_day_open_after_event",
+    "entry_date": "2025-04-10",
+    "entry_price": 1.013,
+    "price_check_required": false
+  },
+  "returns": {
+    "return_1d": 0.041461,
+    "return_3d": 0.028628,
+    "return_5d": 0.041461,
+    "return_10d": 0.025666,
+    "return_20d": 0.029615,
+    "return_60d": 0.005923,
+    "return_120d": 0.600197,
+    "max_return_120d": 0.600197,
+    "max_drawdown_120d": -0.128531
+  },
+  "audit": {
+    "news_verified": true,
+    "price_verified": true,
+    "source_count": 1,
+    "source_quality": "official",
+    "selection_criteria": [
+      "tariffs",
+      "market_moving_official_statement"
+    ],
+    "merged_candidate_ids": [
+      "exp_trump_20250409_reciprocal_tariff_modification"
+    ],
+    "notes": "Current-term Trump multi-asset candidate."
+  }
+}

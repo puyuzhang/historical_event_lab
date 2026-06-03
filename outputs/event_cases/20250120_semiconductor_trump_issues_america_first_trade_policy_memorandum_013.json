@@ -1,0 +1,88 @@
+{
+  "event_id": "20250120_semiconductor_trump_issues_america_first_trade_policy_memorandum_013",
+  "observation_id": "20250120_trump_issues_america_first_trade_policy_memorandum_013_semiconductor_01",
+  "event_instance_id": "20250120_trump_issues_america_first_trade_policy_memorandum_013",
+  "parent_event_id": "20250120_trump_issues_america_first_trade_policy_memorandum_013",
+  "asset_impact_id": "20250120_trump_issues_america_first_trade_policy_memorandum_013_semiconductor_01",
+  "event_importance_score": 0.795,
+  "source_reliability_score": 0.8,
+  "trigger_date_confidence": 0.7,
+  "mapping_confidence": 0.35,
+  "production_ready": false,
+  "market_scope": "A-share",
+  "event_theme": "trump_related_events",
+  "event_name": "Trump issues America First Trade Policy memorandum",
+  "first_trigger": {
+    "date": "2025-01-20",
+    "title": "America First Trade Policy",
+    "source": "White House",
+    "url": "https://www.whitehouse.gov/presidential-actions/2025/01/america-first-trade-policy/",
+    "summary": "Trump directed agencies to review trade deficits, tariffs, trade agreements, and related policy tools.",
+    "confidence": 0.7,
+    "manual_check_required": true,
+    "additional_sources": [
+      {
+        "source": "White House",
+        "url": "https://www.whitehouse.gov/presidential-actions/2025/01/america-first-trade-policy/",
+        "title": "America First Trade Policy"
+      }
+    ]
+  },
+  "asset": {
+    "asset_id": "semiconductor",
+    "asset_name": "国联安半导体ETF",
+    "asset_region": "China",
+    "asset_market": "A-share ETF",
+    "asset_code": "512480",
+    "exchange": "SH",
+    "data_source": "local_csv_or_akshare_or_eastmoney_or_manual_csv",
+    "proxy_reason": "用于观察全球半导体事件对A股半导体板块的影响",
+    "asset_proxy_reason": "用于观察全球半导体事件对A股半导体板块的影响"
+  },
+  "asset_impact": {
+    "asset_impact_id": "20250120_trump_issues_america_first_trade_policy_memorandum_013_semiconductor_01",
+    "parent_event_id": "20250120_trump_issues_america_first_trade_policy_memorandum_013",
+    "asset_id": "semiconductor",
+    "impact_summary": "Trump directed agencies to review trade deficits, tariffs, trade agreements, and related policy tools.",
+    "mapping_confidence": 0.35
+  },
+  "signal": {
+    "direction": "uncertain",
+    "reasoning": "Trade-policy reviews can alter tariff and supply-chain risk for globally exposed semiconductor equities.",
+    "confidence": 0.35
+  },
+  "price_data": {
+    "frequency": "daily",
+    "source": "local_raw_prices:ASHARE_SEMICONDUCTOR_PROXY.csv",
+    "entry_rule": "first_china_trading_day_open_after_event",
+    "entry_date": "2025-01-21",
+    "entry_price": 1.015,
+    "price_check_required": false
+  },
+  "returns": {
+    "return_1d": 0.006897,
+    "return_3d": 0.002956,
+    "return_5d": 0.00197,
+    "return_10d": 0.080788,
+    "return_20d": 0.153695,
+    "return_60d": 0.023645,
+    "return_120d": 0.028571,
+    "max_return_120d": 0.153695,
+    "max_drawdown_120d": -0.193851
+  },
+  "audit": {
+    "news_verified": true,
+    "price_verified": true,
+    "source_count": 1,
+    "source_quality": "official",
+    "selection_criteria": [
+      "tariffs",
+      "major_company_industry_policy",
+      "market_moving_official_statement"
+    ],
+    "merged_candidate_ids": [
+      "raw_trump_20250120_trade_policy"
+    ],
+    "notes": "Current-term Trump scope starts here. This is not a first-term event."
+  }
+}

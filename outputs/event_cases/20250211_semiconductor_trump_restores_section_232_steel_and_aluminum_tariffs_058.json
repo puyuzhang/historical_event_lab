@@ -1,0 +1,88 @@
+{
+  "event_id": "20250211_semiconductor_trump_restores_section_232_steel_and_aluminum_tariffs_058",
+  "observation_id": "20250211_trump_restores_section_232_steel_and_aluminum_tariffs_058_semiconductor_02",
+  "event_instance_id": "20250211_trump_restores_section_232_steel_and_aluminum_tariffs_058",
+  "parent_event_id": "20250211_trump_restores_section_232_steel_and_aluminum_tariffs_058",
+  "asset_impact_id": "20250211_trump_restores_section_232_steel_and_aluminum_tariffs_058_semiconductor_02",
+  "event_importance_score": 0.795,
+  "source_reliability_score": 0.8,
+  "trigger_date_confidence": 0.7,
+  "mapping_confidence": 0.3,
+  "production_ready": false,
+  "market_scope": "A-share",
+  "event_theme": "trump_related_events",
+  "event_name": "Trump restores Section 232 steel and aluminum tariffs",
+  "first_trigger": {
+    "date": "2025-02-11",
+    "title": "President Donald J. Trump restores Section 232 tariffs",
+    "source": "White House",
+    "url": "https://www.whitehouse.gov/fact-sheets/2025/02/fact-sheet-president-donald-j-trump-restores-section-232-tariffs/",
+    "summary": "Trump restored and expanded Section 232 tariffs on steel and aluminum imports.",
+    "confidence": 0.7,
+    "manual_check_required": true,
+    "additional_sources": [
+      {
+        "source": "White House",
+        "url": "https://www.whitehouse.gov/fact-sheets/2025/02/fact-sheet-president-donald-j-trump-restores-section-232-tariffs/",
+        "title": "President Donald J. Trump restores Section 232 tariffs"
+      }
+    ]
+  },
+  "asset": {
+    "asset_id": "semiconductor",
+    "asset_name": "国联安半导体ETF",
+    "asset_region": "China",
+    "asset_market": "A-share ETF",
+    "asset_code": "512480",
+    "exchange": "SH",
+    "data_source": "local_csv_or_akshare_or_eastmoney_or_manual_csv",
+    "proxy_reason": "用于观察全球半导体事件对A股半导体板块的影响",
+    "asset_proxy_reason": "用于观察全球半导体事件对A股半导体板块的影响"
+  },
+  "asset_impact": {
+    "asset_impact_id": "20250211_trump_restores_section_232_steel_and_aluminum_tariffs_058_semiconductor_02",
+    "parent_event_id": "20250211_trump_restores_section_232_steel_and_aluminum_tariffs_058",
+    "asset_id": "semiconductor",
+    "impact_summary": "Tariff shock mapped to semiconductor supply-chain sentiment.",
+    "mapping_confidence": 0.3
+  },
+  "signal": {
+    "direction": "bearish",
+    "reasoning": "Broad tariff escalation can pressure globally exposed manufacturing supply chains.",
+    "confidence": 0.3
+  },
+  "price_data": {
+    "frequency": "daily",
+    "source": "local_raw_prices:ASHARE_SEMICONDUCTOR_PROXY.csv",
+    "entry_rule": "first_china_trading_day_open_after_event",
+    "entry_date": "2025-02-12",
+    "entry_price": 1.06,
+    "price_check_required": false
+  },
+  "returns": {
+    "return_1d": 0.00283,
+    "return_3d": 0.015094,
+    "return_5d": 0.038679,
+    "return_10d": 0.104717,
+    "return_20d": 0.064151,
+    "return_60d": -0.016038,
+    "return_120d": 0.029245,
+    "max_return_120d": 0.104717,
+    "max_drawdown_120d": -0.193851
+  },
+  "audit": {
+    "news_verified": true,
+    "price_verified": true,
+    "source_count": 1,
+    "source_quality": "official",
+    "selection_criteria": [
+      "tariffs",
+      "major_company_industry_policy",
+      "market_moving_official_statement"
+    ],
+    "merged_candidate_ids": [
+      "exp_trump_20250211_section232_metals"
+    ],
+    "notes": "Current-term Trump multi-asset candidate."
+  }
+}

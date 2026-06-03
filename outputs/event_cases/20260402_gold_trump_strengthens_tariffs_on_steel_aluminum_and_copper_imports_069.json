@@ -1,0 +1,88 @@
+{
+  "event_id": "20260402_gold_trump_strengthens_tariffs_on_steel_aluminum_and_copper_imports_069",
+  "observation_id": "20260402_trump_strengthens_tariffs_on_steel_aluminum_and_copper_imports_069_gold_01",
+  "event_instance_id": "20260402_trump_strengthens_tariffs_on_steel_aluminum_and_copper_imports_069",
+  "parent_event_id": "20260402_trump_strengthens_tariffs_on_steel_aluminum_and_copper_imports_069",
+  "asset_impact_id": "20260402_trump_strengthens_tariffs_on_steel_aluminum_and_copper_imports_069_gold_01",
+  "event_importance_score": 0.79,
+  "source_reliability_score": 0.8,
+  "trigger_date_confidence": 0.6,
+  "mapping_confidence": 0.3,
+  "production_ready": false,
+  "market_scope": "A-share",
+  "event_theme": "trump_related_events",
+  "event_name": "Trump strengthens tariffs on steel, aluminum, and copper imports",
+  "first_trigger": {
+    "date": "2026-04-02",
+    "title": "Trump strengthens tariffs on steel, aluminum, and copper imports",
+    "source": "White House",
+    "url": "https://www.whitehouse.gov/fact-sheets/2026/04/fact-sheet-president-donald-j-trump-strengthens-tariffs-on-steel-aluminum-and-copper-imports/",
+    "summary": "Trump strengthened tariffs on imported steel, aluminum, and copper products.",
+    "confidence": 0.6,
+    "manual_check_required": true,
+    "additional_sources": [
+      {
+        "source": "White House",
+        "url": "https://www.whitehouse.gov/fact-sheets/2026/04/fact-sheet-president-donald-j-trump-strengthens-tariffs-on-steel-aluminum-and-copper-imports/",
+        "title": "Trump strengthens tariffs on steel, aluminum, and copper imports"
+      }
+    ]
+  },
+  "asset": {
+    "asset_id": "gold",
+    "asset_name": "华安黄金ETF",
+    "asset_region": "China",
+    "asset_market": "A-share ETF",
+    "asset_code": "518880",
+    "exchange": "SH",
+    "data_source": "local_csv_or_akshare_or_eastmoney_or_manual_csv",
+    "proxy_reason": "用于观察全球黄金事件对A股黄金相关资产的影响",
+    "asset_proxy_reason": "用于观察全球黄金事件对A股黄金相关资产的影响"
+  },
+  "asset_impact": {
+    "asset_impact_id": "20260402_trump_strengthens_tariffs_on_steel_aluminum_and_copper_imports_069_gold_01",
+    "parent_event_id": "20260402_trump_strengthens_tariffs_on_steel_aluminum_and_copper_imports_069",
+    "asset_id": "gold",
+    "impact_summary": "Metals tariff escalation mapped to gold risk channel.",
+    "mapping_confidence": 0.3
+  },
+  "signal": {
+    "direction": "bullish",
+    "reasoning": "Renewed tariff escalation can increase safe-haven demand.",
+    "confidence": 0.3
+  },
+  "price_data": {
+    "frequency": "daily",
+    "source": "local_raw_prices:ASHARE_GOLD_PROXY.csv",
+    "entry_rule": "first_china_trading_day_open_after_event",
+    "entry_date": "2026-04-03",
+    "entry_price": 9.914,
+    "price_check_required": true
+  },
+  "returns": {
+    "return_1d": -0.007767,
+    "return_3d": -0.000605,
+    "return_5d": 0.001009,
+    "return_10d": 0.012306,
+    "return_20d": -0.000504,
+    "return_60d": null,
+    "return_120d": null,
+    "max_return_120d": null,
+    "max_drawdown_120d": null
+  },
+  "audit": {
+    "news_verified": true,
+    "price_verified": true,
+    "source_count": 1,
+    "source_quality": "official",
+    "selection_criteria": [
+      "tariffs",
+      "major_company_industry_policy",
+      "market_moving_official_statement"
+    ],
+    "merged_candidate_ids": [
+      "exp_trump_20260402_metals_tariffs"
+    ],
+    "notes": "Current-term Trump multi-asset candidate; longer return windows may be unavailable. | Insufficient future bars for return_60d. | Insufficient future bars for return_120d. | Insufficient future bars for max_return_120d and max_drawdown_120d."
+  }
+}

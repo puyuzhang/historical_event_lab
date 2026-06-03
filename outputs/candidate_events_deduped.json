@@ -1,0 +1,2748 @@
+{
+  "version": "0.2",
+  "created_at": "2026-06-03T17:57:32.276591+00:00",
+  "methodology": {
+    "scope": {
+      "gold_related_events": "Major gold-related events from 2020-01-01 to present.",
+      "crude_oil_related_events": "Major crude-oil-related events from 2020-01-01 to present.",
+      "semiconductor_related_events": "Major semiconductor-related events from 2020-01-01 to present.",
+      "trump_related_events": "Major Trump-related events from the current term only, starting 2025-01-20."
+    },
+    "major_event_selection_rule": [
+      "Reported by at least two credible sources.",
+      "Directly related to supply, demand, sanctions, tariffs, war/geopolitics, monetary policy, export controls, or major company/industry policy.",
+      "Associated with an abnormal price movement in the related asset.",
+      "Clearly recognized as a market-moving event in financial news or official statements."
+    ],
+    "note": "This file is a curated discovery input for the MVP. It is not a claim of complete historical coverage.",
+    "candidate_files_loaded": [
+      "D:\\EventAgent\\historical_event_lab\\config\\event_candidates.json",
+      "D:\\EventAgent\\historical_event_lab\\config\\event_candidates_expansion.json"
+    ],
+    "expansion_methodology": {
+      "purpose": "Supplemental curated discovery input for the expanded A-share MVP.",
+      "coverage_note": "Curated, incomplete coverage. This expansion is not a claim of complete historical coverage.",
+      "multi_asset_mapping_note": "Candidates may define asset_impacts so one event can generate multiple A-share asset-level observations."
+    }
+  },
+  "raw_candidate_count": 73,
+  "deduped_candidate_count": 70,
+  "duplicate_records": [
+    {
+      "dedupe_key": "2025-04-02|policy_multi_asset|reciprocal_tariffs",
+      "kept_candidate_id": "raw_trump_20250402_reciprocal_tariffs",
+      "merged_candidate_id": "raw_trump_dup_20250402_reciprocal_tariffs",
+      "merged_event_name": "Trump announces reciprocal tariff policy"
+    },
+    {
+      "dedupe_key": "2025-03-03|semiconductor|tsmc_100_billion_dollar_investment",
+      "kept_candidate_id": "exp_semi_20250303_tsmc_trump_investment",
+      "merged_candidate_id": "exp_trump_20250303_tsmc_investment",
+      "merged_event_name": "Trump announces TSMC 100 billion dollar US investment"
+    },
+    {
+      "dedupe_key": "2025-08-29|semiconductor|bis_closes_export_control_loophole_forei",
+      "kept_candidate_id": "exp_semi_20250829_bis_fab_loophole",
+      "merged_candidate_id": "exp_trump_20250829_bis_fab_loophole",
+      "merged_event_name": "BIS closes export-control loophole for foreign-owned semiconductor fabs in China"
+    }
+  ],
+  "candidates": [
+    {
+      "candidate_id": "raw_gold_20200315_fed_emergency_cut",
+      "event_theme": "gold_related_events",
+      "event_name": "Federal Reserve emergency rate cut and Treasury/MBS purchases",
+      "first_trigger_date": "2020-03-15",
+      "first_trigger_title": "Federal Reserve issues FOMC statement and announces emergency policy actions",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200315a.htm",
+      "summary": "The Federal Reserve cut rates to near zero and announced large Treasury and agency MBS purchases during the COVID market shock.",
+      "related_asset": "gold",
+      "signal_direction": "bullish",
+      "reasoning": "Emergency easing and falling real-rate expectations are a direct monetary-policy catalyst for gold demand.",
+      "signal_confidence": 0.55,
+      "first_trigger_confidence": 0.75,
+      "source_count": 2,
+      "source_quality": "official_plus_financial_news",
+      "selection_criteria": [
+        "monetary_policy",
+        "market_moving_official_statement"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "notes": "Source links were collected for MVP discovery; keep manual_check_required true until a human reviews the case.",
+      "dedupe_key": "2020-03-15|gold|federal_reserve_emergency_rate_cut_treas",
+      "merged_candidate_ids": [
+        "raw_gold_20200315_fed_emergency_cut"
+      ],
+      "additional_sources": [
+        {
+          "source": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200315a.htm",
+          "title": "Federal Reserve issues FOMC statement and announces emergency policy actions"
+        }
+      ]
+    },
+    {
+      "candidate_id": "raw_gold_20220224_russia_ukraine",
+      "event_theme": "gold_related_events",
+      "event_name": "Russia launches full-scale invasion of Ukraine",
+      "first_trigger_date": "2022-02-24",
+      "first_trigger_title": "Remarks by President Biden on Russia's attack on Ukraine",
+      "source": "White House",
+      "url": "https://www.whitehouse.gov/briefing-room/speeches-remarks/2022/02/24/remarks-by-president-biden-on-russias-unprovoked-and-unjustified-attack-on-ukraine/",
+      "summary": "Russia's invasion of Ukraine triggered a global geopolitical shock and safe-haven demand.",
+      "related_asset": "gold",
+      "signal_direction": "bullish",
+      "reasoning": "War/geopolitical escalation can raise safe-haven demand for gold.",
+      "signal_confidence": 0.55,
+      "first_trigger_confidence": 0.75,
+      "source_count": 2,
+      "source_quality": "official_plus_financial_news",
+      "selection_criteria": [
+        "war_geopolitics",
+        "market_moving_official_statement"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "notes": "Collected as a major geopolitical risk event for gold.",
+      "dedupe_key": "2022-02-24|gold|russia_launches_full_scale_invasion_ukra",
+      "merged_candidate_ids": [
+        "raw_gold_20220224_russia_ukraine"
+      ],
+      "additional_sources": [
+        {
+          "source": "White House",
+          "url": "https://www.whitehouse.gov/briefing-room/speeches-remarks/2022/02/24/remarks-by-president-biden-on-russias-unprovoked-and-unjustified-attack-on-ukraine/",
+          "title": "Remarks by President Biden on Russia's attack on Ukraine"
+        }
+      ]
+    },
+    {
+      "candidate_id": "raw_gold_20230312_banking_stress",
+      "event_theme": "gold_related_events",
+      "event_name": "US authorities announce systemic-risk backstop after SVB failure",
+      "first_trigger_date": "2023-03-12",
+      "first_trigger_title": "Joint statement by Treasury, Federal Reserve, and FDIC",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230312b.htm",
+      "summary": "US authorities announced emergency measures after Silicon Valley Bank failed, heightening financial-stability concerns.",
+      "related_asset": "gold",
+      "signal_direction": "bullish",
+      "reasoning": "Banking stress can increase safe-haven demand and reduce rate expectations, supporting gold.",
+      "signal_confidence": 0.5,
+      "first_trigger_confidence": 0.7,
+      "source_count": 2,
+      "source_quality": "official_plus_financial_news",
+      "selection_criteria": [
+        "financial_stability",
+        "monetary_policy",
+        "market_moving_official_statement"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "notes": "Collected as a market-moving financial-stability shock.",
+      "dedupe_key": "2023-03-12|gold|authorities_announce_systemic_risk_backs",
+      "merged_candidate_ids": [
+        "raw_gold_20230312_banking_stress"
+      ],
+      "additional_sources": [
+        {
+          "source": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230312b.htm",
+          "title": "Joint statement by Treasury, Federal Reserve, and FDIC"
+        }
+      ]
+    },
+    {
+      "candidate_id": "raw_gold_20240918_fed_rate_cut",
+      "event_theme": "gold_related_events",
+      "event_name": "Federal Reserve begins easing cycle with 50 bp rate cut",
+      "first_trigger_date": "2024-09-18",
+      "first_trigger_title": "Federal Reserve issues FOMC statement",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240918a.htm",
+      "summary": "The Federal Reserve lowered the target range for the federal funds rate by 50 basis points.",
+      "related_asset": "gold",
+      "signal_direction": "bullish",
+      "reasoning": "Lower expected policy rates can reduce opportunity cost for holding gold.",
+      "signal_confidence": 0.45,
+      "first_trigger_confidence": 0.7,
+      "source_count": 2,
+      "source_quality": "official_plus_financial_news",
+      "selection_criteria": [
+        "monetary_policy",
+        "market_moving_official_statement"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "notes": "Collected as a major gold-relevant monetary policy event.",
+      "dedupe_key": "2024-09-18|gold|federal_reserve_begins_easing_cycle_rate",
+      "merged_candidate_ids": [
+        "raw_gold_20240918_fed_rate_cut"
+      ],
+      "additional_sources": [
+        {
+          "source": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240918a.htm",
+          "title": "Federal Reserve issues FOMC statement"
+        }
+      ]
+    },
+    {
+      "candidate_id": "raw_gold_20260323_trump_iran_talks",
+      "event_theme": "gold_related_events",
+      "event_name": "Trump says Iran talks are underway, reducing immediate conflict fears",
+      "first_trigger_date": "2026-03-23",
+      "first_trigger_title": "Oil craters, stocks rally as Trump says Iran talks are underway",
+      "source": "Reuters via MarketScreener",
+      "url": "https://www.marketscreener.com/news/oil-craters-stocks-rally-as-trump-says-iran-talks-are-underway-ce7c5fd8dc88f722",
+      "summary": "Financial news reported a market reaction after Trump said Iran talks were underway, reducing immediate geopolitical fears.",
+      "related_asset": "gold",
+      "signal_direction": "bearish",
+      "reasoning": "A reduction in immediate geopolitical conflict risk can reduce safe-haven demand for gold.",
+      "signal_confidence": 0.4,
+      "first_trigger_confidence": 0.55,
+      "source_count": 1,
+      "source_quality": "financial_news",
+      "selection_criteria": [
+        "war_geopolitics",
+        "abnormal_price_movement",
+        "market_moving_financial_news"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "notes": "Included to exercise recent local price-return calculation. Verify against the original Reuters story before production use.",
+      "dedupe_key": "2026-03-23|gold|iran_talks_are_underway_reducing_immedia",
+      "merged_candidate_ids": [
+        "raw_gold_20260323_trump_iran_talks"
+      ],
+      "additional_sources": [
+        {
+          "source": "Reuters via MarketScreener",
+          "url": "https://www.marketscreener.com/news/oil-craters-stocks-rally-as-trump-says-iran-talks-are-underway-ce7c5fd8dc88f722",
+          "title": "Oil craters, stocks rally as Trump says Iran talks are underway"
+        }
+      ]
+    },
+    {
+      "candidate_id": "raw_oil_20200308_saudi_price_war",
+      "event_theme": "crude_oil_related_events",
+      "event_name": "Saudi Arabia launches oil price war after OPEC+ talks fail",
+      "first_trigger_date": "2020-03-08",
+      "first_trigger_title": "Oil prices crash after Saudi Arabia launches price war",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/article/business/oil-prices-crash-after-saudi-arabia-launches-price-war-idUSKBN20V131/",
+      "summary": "Saudi Arabia cut prices after OPEC+ talks with Russia failed, triggering a crude-oil price war.",
+      "related_asset": "crude_oil",
+      "signal_direction": "bearish",
+      "reasoning": "A price war and expected supply surge are directly bearish for crude oil.",
+      "signal_confidence": 0.65,
+      "first_trigger_confidence": 0.7,
+      "source_count": 2,
+      "source_quality": "financial_news",
+      "selection_criteria": [
+        "supply",
+        "abnormal_price_movement",
+        "market_moving_financial_news"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "notes": "Collected as a major crude-oil supply shock.",
+      "dedupe_key": "2020-03-08|crude_oil|saudi_arabia_launches_oil_price_war_afte",
+      "merged_candidate_ids": [
+        "raw_oil_20200308_saudi_price_war"
+      ],
+      "additional_sources": [
+        {
+          "source": "Reuters",
+          "url": "https://www.reuters.com/article/business/oil-prices-crash-after-saudi-arabia-launches-price-war-idUSKBN20V131/",
+          "title": "Oil prices crash after Saudi Arabia launches price war"
+        }
+      ]
+    },
+    {
+      "candidate_id": "raw_oil_20200420_negative_wti",
+      "event_theme": "crude_oil_related_events",
+      "event_name": "Front-month WTI crude futures settle below zero",
+      "first_trigger_date": "2020-04-20",
+      "first_trigger_title": "The April 20, 2020 collapse in WTI crude oil futures",
+      "source": "US Energy Information Administration",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=46336",
+      "summary": "The May 2020 WTI futures contract settled at a negative price amid storage and demand stress.",
+      "related_asset": "crude_oil",
+      "signal_direction": "bearish",
+      "reasoning": "Negative front-month futures reflected severe demand/storage stress and an abnormal price event.",
+      "signal_confidence": 0.7,
+      "first_trigger_confidence": 0.75,
+      "source_count": 2,
+      "source_quality": "official_plus_financial_news",
+      "selection_criteria": [
+        "demand",
+        "supply_storage",
+        "abnormal_price_movement"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "notes": "Collected as an extreme crude-oil market structure event.",
+      "dedupe_key": "2020-04-20|crude_oil|front_month_wti_crude_futures_settle_bel",
+      "merged_candidate_ids": [
+        "raw_oil_20200420_negative_wti"
+      ],
+      "additional_sources": [
+        {
+          "source": "US Energy Information Administration",
+          "url": "https://www.eia.gov/todayinenergy/detail.php?id=46336",
+          "title": "The April 20, 2020 collapse in WTI crude oil futures"
+        }
+      ]
+    },
+    {
+      "candidate_id": "raw_oil_20220308_russian_energy_ban",
+      "event_theme": "crude_oil_related_events",
+      "event_name": "United States bans imports of Russian oil, LNG, and coal",
+      "first_trigger_date": "2022-03-08",
+      "first_trigger_title": "United States bans imports of Russian oil, liquefied natural gas, and coal",
+      "source": "White House",
+      "url": "https://www.whitehouse.gov/briefing-room/statements-releases/2022/03/08/fact-sheet-united-states-bans-imports-of-russian-oil-liquefied-natural-gas-and-coal/",
+      "summary": "The United States announced a ban on Russian energy imports after Russia's invasion of Ukraine.",
+      "related_asset": "crude_oil",
+      "signal_direction": "bullish",
+      "reasoning": "Sanctions and import bans can reduce available supply and increase geopolitical risk premia for crude.",
+      "signal_confidence": 0.55,
+      "first_trigger_confidence": 0.75,
+      "source_count": 2,
+      "source_quality": "official_plus_financial_news",
+      "selection_criteria": [
+        "sanctions",
+        "supply",
+        "war_geopolitics",
+        "market_moving_official_statement"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "notes": "Collected as a sanctions/supply event.",
+      "dedupe_key": "2022-03-08|crude_oil|united_states_bans_imports_russian_oil_l",
+      "merged_candidate_ids": [
+        "raw_oil_20220308_russian_energy_ban"
+      ],
+      "additional_sources": [
+        {
+          "source": "White House",
+          "url": "https://www.whitehouse.gov/briefing-room/statements-releases/2022/03/08/fact-sheet-united-states-bans-imports-of-russian-oil-liquefied-natural-gas-and-coal/",
+          "title": "United States bans imports of Russian oil, liquefied natural gas, and coal"
+        }
+      ]
+    },
+    {
+      "candidate_id": "raw_oil_20260323_trump_iran_talks",
+      "event_theme": "crude_oil_related_events",
+      "event_name": "Trump says Iran talks are underway, crude oil falls on lower conflict risk",
+      "first_trigger_date": "2026-03-23",
+      "first_trigger_title": "Oil craters, stocks rally as Trump says Iran talks are underway",
+      "source": "Reuters via MarketScreener",
+      "url": "https://www.marketscreener.com/news/oil-craters-stocks-rally-as-trump-says-iran-talks-are-underway-ce7c5fd8dc88f722",
+      "summary": "Financial news reported crude oil falling sharply after Trump said Iran talks were underway.",
+      "related_asset": "crude_oil",
+      "signal_direction": "bearish",
+      "reasoning": "Reduced near-term conflict risk can lower crude-oil geopolitical risk premia.",
+      "signal_confidence": 0.5,
+      "first_trigger_confidence": 0.55,
+      "source_count": 1,
+      "source_quality": "financial_news",
+      "selection_criteria": [
+        "war_geopolitics",
+        "abnormal_price_movement",
+        "market_moving_financial_news"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "notes": "Included to exercise recent local price-return calculation. Verify against the original Reuters story before production use.",
+      "dedupe_key": "2026-03-23|crude_oil|iran_talks_are_underway_crude_oil_falls_",
+      "merged_candidate_ids": [
+        "raw_oil_20260323_trump_iran_talks"
+      ],
+      "additional_sources": [
+        {
+          "source": "Reuters via MarketScreener",
+          "url": "https://www.marketscreener.com/news/oil-craters-stocks-rally-as-trump-says-iran-talks-are-underway-ce7c5fd8dc88f722",
+          "title": "Oil craters, stocks rally as Trump says Iran talks are underway"
+        }
+      ]
+    },
+    {
+      "candidate_id": "raw_semi_20220809_chips_act",
+      "event_theme": "semiconductor_related_events",
+      "event_name": "CHIPS and Science Act signed into law",
+      "first_trigger_date": "2022-08-09",
+      "first_trigger_title": "FACT SHEET: CHIPS and Science Act will lower costs, create jobs, strengthen supply chains",
+      "source": "White House",
+      "url": "https://www.whitehouse.gov/briefing-room/statements-releases/2022/08/09/fact-sheet-chips-and-science-act-will-lower-costs-create-jobs-strengthen-supply-chains-and-counter-china/",
+      "summary": "The CHIPS and Science Act became law, creating major US semiconductor incentives and industrial policy support.",
+      "related_asset": "semiconductor",
+      "signal_direction": "bullish",
+      "reasoning": "Major semiconductor industrial policy and subsidies can support domestic semiconductor investment.",
+      "signal_confidence": 0.5,
+      "first_trigger_confidence": 0.75,
+      "source_count": 2,
+      "source_quality": "official_plus_financial_news",
+      "selection_criteria": [
+        "major_company_industry_policy",
+        "supply_chain",
+        "market_moving_official_statement"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "notes": "Collected as a semiconductor policy milestone.",
+      "dedupe_key": "2022-08-09|semiconductor|chips_science_act_signed_into_law",
+      "merged_candidate_ids": [
+        "raw_semi_20220809_chips_act"
+      ],
+      "additional_sources": [
+        {
+          "source": "White House",
+          "url": "https://www.whitehouse.gov/briefing-room/statements-releases/2022/08/09/fact-sheet-chips-and-science-act-will-lower-costs-create-jobs-strengthen-supply-chains-and-counter-china/",
+          "title": "FACT SHEET: CHIPS and Science Act will lower costs, create jobs, strengthen supply chains"
+        }
+      ]
+    },
+    {
+      "candidate_id": "raw_semi_20221007_bis_export_controls",
+      "event_theme": "semiconductor_related_events",
+      "event_name": "US announces advanced-computing and semiconductor export controls on China",
+      "first_trigger_date": "2022-10-07",
+      "first_trigger_title": "Commerce implements new export controls on advanced computing and semiconductor manufacturing items",
+      "source": "Bureau of Industry and Security",
+      "url": "https://www.bis.doc.gov/index.php/documents/about-bis/newsroom/press-releases/3158-2022-10-07-bis-press-release-advanced-computing-and-semiconductor-manufacturing-controls-final/file",
+      "summary": "BIS announced export controls targeting advanced computing chips, supercomputer end uses, and semiconductor manufacturing items.",
+      "related_asset": "semiconductor",
+      "signal_direction": "bearish",
+      "reasoning": "Export controls can restrict sales and increase supply-chain uncertainty for semiconductor companies.",
+      "signal_confidence": 0.55,
+      "first_trigger_confidence": 0.75,
+      "source_count": 2,
+      "source_quality": "official_plus_financial_news",
+      "selection_criteria": [
+        "export_controls",
+        "major_company_industry_policy",
+        "market_moving_official_statement"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "notes": "Collected as a major semiconductor export-control event.",
+      "dedupe_key": "2022-10-07|semiconductor|advanced_computing_semiconductor_export_",
+      "merged_candidate_ids": [
+        "raw_semi_20221007_bis_export_controls"
+      ],
+      "additional_sources": [
+        {
+          "source": "Bureau of Industry and Security",
+          "url": "https://www.bis.doc.gov/index.php/documents/about-bis/newsroom/press-releases/3158-2022-10-07-bis-press-release-advanced-computing-and-semiconductor-manufacturing-controls-final/file",
+          "title": "Commerce implements new export controls on advanced computing and semiconductor manufacturing items"
+        }
+      ]
+    },
+    {
+      "candidate_id": "raw_semi_20231017_bis_export_controls_update",
+      "event_theme": "semiconductor_related_events",
+      "event_name": "BIS updates advanced-computing semiconductor export controls",
+      "first_trigger_date": "2023-10-17",
+      "first_trigger_title": "Commerce strengthens restrictions on advanced computing semiconductors",
+      "source": "US Department of Commerce",
+      "url": "https://www.commerce.gov/news/press-releases/2023/10/commerce-strengthens-restrictions-advanced-computing-semiconductors",
+      "summary": "Commerce announced updates to advanced-computing semiconductor export restrictions.",
+      "related_asset": "semiconductor",
+      "signal_direction": "bearish",
+      "reasoning": "Tighter export restrictions can increase revenue and compliance risk for semiconductor firms.",
+      "signal_confidence": 0.5,
+      "first_trigger_confidence": 0.7,
+      "source_count": 2,
+      "source_quality": "official_plus_financial_news",
+      "selection_criteria": [
+        "export_controls",
+        "major_company_industry_policy",
+        "market_moving_official_statement"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "notes": "Collected as an export-control update.",
+      "dedupe_key": "2023-10-17|semiconductor|bis_updates_advanced_computing_semicondu",
+      "merged_candidate_ids": [
+        "raw_semi_20231017_bis_export_controls_update"
+      ],
+      "additional_sources": [
+        {
+          "source": "US Department of Commerce",
+          "url": "https://www.commerce.gov/news/press-releases/2023/10/commerce-strengthens-restrictions-advanced-computing-semiconductors",
+          "title": "Commerce strengthens restrictions on advanced computing semiconductors"
+        }
+      ]
+    },
+    {
+      "candidate_id": "raw_trump_20250120_trade_policy",
+      "event_theme": "trump_related_events",
+      "event_name": "Trump issues America First Trade Policy memorandum",
+      "first_trigger_date": "2025-01-20",
+      "first_trigger_title": "America First Trade Policy",
+      "source": "White House",
+      "url": "https://www.whitehouse.gov/presidential-actions/2025/01/america-first-trade-policy/",
+      "summary": "Trump directed agencies to review trade deficits, tariffs, trade agreements, and related policy tools.",
+      "related_asset": "semiconductor",
+      "signal_direction": "uncertain",
+      "reasoning": "Trade-policy reviews can alter tariff and supply-chain risk for globally exposed semiconductor equities.",
+      "signal_confidence": 0.35,
+      "first_trigger_confidence": 0.7,
+      "source_count": 1,
+      "source_quality": "official",
+      "selection_criteria": [
+        "tariffs",
+        "major_company_industry_policy",
+        "market_moving_official_statement"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "notes": "Current-term Trump scope starts here. This is not a first-term event.",
+      "dedupe_key": "2025-01-20|semiconductor|issues_america_first_trade_memorandum",
+      "merged_candidate_ids": [
+        "raw_trump_20250120_trade_policy"
+      ],
+      "additional_sources": [
+        {
+          "source": "White House",
+          "url": "https://www.whitehouse.gov/presidential-actions/2025/01/america-first-trade-policy/",
+          "title": "America First Trade Policy"
+        }
+      ]
+    },
+    {
+      "candidate_id": "raw_trump_20250201_canada_mexico_china_tariffs",
+      "event_theme": "trump_related_events",
+      "event_name": "Trump imposes tariffs on imports from Canada, Mexico, and China",
+      "first_trigger_date": "2025-02-01",
+      "first_trigger_title": "President Donald J. Trump imposes tariffs on imports from Canada, Mexico and China",
+      "source": "White House",
+      "url": "https://www.whitehouse.gov/fact-sheets/2025/02/fact-sheet-president-donald-j-trump-imposes-tariffs-on-imports-from-canada-mexico-and-china/",
+      "summary": "The White House announced tariffs on imports from Canada, Mexico, and China.",
+      "related_asset": "crude_oil",
+      "signal_direction": "uncertain",
+      "reasoning": "Broad tariffs can affect demand expectations, energy costs, and cross-border commodity flows.",
+      "signal_confidence": 0.35,
+      "first_trigger_confidence": 0.7,
+      "source_count": 2,
+      "source_quality": "official_plus_financial_news",
+      "selection_criteria": [
+        "tariffs",
+        "demand",
+        "market_moving_official_statement"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "notes": "Current-term Trump event; included for tariff coverage.",
+      "dedupe_key": "2025-02-01|crude_oil|imposes_tariffs_imports_canada_mexico_ch",
+      "merged_candidate_ids": [
+        "raw_trump_20250201_canada_mexico_china_tariffs"
+      ],
+      "additional_sources": [
+        {
+          "source": "White House",
+          "url": "https://www.whitehouse.gov/fact-sheets/2025/02/fact-sheet-president-donald-j-trump-imposes-tariffs-on-imports-from-canada-mexico-and-china/",
+          "title": "President Donald J. Trump imposes tariffs on imports from Canada, Mexico and China"
+        }
+      ]
+    },
+    {
+      "candidate_id": "raw_trump_20250402_reciprocal_tariffs",
+      "event_theme": "trump_related_events",
+      "event_name": "Trump announces reciprocal tariffs under national emergency",
+      "first_trigger_date": "2025-04-02",
+      "first_trigger_title": "President Donald J. Trump declares national emergency to increase our competitive edge",
+      "source": "White House",
+      "url": "https://www.whitehouse.gov/fact-sheets/2025/04/fact-sheet-president-donald-j-trump-declares-national-emergency-to-increase-our-competitive-edge-protect-our-sovereignty-and-strengthen-our-national-and-economic-security/",
+      "summary": "The White House announced a national emergency and reciprocal tariff framework.",
+      "related_asset": "gold",
+      "signal_direction": "bullish",
+      "reasoning": "Tariff shocks can increase uncertainty and safe-haven demand for gold.",
+      "signal_confidence": 0.45,
+      "first_trigger_confidence": 0.7,
+      "source_count": 2,
+      "source_quality": "official_plus_financial_news",
+      "selection_criteria": [
+        "tariffs",
+        "market_moving_official_statement",
+        "abnormal_price_movement"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "notes": "Current-term Trump event; no first-term events are included. | Deduped candidate: raw_trump_dup_20250402_reciprocal_tariffs",
+      "dedupe_key": "2025-04-02|policy_multi_asset|reciprocal_tariffs",
+      "merged_candidate_ids": [
+        "raw_trump_20250402_reciprocal_tariffs",
+        "raw_trump_dup_20250402_reciprocal_tariffs"
+      ],
+      "additional_sources": [
+        {
+          "source": "White House",
+          "url": "https://www.whitehouse.gov/fact-sheets/2025/04/fact-sheet-president-donald-j-trump-declares-national-emergency-to-increase-our-competitive-edge-protect-our-sovereignty-and-strengthen-our-national-and-economic-security/",
+          "title": "President Donald J. Trump declares national emergency to increase our competitive edge"
+        },
+        {
+          "source": "Reuters",
+          "url": "https://www.reuters.com/world/us/trump-reciprocal-tariffs-2025-04-02/",
+          "title": "President Trump announces reciprocal tariffs"
+        }
+      ],
+      "asset_impacts": [
+        {
+          "asset_id": "gold",
+          "signal_direction": "bullish",
+          "signal_confidence": 0.45,
+          "reasoning": "Tariff shocks can increase uncertainty and safe-haven demand for gold.",
+          "impact_summary": "The White House announced a national emergency and reciprocal tariff framework."
+        }
+      ]
+    },
+    {
+      "candidate_id": "raw_trump_20250415_h20_license",
+      "event_theme": "trump_related_events",
+      "event_name": "US imposes license requirement on Nvidia H20 AI chip exports to China",
+      "first_trigger_date": "2025-04-15",
+      "first_trigger_title": "Nvidia says US restricts exports of H20 AI chip to China",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/technology/nvidia-says-us-restricts-exports-h20-ai-chip-china-2025-04-15/",
+      "summary": "Reuters reported that the US required licenses for Nvidia H20 AI chip exports to China.",
+      "related_asset": "semiconductor",
+      "signal_direction": "bearish",
+      "reasoning": "New AI-chip export-license requirements can hurt China-linked semiconductor revenue and sentiment.",
+      "signal_confidence": 0.5,
+      "first_trigger_confidence": 0.6,
+      "source_count": 2,
+      "source_quality": "company_filing_plus_financial_news",
+      "selection_criteria": [
+        "export_controls",
+        "major_company_industry_policy",
+        "market_moving_financial_news"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "notes": "Current-term Trump semiconductor event; verify with Nvidia filing before production use.",
+      "dedupe_key": "2025-04-15|semiconductor|imposes_license_requirement_nvidia_h20_c",
+      "merged_candidate_ids": [
+        "raw_trump_20250415_h20_license"
+      ],
+      "additional_sources": [
+        {
+          "source": "Reuters",
+          "url": "https://www.reuters.com/technology/nvidia-says-us-restricts-exports-h20-ai-chip-china-2025-04-15/",
+          "title": "Nvidia says US restricts exports of H20 AI chip to China"
+        }
+      ]
+    },
+    {
+      "candidate_id": "raw_trump_20250513_ai_diffusion_rule",
+      "event_theme": "trump_related_events",
+      "event_name": "Commerce rescinds AI Diffusion Rule",
+      "first_trigger_date": "2025-05-13",
+      "first_trigger_title": "Commerce rescinds Biden-era AI Diffusion Rule",
+      "source": "Bureau of Industry and Security",
+      "url": "https://www.bis.gov/press-release/commerce-rescinds-ai-diffusion-rule-strengthens-chip-related-export-controls",
+      "summary": "The Commerce Department rescinded the AI Diffusion Rule while signaling stronger chip-related export-control enforcement.",
+      "related_asset": "semiconductor",
+      "signal_direction": "uncertain",
+      "reasoning": "Rule changes can reshape AI-chip export policy and market expectations for semiconductor firms.",
+      "signal_confidence": 0.4,
+      "first_trigger_confidence": 0.6,
+      "source_count": 1,
+      "source_quality": "official",
+      "selection_criteria": [
+        "export_controls",
+        "major_company_industry_policy",
+        "market_moving_official_statement"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "notes": "Current-term Trump semiconductor event; source URL should be manually checked because agency URLs can move.",
+      "dedupe_key": "2025-05-13|semiconductor|commerce_rescinds_diffusion_rule",
+      "merged_candidate_ids": [
+        "raw_trump_20250513_ai_diffusion_rule"
+      ],
+      "additional_sources": [
+        {
+          "source": "Bureau of Industry and Security",
+          "url": "https://www.bis.gov/press-release/commerce-rescinds-ai-diffusion-rule-strengthens-chip-related-export-controls",
+          "title": "Commerce rescinds Biden-era AI Diffusion Rule"
+        }
+      ]
+    },
+    {
+      "candidate_id": "raw_trump_20260323_iran_talks_stocks",
+      "event_theme": "trump_related_events",
+      "event_name": "Trump says Iran talks are underway, stocks rally on lower conflict risk",
+      "first_trigger_date": "2026-03-23",
+      "first_trigger_title": "Oil craters, stocks rally as Trump says Iran talks are underway",
+      "source": "Reuters via MarketScreener",
+      "url": "https://www.marketscreener.com/news/oil-craters-stocks-rally-as-trump-says-iran-talks-are-underway-ce7c5fd8dc88f722",
+      "summary": "Financial news reported stocks rallying after Trump said Iran talks were underway and oil fell on reduced conflict fears.",
+      "related_asset": "semiconductor",
+      "signal_direction": "bullish",
+      "reasoning": "Reduced immediate geopolitical risk can support risk appetite for high-beta semiconductor equities.",
+      "signal_confidence": 0.35,
+      "first_trigger_confidence": 0.55,
+      "source_count": 1,
+      "source_quality": "financial_news",
+      "selection_criteria": [
+        "war_geopolitics",
+        "abnormal_price_movement",
+        "market_moving_financial_news"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "notes": "Current-term Trump event included to exercise recent return-calculation flow. Verify against the original Reuters story before production use.",
+      "dedupe_key": "2026-03-23|semiconductor|iran_talks_are_underway_stocks_rally_low",
+      "merged_candidate_ids": [
+        "raw_trump_20260323_iran_talks_stocks"
+      ],
+      "additional_sources": [
+        {
+          "source": "Reuters via MarketScreener",
+          "url": "https://www.marketscreener.com/news/oil-craters-stocks-rally-as-trump-says-iran-talks-are-underway-ce7c5fd8dc88f722",
+          "title": "Oil craters, stocks rally as Trump says Iran talks are underway"
+        }
+      ]
+    },
+    {
+      "candidate_id": "exp_gold_20200303_fed_emergency_cut",
+      "event_theme": "gold_related_events",
+      "event_name": "Federal Reserve delivers emergency 50 bp rate cut",
+      "first_trigger_date": "2020-03-03",
+      "first_trigger_title": "Federal Reserve issues FOMC statement",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200303a.htm",
+      "summary": "The Federal Reserve cut the target range for the federal funds rate by 50 basis points during the COVID shock.",
+      "related_asset": "gold",
+      "signal_direction": "bullish",
+      "reasoning": "Emergency easing can lower real-rate expectations and support safe-haven gold demand.",
+      "signal_confidence": 0.5,
+      "first_trigger_confidence": 0.75,
+      "source_count": 1,
+      "source_quality": "official",
+      "selection_criteria": [
+        "monetary_policy",
+        "market_moving_official_statement"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "notes": "Expansion candidate; source URL should be manually reviewed before production use.",
+      "dedupe_key": "2020-03-03|gold|federal_reserve_delivers_emergency_rate_",
+      "merged_candidate_ids": [
+        "exp_gold_20200303_fed_emergency_cut"
+      ],
+      "additional_sources": [
+        {
+          "source": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200303a.htm",
+          "title": "Federal Reserve issues FOMC statement"
+        }
+      ]
+    },
+    {
+      "candidate_id": "exp_gold_20200323_fed_extensive_measures",
+      "event_theme": "gold_related_events",
+      "event_name": "Federal Reserve announces extensive new measures to support the economy",
+      "first_trigger_date": "2020-03-23",
+      "first_trigger_title": "Federal Reserve announces extensive new measures to support the economy",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200323b.htm",
+      "summary": "The Federal Reserve announced broad lending and asset-purchase measures amid the COVID market crisis.",
+      "related_asset": "gold",
+      "signal_direction": "bullish",
+      "reasoning": "Large-scale liquidity support and crisis policy easing can support gold through safe-haven and monetary channels.",
+      "signal_confidence": 0.55,
+      "first_trigger_confidence": 0.8,
+      "source_count": 1,
+      "source_quality": "official",
+      "selection_criteria": [
+        "monetary_policy",
+        "financial_stability",
+        "market_moving_official_statement"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "notes": "Expansion candidate; source URL should be manually reviewed before production use.",
+      "dedupe_key": "2020-03-23|gold|federal_reserve_extensive_new_measures_s",
+      "merged_candidate_ids": [
+        "exp_gold_20200323_fed_extensive_measures"
+      ],
+      "additional_sources": [
+        {
+          "source": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200323b.htm",
+          "title": "Federal Reserve announces extensive new measures to support the economy"
+        }
+      ]
+    },
+    {
+      "candidate_id": "exp_gold_20220316_fed_liftoff",
+      "event_theme": "gold_related_events",
+      "event_name": "Federal Reserve starts 2022 hiking cycle",
+      "first_trigger_date": "2022-03-16",
+      "first_trigger_title": "Federal Reserve issues FOMC statement",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220316a.htm",
+      "summary": "The Federal Reserve raised the target range for the federal funds rate, starting the 2022 rate-hiking cycle.",
+      "related_asset": "gold",
+      "signal_direction": "bearish",
+      "reasoning": "Higher policy rates can raise the opportunity cost of holding gold.",
+      "signal_confidence": 0.45,
+      "first_trigger_confidence": 0.75,
+      "source_count": 1,
+      "source_quality": "official",
+      "selection_criteria": [
+        "monetary_policy",
+        "market_moving_official_statement"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "notes": "Expansion candidate; source URL should be manually reviewed before production use.",
+      "dedupe_key": "2022-03-16|gold|federal_reserve_starts_2022_hiking_cycle",
+      "merged_candidate_ids": [
+        "exp_gold_20220316_fed_liftoff"
+      ],
+      "additional_sources": [
+        {
+          "source": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220316a.htm",
+          "title": "Federal Reserve issues FOMC statement"
+        }
+      ]
+    },
+    {
+      "candidate_id": "exp_gold_20220615_fed_75bp_hike",
+      "event_theme": "gold_related_events",
+      "event_name": "Federal Reserve raises rates by 75 bp",
+      "first_trigger_date": "2022-06-15",
+      "first_trigger_title": "Federal Reserve issues FOMC statement",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220615a.htm",
+      "summary": "The Federal Reserve delivered a 75 basis point rate increase during the inflation shock.",
+      "related_asset": "gold",
+      "signal_direction": "bearish",
+      "reasoning": "A large policy-rate hike can pressure gold through higher real-rate expectations.",
+      "signal_confidence": 0.5,
+      "first_trigger_confidence": 0.75,
+      "source_count": 1,
+      "source_quality": "official",
+      "selection_criteria": [
+        "monetary_policy",
+        "abnormal_price_movement",
+        "market_moving_official_statement"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "notes": "Expansion candidate; source URL should be manually reviewed before production use.",
+      "dedupe_key": "2022-06-15|gold|federal_reserve_raises_rates",
+      "merged_candidate_ids": [
+        "exp_gold_20220615_fed_75bp_hike"
+      ],
+      "additional_sources": [
+        {
+          "source": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220615a.htm",
+          "title": "Federal Reserve issues FOMC statement"
+        }
+      ]
+    },
+    {
+      "candidate_id": "exp_gold_20220921_fed_75bp_hike",
+      "event_theme": "gold_related_events",
+      "event_name": "Federal Reserve delivers another 75 bp hike",
+      "first_trigger_date": "2022-09-21",
+      "first_trigger_title": "Federal Reserve issues FOMC statement",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220921a.htm",
+      "summary": "The Federal Reserve again raised rates by 75 basis points as inflation remained elevated.",
+      "related_asset": "gold",
+      "signal_direction": "bearish",
+      "reasoning": "Aggressive tightening can pressure gold by increasing expected real yields.",
+      "signal_confidence": 0.5,
+      "first_trigger_confidence": 0.75,
+      "source_count": 1,
+      "source_quality": "official",
+      "selection_criteria": [
+        "monetary_policy",
+        "market_moving_official_statement"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "notes": "Expansion candidate; source URL should be manually reviewed before production use.",
+      "dedupe_key": "2022-09-21|gold|federal_reserve_delivers_another_hike",
+      "merged_candidate_ids": [
+        "exp_gold_20220921_fed_75bp_hike"
+      ],
+      "additional_sources": [
+        {
+          "source": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220921a.htm",
+          "title": "Federal Reserve issues FOMC statement"
+        }
+      ]
+    },
+    {
+      "candidate_id": "exp_gold_20230322_fed_banking_stress_meeting",
+      "event_theme": "gold_related_events",
+      "event_name": "Federal Reserve raises rates amid banking stress",
+      "first_trigger_date": "2023-03-22",
+      "first_trigger_title": "Federal Reserve issues FOMC statement",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230322a.htm",
+      "summary": "The Federal Reserve raised rates while the market was digesting stress in regional banks.",
+      "related_asset": "gold",
+      "signal_direction": "uncertain",
+      "reasoning": "Gold was influenced by competing forces: banking stress supported safe-haven demand while rate hikes raised opportunity cost.",
+      "signal_confidence": 0.35,
+      "first_trigger_confidence": 0.7,
+      "source_count": 1,
+      "source_quality": "official",
+      "selection_criteria": [
+        "monetary_policy",
+        "financial_stability",
+        "market_moving_official_statement"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "notes": "Expansion candidate; source URL should be manually reviewed before production use.",
+      "dedupe_key": "2023-03-22|gold|federal_reserve_raises_rates_amid_bankin",
+      "merged_candidate_ids": [
+        "exp_gold_20230322_fed_banking_stress_meeting"
+      ],
+      "additional_sources": [
+        {
+          "source": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230322a.htm",
+          "title": "Federal Reserve issues FOMC statement"
+        }
+      ]
+    },
+    {
+      "candidate_id": "exp_gold_20231007_israel_hamas_attack",
+      "event_theme": "gold_related_events",
+      "event_name": "Hamas attacks Israel, raising Middle East geopolitical risk",
+      "first_trigger_date": "2023-10-07",
+      "first_trigger_title": "Remarks by President Biden on the terrorist attacks in Israel",
+      "source": "White House",
+      "url": "https://www.whitehouse.gov/briefing-room/speeches-remarks/2023/10/07/remarks-by-president-biden-on-the-terrorist-attacks-in-israel/",
+      "summary": "The Hamas attack on Israel created a geopolitical shock and raised demand for safe-haven assets.",
+      "related_asset": "gold",
+      "signal_direction": "bullish",
+      "reasoning": "Geopolitical conflict can increase safe-haven demand for gold.",
+      "signal_confidence": 0.5,
+      "first_trigger_confidence": 0.65,
+      "source_count": 1,
+      "source_quality": "official",
+      "selection_criteria": [
+        "war_geopolitics",
+        "market_moving_official_statement"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "notes": "Expansion candidate; source URL should be manually reviewed before production use.",
+      "dedupe_key": "2023-10-07|gold|hamas_attacks_israel_raising_middle_east",
+      "merged_candidate_ids": [
+        "exp_gold_20231007_israel_hamas_attack"
+      ],
+      "additional_sources": [
+        {
+          "source": "White House",
+          "url": "https://www.whitehouse.gov/briefing-room/speeches-remarks/2023/10/07/remarks-by-president-biden-on-the-terrorist-attacks-in-israel/",
+          "title": "Remarks by President Biden on the terrorist attacks in Israel"
+        }
+      ]
+    },
+    {
+      "candidate_id": "exp_gold_20240731_fed_policy_signal",
+      "event_theme": "gold_related_events",
+      "event_name": "Federal Reserve holds rates as market anticipates easing",
+      "first_trigger_date": "2024-07-31",
+      "first_trigger_title": "Federal Reserve issues FOMC statement",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240731a.htm",
+      "summary": "The Federal Reserve held rates, with markets focused on the timing of the first rate cut.",
+      "related_asset": "gold",
+      "signal_direction": "bullish",
+      "reasoning": "A turn toward future easing can support gold through lower expected real rates.",
+      "signal_confidence": 0.35,
+      "first_trigger_confidence": 0.65,
+      "source_count": 1,
+      "source_quality": "official",
+      "selection_criteria": [
+        "monetary_policy",
+        "market_moving_official_statement"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "notes": "Expansion candidate; source URL should be manually reviewed before production use.",
+      "dedupe_key": "2024-07-31|gold|federal_reserve_holds_rates_anticipates_",
+      "merged_candidate_ids": [
+        "exp_gold_20240731_fed_policy_signal"
+      ],
+      "additional_sources": [
+        {
+          "source": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240731a.htm",
+          "title": "Federal Reserve issues FOMC statement"
+        }
+      ]
+    },
+    {
+      "candidate_id": "exp_gold_20241218_fed_hawkish_cut",
+      "event_theme": "gold_related_events",
+      "event_name": "Federal Reserve cuts rates while signaling fewer future cuts",
+      "first_trigger_date": "2024-12-18",
+      "first_trigger_title": "Federal Reserve issues FOMC statement",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20241218a.htm",
+      "summary": "The Federal Reserve cut rates but markets focused on a less dovish forward path.",
+      "related_asset": "gold",
+      "signal_direction": "uncertain",
+      "reasoning": "A rate cut supports gold, but a less dovish expected path can offset that support.",
+      "signal_confidence": 0.3,
+      "first_trigger_confidence": 0.65,
+      "source_count": 1,
+      "source_quality": "official",
+      "selection_criteria": [
+        "monetary_policy",
+        "market_moving_official_statement"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "notes": "Expansion candidate; source URL should be manually reviewed before production use.",
+      "dedupe_key": "2024-12-18|gold|federal_reserve_cuts_rates_while_signali",
+      "merged_candidate_ids": [
+        "exp_gold_20241218_fed_hawkish_cut"
+      ],
+      "additional_sources": [
+        {
+          "source": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20241218a.htm",
+          "title": "Federal Reserve issues FOMC statement"
+        }
+      ]
+    },
+    {
+      "candidate_id": "exp_gold_20250129_fed_hold",
+      "event_theme": "gold_related_events",
+      "event_name": "Federal Reserve holds rates at first 2025 FOMC meeting",
+      "first_trigger_date": "2025-01-29",
+      "first_trigger_title": "Federal Reserve issues FOMC statement",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250129a.htm",
+      "summary": "The Federal Reserve held rates while markets reassessed the 2025 policy path.",
+      "related_asset": "gold",
+      "signal_direction": "uncertain",
+      "reasoning": "A hold can be interpreted through both inflation persistence and later easing expectations.",
+      "signal_confidence": 0.25,
+      "first_trigger_confidence": 0.6,
+      "source_count": 1,
+      "source_quality": "official",
+      "selection_criteria": [
+        "monetary_policy",
+        "market_moving_official_statement"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "notes": "Expansion candidate; source URL should be manually reviewed before production use.",
+      "dedupe_key": "2025-01-29|gold|federal_reserve_holds_rates_first_2025_f",
+      "merged_candidate_ids": [
+        "exp_gold_20250129_fed_hold"
+      ],
+      "additional_sources": [
+        {
+          "source": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250129a.htm",
+          "title": "Federal Reserve issues FOMC statement"
+        }
+      ]
+    },
+    {
+      "candidate_id": "exp_gold_20250319_fed_hold",
+      "event_theme": "gold_related_events",
+      "event_name": "Federal Reserve holds rates while uncertainty remains elevated",
+      "first_trigger_date": "2025-03-19",
+      "first_trigger_title": "Federal Reserve issues FOMC statement",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250319a.htm",
+      "summary": "The Federal Reserve held rates during a period of tariff and inflation uncertainty.",
+      "related_asset": "gold",
+      "signal_direction": "bullish",
+      "reasoning": "Policy uncertainty and risk premia can support safe-haven demand for gold.",
+      "signal_confidence": 0.3,
+      "first_trigger_confidence": 0.6,
+      "source_count": 1,
+      "source_quality": "official",
+      "selection_criteria": [
+        "monetary_policy",
+        "market_moving_official_statement"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "notes": "Expansion candidate; source URL should be manually reviewed before production use.",
+      "dedupe_key": "2025-03-19|gold|federal_reserve_holds_rates_while_uncert",
+      "merged_candidate_ids": [
+        "exp_gold_20250319_fed_hold"
+      ],
+      "additional_sources": [
+        {
+          "source": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250319a.htm",
+          "title": "Federal Reserve issues FOMC statement"
+        }
+      ]
+    },
+    {
+      "candidate_id": "exp_oil_20200412_opec_deep_cuts",
+      "event_theme": "crude_oil_related_events",
+      "event_name": "OPEC+ agrees historic oil production cuts",
+      "first_trigger_date": "2020-04-12",
+      "first_trigger_title": "10th Extraordinary OPEC and non-OPEC Ministerial Meeting",
+      "source": "OPEC",
+      "url": "https://www.opec.org/pr-detail/310-12-apr-2020.html",
+      "summary": "OPEC+ agreed deep production adjustments after the COVID demand collapse and Saudi-Russia price war.",
+      "related_asset": "crude_oil",
+      "signal_direction": "bullish",
+      "reasoning": "Coordinated supply cuts can support crude-oil prices.",
+      "signal_confidence": 0.6,
+      "first_trigger_confidence": 0.75,
+      "source_count": 1,
+      "source_quality": "official",
+      "selection_criteria": [
+        "supply",
+        "market_moving_official_statement"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "notes": "Expansion candidate. 501018 is only an A-share proxy, not direct crude exposure.",
+      "dedupe_key": "2020-04-12|crude_oil|opec_agrees_historic_oil_production_cuts",
+      "merged_candidate_ids": [
+        "exp_oil_20200412_opec_deep_cuts"
+      ],
+      "additional_sources": [
+        {
+          "source": "OPEC",
+          "url": "https://www.opec.org/pr-detail/310-12-apr-2020.html",
+          "title": "10th Extraordinary OPEC and non-OPEC Ministerial Meeting"
+        }
+      ]
+    },
+    {
+      "candidate_id": "exp_oil_20210718_opec_output_increase",
+      "event_theme": "crude_oil_related_events",
+      "event_name": "OPEC+ agrees monthly output increases",
+      "first_trigger_date": "2021-07-18",
+      "first_trigger_title": "19th OPEC and non-OPEC Ministerial Meeting",
+      "source": "OPEC",
+      "url": "https://www.opec.org/pr-detail/209-18-jul-2021.html",
+      "summary": "OPEC+ agreed to increase production by 0.4 mb/d per month starting August 2021.",
+      "related_asset": "crude_oil",
+      "signal_direction": "bearish",
+      "reasoning": "A planned supply increase can reduce crude-oil scarcity premia.",
+      "signal_confidence": 0.45,
+      "first_trigger_confidence": 0.7,
+      "source_count": 1,
+      "source_quality": "official",
+      "selection_criteria": [
+        "supply",
+        "market_moving_official_statement"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "notes": "Expansion candidate. 501018 is only an A-share proxy, not direct crude exposure.",
+      "dedupe_key": "2021-07-18|crude_oil|opec_agrees_monthly_output_increases",
+      "merged_candidate_ids": [
+        "exp_oil_20210718_opec_output_increase"
+      ],
+      "additional_sources": [
+        {
+          "source": "OPEC",
+          "url": "https://www.opec.org/pr-detail/209-18-jul-2021.html",
+          "title": "19th OPEC and non-OPEC Ministerial Meeting"
+        }
+      ]
+    },
+    {
+      "candidate_id": "exp_oil_20211123_spr_release",
+      "event_theme": "crude_oil_related_events",
+      "event_name": "US announces 50 million barrel Strategic Petroleum Reserve release",
+      "first_trigger_date": "2021-11-23",
+      "first_trigger_title": "DOE makes available release of 50 million barrels from SPR",
+      "source": "US Department of Energy",
+      "url": "https://www.energy.gov/ceser/articles/doe-make-available-release-50-million-barrels-crude-oil-strategic-petroleum-reserve",
+      "summary": "The United States announced a coordinated release of crude oil from the Strategic Petroleum Reserve.",
+      "related_asset": "crude_oil",
+      "signal_direction": "bearish",
+      "reasoning": "SPR releases add physical barrels to the market and can weigh on prices.",
+      "signal_confidence": 0.45,
+      "first_trigger_confidence": 0.7,
+      "source_count": 1,
+      "source_quality": "official",
+      "selection_criteria": [
+        "supply",
+        "market_moving_official_statement"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "notes": "Expansion candidate. 501018 is only an A-share proxy, not direct crude exposure.",
+      "dedupe_key": "2021-11-23|crude_oil|million_barrel_strategic_petroleum_reser",
+      "merged_candidate_ids": [
+        "exp_oil_20211123_spr_release"
+      ],
+      "additional_sources": [
+        {
+          "source": "US Department of Energy",
+          "url": "https://www.energy.gov/ceser/articles/doe-make-available-release-50-million-barrels-crude-oil-strategic-petroleum-reserve",
+          "title": "DOE makes available release of 50 million barrels from SPR"
+        }
+      ]
+    },
+    {
+      "candidate_id": "exp_oil_20220224_russia_ukraine",
+      "event_theme": "crude_oil_related_events",
+      "event_name": "Russia launches full-scale invasion of Ukraine, raising energy supply risk",
+      "first_trigger_date": "2022-02-24",
+      "first_trigger_title": "Remarks by President Biden on Russia's attack on Ukraine",
+      "source": "White House",
+      "url": "https://www.whitehouse.gov/briefing-room/speeches-remarks/2022/02/24/remarks-by-president-biden-on-russias-unprovoked-and-unjustified-attack-on-ukraine/",
+      "summary": "Russia's invasion of Ukraine raised global energy supply and sanctions risk.",
+      "related_asset": "crude_oil",
+      "signal_direction": "bullish",
+      "reasoning": "War involving a major energy exporter can increase crude-oil risk premia.",
+      "signal_confidence": 0.6,
+      "first_trigger_confidence": 0.75,
+      "source_count": 1,
+      "source_quality": "official",
+      "selection_criteria": [
+        "war_geopolitics",
+        "supply",
+        "sanctions",
+        "market_moving_official_statement"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "notes": "Expansion candidate. 501018 is only an A-share proxy, not direct crude exposure.",
+      "dedupe_key": "2022-02-24|crude_oil|russia_launches_full_scale_invasion_ukra",
+      "merged_candidate_ids": [
+        "exp_oil_20220224_russia_ukraine"
+      ],
+      "additional_sources": [
+        {
+          "source": "White House",
+          "url": "https://www.whitehouse.gov/briefing-room/speeches-remarks/2022/02/24/remarks-by-president-biden-on-russias-unprovoked-and-unjustified-attack-on-ukraine/",
+          "title": "Remarks by President Biden on Russia's attack on Ukraine"
+        }
+      ]
+    },
+    {
+      "candidate_id": "exp_oil_20220331_spr_180m_release",
+      "event_theme": "crude_oil_related_events",
+      "event_name": "US announces historic 180 million barrel SPR release",
+      "first_trigger_date": "2022-03-31",
+      "first_trigger_title": "History of SPR releases",
+      "source": "US Department of Energy",
+      "url": "https://www.energy.gov/fe/services/petroleum-reserves/strategic-petroleum-reserve/releasing-oil-spr",
+      "summary": "The United States announced a large Strategic Petroleum Reserve release to address supply disruption and gasoline prices.",
+      "related_asset": "crude_oil",
+      "signal_direction": "bearish",
+      "reasoning": "Large emergency stock releases can increase available supply and pressure crude prices.",
+      "signal_confidence": 0.5,
+      "first_trigger_confidence": 0.65,
+      "source_count": 1,
+      "source_quality": "official",
+      "selection_criteria": [
+        "supply",
+        "war_geopolitics",
+        "market_moving_official_statement"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "notes": "Expansion candidate. 501018 is only an A-share proxy, not direct crude exposure.",
+      "dedupe_key": "2022-03-31|crude_oil|historic_180_million_barrel_spr_release",
+      "merged_candidate_ids": [
+        "exp_oil_20220331_spr_180m_release"
+      ],
+      "additional_sources": [
+        {
+          "source": "US Department of Energy",
+          "url": "https://www.energy.gov/fe/services/petroleum-reserves/strategic-petroleum-reserve/releasing-oil-spr",
+          "title": "History of SPR releases"
+        }
+      ]
+    },
+    {
+      "candidate_id": "exp_oil_20220905_opec_100k_cut",
+      "event_theme": "crude_oil_related_events",
+      "event_name": "OPEC+ cuts oil production by 100,000 barrels per day",
+      "first_trigger_date": "2022-09-05",
+      "first_trigger_title": "OPEC+ slashes oil production by 100K barrels per day",
+      "source": "Axios",
+      "url": "https://www.axios.com/2022/09/05/opec-cut-oil-production",
+      "summary": "OPEC+ agreed a smaller production cut as crude prices declined.",
+      "related_asset": "crude_oil",
+      "signal_direction": "bullish",
+      "reasoning": "Supply cuts can support crude prices, even when modest.",
+      "signal_confidence": 0.4,
+      "first_trigger_confidence": 0.6,
+      "source_count": 1,
+      "source_quality": "financial_news",
+      "selection_criteria": [
+        "supply",
+        "market_moving_financial_news"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "notes": "Expansion candidate. 501018 is only an A-share proxy, not direct crude exposure.",
+      "dedupe_key": "2022-09-05|crude_oil|opec_cuts_oil_production_100_000_barrels",
+      "merged_candidate_ids": [
+        "exp_oil_20220905_opec_100k_cut"
+      ],
+      "additional_sources": [
+        {
+          "source": "Axios",
+          "url": "https://www.axios.com/2022/09/05/opec-cut-oil-production",
+          "title": "OPEC+ slashes oil production by 100K barrels per day"
+        }
+      ]
+    },
+    {
+      "candidate_id": "exp_oil_20221005_opec_2m_cut",
+      "event_theme": "crude_oil_related_events",
+      "event_name": "OPEC+ agrees 2 million barrel per day production cut",
+      "first_trigger_date": "2022-10-05",
+      "first_trigger_title": "OPEC+ agrees oil output cuts of 2 million barrels per day",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2022/10/05/white-house-races-to-block-expected-opec-production-cut.html",
+      "summary": "OPEC+ agreed a large production cut, drawing a White House response and moving oil-market expectations.",
+      "related_asset": "crude_oil",
+      "signal_direction": "bullish",
+      "reasoning": "A large supply cut can raise expected crude-oil prices.",
+      "signal_confidence": 0.55,
+      "first_trigger_confidence": 0.65,
+      "source_count": 1,
+      "source_quality": "financial_news",
+      "selection_criteria": [
+        "supply",
+        "abnormal_price_movement",
+        "market_moving_financial_news"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "notes": "Expansion candidate. 501018 is only an A-share proxy, not direct crude exposure.",
+      "dedupe_key": "2022-10-05|crude_oil|opec_agrees_million_barrel_per_day_produ",
+      "merged_candidate_ids": [
+        "exp_oil_20221005_opec_2m_cut"
+      ],
+      "additional_sources": [
+        {
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2022/10/05/white-house-races-to-block-expected-opec-production-cut.html",
+          "title": "OPEC+ agrees oil output cuts of 2 million barrels per day"
+        }
+      ]
+    },
+    {
+      "candidate_id": "exp_oil_20230402_opec_surprise_cuts",
+      "event_theme": "crude_oil_related_events",
+      "event_name": "OPEC+ countries announce surprise voluntary production cuts",
+      "first_trigger_date": "2023-04-02",
+      "first_trigger_title": "OPEC Monthly Oil Market Report April 2023",
+      "source": "OPEC",
+      "url": "https://www.opec.org/assets/assetdb/momr-april-2023.pdf",
+      "summary": "Several OPEC+ countries announced additional voluntary production cuts in April 2023.",
+      "related_asset": "crude_oil",
+      "signal_direction": "bullish",
+      "reasoning": "Unexpected voluntary supply cuts can lift crude-oil risk premia.",
+      "signal_confidence": 0.55,
+      "first_trigger_confidence": 0.6,
+      "source_count": 1,
+      "source_quality": "official",
+      "selection_criteria": [
+        "supply",
+        "market_moving_official_statement"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "notes": "Expansion candidate. 501018 is only an A-share proxy, not direct crude exposure.",
+      "dedupe_key": "2023-04-02|crude_oil|opec_countries_announce_surprise_volunta",
+      "merged_candidate_ids": [
+        "exp_oil_20230402_opec_surprise_cuts"
+      ],
+      "additional_sources": [
+        {
+          "source": "OPEC",
+          "url": "https://www.opec.org/assets/assetdb/momr-april-2023.pdf",
+          "title": "OPEC Monthly Oil Market Report April 2023"
+        }
+      ]
+    },
+    {
+      "candidate_id": "exp_oil_20231007_israel_hamas_oil_risk",
+      "event_theme": "crude_oil_related_events",
+      "event_name": "Israel-Hamas war raises Middle East oil-risk premium",
+      "first_trigger_date": "2023-10-07",
+      "first_trigger_title": "Mideast crisis a new risk for volatile oil prices",
+      "source": "Axios",
+      "url": "https://www.axios.com/2023/10/10/oil-prices-israel-hamas-war",
+      "summary": "The Israel-Hamas war raised concerns that broader regional escalation could affect oil markets.",
+      "related_asset": "crude_oil",
+      "signal_direction": "bullish",
+      "reasoning": "Middle East conflict risk can increase crude-oil geopolitical risk premia.",
+      "signal_confidence": 0.45,
+      "first_trigger_confidence": 0.6,
+      "source_count": 1,
+      "source_quality": "financial_news",
+      "selection_criteria": [
+        "war_geopolitics",
+        "market_moving_financial_news"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "notes": "Expansion candidate. 501018 is only an A-share proxy, not direct crude exposure.",
+      "dedupe_key": "2023-10-07|crude_oil|israel_hamas_war_raises_middle_east_oil_",
+      "merged_candidate_ids": [
+        "exp_oil_20231007_israel_hamas_oil_risk"
+      ],
+      "additional_sources": [
+        {
+          "source": "Axios",
+          "url": "https://www.axios.com/2023/10/10/oil-prices-israel-hamas-war",
+          "title": "Mideast crisis a new risk for volatile oil prices"
+        }
+      ]
+    },
+    {
+      "candidate_id": "exp_oil_20231130_opec_voluntary_cuts",
+      "event_theme": "crude_oil_related_events",
+      "event_name": "OPEC+ announces additional voluntary production cuts for 2024",
+      "first_trigger_date": "2023-11-30",
+      "first_trigger_title": "OPEC press releases 2023",
+      "source": "OPEC",
+      "url": "https://www.opec.org/press-releases-2023.html",
+      "summary": "OPEC+ countries announced additional voluntary cuts totaling about 2.2 mb/d for early 2024.",
+      "related_asset": "crude_oil",
+      "signal_direction": "bullish",
+      "reasoning": "Additional production cuts can support crude prices, though voluntary compliance risk remains.",
+      "signal_confidence": 0.45,
+      "first_trigger_confidence": 0.6,
+      "source_count": 1,
+      "source_quality": "official",
+      "selection_criteria": [
+        "supply",
+        "market_moving_official_statement"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "notes": "Expansion candidate. 501018 is only an A-share proxy, not direct crude exposure.",
+      "dedupe_key": "2023-11-30|crude_oil|opec_additional_voluntary_production_cut",
+      "merged_candidate_ids": [
+        "exp_oil_20231130_opec_voluntary_cuts"
+      ],
+      "additional_sources": [
+        {
+          "source": "OPEC",
+          "url": "https://www.opec.org/press-releases-2023.html",
+          "title": "OPEC press releases 2023"
+        }
+      ]
+    },
+    {
+      "candidate_id": "exp_oil_20240303_opec_extends_q2_cuts",
+      "event_theme": "crude_oil_related_events",
+      "event_name": "Several OPEC+ countries extend voluntary cuts for second quarter 2024",
+      "first_trigger_date": "2024-03-03",
+      "first_trigger_title": "Several OPEC+ countries announce extension of additional voluntary cuts",
+      "source": "OPEC",
+      "url": "https://www.opec.org/pr-detail/4-03-mar-2024.html",
+      "summary": "Several OPEC+ countries announced extension of additional voluntary cuts totaling 2.2 mb/d for Q2 2024.",
+      "related_asset": "crude_oil",
+      "signal_direction": "bullish",
+      "reasoning": "Extended supply restraint can support crude-oil prices.",
+      "signal_confidence": 0.45,
+      "first_trigger_confidence": 0.65,
+      "source_count": 1,
+      "source_quality": "official",
+      "selection_criteria": [
+        "supply",
+        "market_moving_official_statement"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "notes": "Expansion candidate. 501018 is only an A-share proxy, not direct crude exposure.",
+      "dedupe_key": "2024-03-03|crude_oil|several_opec_countries_extend_voluntary_",
+      "merged_candidate_ids": [
+        "exp_oil_20240303_opec_extends_q2_cuts"
+      ],
+      "additional_sources": [
+        {
+          "source": "OPEC",
+          "url": "https://www.opec.org/pr-detail/4-03-mar-2024.html",
+          "title": "Several OPEC+ countries announce extension of additional voluntary cuts"
+        }
+      ]
+    },
+    {
+      "candidate_id": "exp_oil_20240602_opec_extends_2025",
+      "event_theme": "crude_oil_related_events",
+      "event_name": "OPEC+ extends collective crude production cuts into 2025",
+      "first_trigger_date": "2024-06-02",
+      "first_trigger_title": "Oil alliance OPEC+ extends collective crude production cuts into 2025",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2024/06/02/opec-oil-alliance-sets-crude-production-quotas-for-2025.html",
+      "summary": "OPEC+ extended supply-management commitments and voluntary cuts into 2025.",
+      "related_asset": "crude_oil",
+      "signal_direction": "bullish",
+      "reasoning": "Extended production cuts can support crude prices through tighter expected supply.",
+      "signal_confidence": 0.45,
+      "first_trigger_confidence": 0.6,
+      "source_count": 1,
+      "source_quality": "financial_news",
+      "selection_criteria": [
+        "supply",
+        "market_moving_financial_news"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "notes": "Expansion candidate. 501018 is only an A-share proxy, not direct crude exposure.",
+      "dedupe_key": "2024-06-02|crude_oil|opec_extends_collective_crude_production",
+      "merged_candidate_ids": [
+        "exp_oil_20240602_opec_extends_2025"
+      ],
+      "additional_sources": [
+        {
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2024/06/02/opec-oil-alliance-sets-crude-production-quotas-for-2025.html",
+          "title": "Oil alliance OPEC+ extends collective crude production cuts into 2025"
+        }
+      ]
+    },
+    {
+      "candidate_id": "exp_oil_20250120_trump_energy_emergency",
+      "event_theme": "crude_oil_related_events",
+      "event_name": "Trump declares a national energy emergency",
+      "first_trigger_date": "2025-01-20",
+      "first_trigger_title": "Declaring a National Energy Emergency",
+      "source": "White House",
+      "url": "https://www.whitehouse.gov/presidential-actions/2025/01/declaring-a-national-energy-emergency/",
+      "summary": "Trump declared a national energy emergency focused on US energy supply, infrastructure, and permitting.",
+      "related_asset": "crude_oil",
+      "signal_direction": "bearish",
+      "reasoning": "Policy aimed at increasing energy supply can pressure oil prices, though implementation timing is uncertain.",
+      "signal_confidence": 0.35,
+      "first_trigger_confidence": 0.7,
+      "source_count": 1,
+      "source_quality": "official",
+      "selection_criteria": [
+        "supply",
+        "major_company_industry_policy",
+        "market_moving_official_statement"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "notes": "Current-term Trump input in an oil theme. 501018 is only an A-share proxy, not direct crude exposure.",
+      "dedupe_key": "2025-01-20|crude_oil|declares_national_energy_emergency",
+      "merged_candidate_ids": [
+        "exp_oil_20250120_trump_energy_emergency"
+      ],
+      "additional_sources": [
+        {
+          "source": "White House",
+          "url": "https://www.whitehouse.gov/presidential-actions/2025/01/declaring-a-national-energy-emergency/",
+          "title": "Declaring a National Energy Emergency"
+        }
+      ]
+    },
+    {
+      "candidate_id": "exp_semi_20200515_huawei_fdpr",
+      "event_theme": "semiconductor_related_events",
+      "event_name": "Commerce tightens Huawei foreign-produced direct product rule",
+      "first_trigger_date": "2020-05-15",
+      "first_trigger_title": "Commerce addresses Huawei's efforts to undermine Entity List",
+      "source": "US Department of Commerce",
+      "url": "https://2017-2021.commerce.gov/news/press-releases/2020/05/commerce-addresses-huaweis-efforts-undermine-entity-list-restricts.html",
+      "summary": "Commerce restricted Huawei's access to semiconductors made with US software and technology.",
+      "related_asset": "semiconductor",
+      "signal_direction": "bearish",
+      "reasoning": "Export controls can disrupt semiconductor supply chains and China-linked demand.",
+      "signal_confidence": 0.5,
+      "first_trigger_confidence": 0.7,
+      "source_count": 1,
+      "source_quality": "official",
+      "selection_criteria": [
+        "export_controls",
+        "major_company_industry_policy",
+        "market_moving_official_statement"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "notes": "Expansion candidate; not a Trump current-term event.",
+      "dedupe_key": "2020-05-15|semiconductor|commerce_tightens_huawei_foreign_produce",
+      "merged_candidate_ids": [
+        "exp_semi_20200515_huawei_fdpr"
+      ],
+      "additional_sources": [
+        {
+          "source": "US Department of Commerce",
+          "url": "https://2017-2021.commerce.gov/news/press-releases/2020/05/commerce-addresses-huaweis-efforts-undermine-entity-list-restricts.html",
+          "title": "Commerce addresses Huawei's efforts to undermine Entity List"
+        }
+      ]
+    },
+    {
+      "candidate_id": "exp_semi_20220831_nvidia_a100_h100_restriction",
+      "event_theme": "semiconductor_related_events",
+      "event_name": "US restricts Nvidia A100 and H100 AI-chip exports to China",
+      "first_trigger_date": "2022-08-31",
+      "first_trigger_title": "Nvidia stock falls after US government restricts chip sales to China",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2022/08/31/nvidia-stock-falls-after-us-government-restricts-chip-sales-to-china.html",
+      "summary": "Nvidia disclosed a new license requirement affecting A100 and H100 exports to China and Russia.",
+      "related_asset": "semiconductor",
+      "signal_direction": "bearish",
+      "reasoning": "AI-chip export restrictions can reduce China-related revenue and increase policy risk for semiconductor firms.",
+      "signal_confidence": 0.55,
+      "first_trigger_confidence": 0.65,
+      "source_count": 1,
+      "source_quality": "financial_news_plus_company_filing",
+      "selection_criteria": [
+        "export_controls",
+        "abnormal_price_movement",
+        "market_moving_financial_news"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "notes": "Expansion candidate; source should be checked against the original SEC filing before production use.",
+      "dedupe_key": "2022-08-31|semiconductor|restricts_nvidia_a100_h100_chip_exports_",
+      "merged_candidate_ids": [
+        "exp_semi_20220831_nvidia_a100_h100_restriction"
+      ],
+      "additional_sources": [
+        {
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2022/08/31/nvidia-stock-falls-after-us-government-restricts-chip-sales-to-china.html",
+          "title": "Nvidia stock falls after US government restricts chip sales to China"
+        }
+      ]
+    },
+    {
+      "candidate_id": "exp_semi_20230331_japan_chip_equipment_controls",
+      "event_theme": "semiconductor_related_events",
+      "event_name": "Japan restricts chipmaking equipment exports",
+      "first_trigger_date": "2023-03-31",
+      "first_trigger_title": "Japan restricts chipmaking equipment exports as it aligns with US China curbs",
+      "source": "Reuters via Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/japan-to-restrict-chipmaking-equipment-exports-aligning-it-with-us-china-curbs-3045739",
+      "summary": "Japan announced restrictions on exports of semiconductor manufacturing equipment, aligning with US-led China curbs.",
+      "related_asset": "semiconductor",
+      "signal_direction": "bearish",
+      "reasoning": "Multilateral equipment controls can tighten supply-chain and policy constraints for semiconductor manufacturing.",
+      "signal_confidence": 0.45,
+      "first_trigger_confidence": 0.6,
+      "source_count": 1,
+      "source_quality": "financial_news",
+      "selection_criteria": [
+        "export_controls",
+        "major_company_industry_policy",
+        "market_moving_financial_news"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "notes": "Expansion candidate; verify against original government publication before production use.",
+      "dedupe_key": "2023-03-31|semiconductor|japan_restricts_chipmaking_equipment_exp",
+      "merged_candidate_ids": [
+        "exp_semi_20230331_japan_chip_equipment_controls"
+      ],
+      "additional_sources": [
+        {
+          "source": "Reuters via Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/japan-to-restrict-chipmaking-equipment-exports-aligning-it-with-us-china-curbs-3045739",
+          "title": "Japan restricts chipmaking equipment exports as it aligns with US China curbs"
+        }
+      ]
+    },
+    {
+      "candidate_id": "exp_semi_20230809_outbound_investment_eo",
+      "event_theme": "semiconductor_related_events",
+      "event_name": "Biden signs outbound investment restrictions targeting China technology",
+      "first_trigger_date": "2023-08-09",
+      "first_trigger_title": "Biden signs order limiting US investment in some Chinese tech",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2023/08/09/biden-to-sign-executive-order-aimed-at-restricting-china-investments.html",
+      "summary": "The United States announced outbound investment restrictions covering semiconductors, AI, and quantum technologies in China.",
+      "related_asset": "semiconductor",
+      "signal_direction": "bearish",
+      "reasoning": "Investment restrictions can limit capital and know-how transfer into semiconductor ecosystems linked to China.",
+      "signal_confidence": 0.45,
+      "first_trigger_confidence": 0.6,
+      "source_count": 1,
+      "source_quality": "financial_news",
+      "selection_criteria": [
+        "export_controls",
+        "major_company_industry_policy",
+        "market_moving_financial_news"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "notes": "Expansion candidate; verify against official Executive Order text before production use.",
+      "dedupe_key": "2023-08-09|semiconductor|biden_signs_outbound_investment_restrict",
+      "merged_candidate_ids": [
+        "exp_semi_20230809_outbound_investment_eo"
+      ],
+      "additional_sources": [
+        {
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2023/08/09/biden-to-sign-executive-order-aimed-at-restricting-china-investments.html",
+          "title": "Biden signs order limiting US investment in some Chinese tech"
+        }
+      ]
+    },
+    {
+      "candidate_id": "exp_semi_20230922_chips_guardrails",
+      "event_theme": "semiconductor_related_events",
+      "event_name": "Commerce finalizes CHIPS Act national security guardrails",
+      "first_trigger_date": "2023-09-22",
+      "first_trigger_title": "CHIPS for America guardrails final rule",
+      "source": "NIST",
+      "url": "https://www.nist.gov/document/external-deck-guardrails-final-rule",
+      "summary": "Commerce finalized national security guardrails for CHIPS Act funding, restricting some expansion in countries of concern.",
+      "related_asset": "semiconductor",
+      "signal_direction": "uncertain",
+      "reasoning": "Guardrails support domestic capacity but restrict China-linked expansion, creating mixed effects.",
+      "signal_confidence": 0.35,
+      "first_trigger_confidence": 0.55,
+      "source_count": 1,
+      "source_quality": "official",
+      "selection_criteria": [
+        "major_company_industry_policy",
+        "export_controls"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "notes": "Expansion candidate; source URL should be manually reviewed before production use.",
+      "dedupe_key": "2023-09-22|semiconductor|commerce_finalizes_chips_act_national_se",
+      "merged_candidate_ids": [
+        "exp_semi_20230922_chips_guardrails"
+      ],
+      "additional_sources": [
+        {
+          "source": "NIST",
+          "url": "https://www.nist.gov/document/external-deck-guardrails-final-rule",
+          "title": "CHIPS for America guardrails final rule"
+        }
+      ]
+    },
+    {
+      "candidate_id": "exp_semi_20240320_intel_chips_terms",
+      "event_theme": "semiconductor_related_events",
+      "event_name": "Commerce announces preliminary CHIPS terms with Intel",
+      "first_trigger_date": "2024-03-20",
+      "first_trigger_title": "Commerce announces preliminary terms with Intel",
+      "source": "US Department of Commerce",
+      "url": "https://www.commerce.gov/news/press-releases/2024/03/biden-harris-administration-announces-preliminary-terms-intel-support",
+      "summary": "Commerce announced preliminary CHIPS Act funding terms to support Intel semiconductor manufacturing investments.",
+      "related_asset": "semiconductor",
+      "signal_direction": "bullish",
+      "reasoning": "Large semiconductor industrial policy support can improve sector investment sentiment.",
+      "signal_confidence": 0.4,
+      "first_trigger_confidence": 0.65,
+      "source_count": 1,
+      "source_quality": "official",
+      "selection_criteria": [
+        "major_company_industry_policy",
+        "market_moving_official_statement"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "notes": "Expansion candidate; source URL should be manually reviewed before production use.",
+      "dedupe_key": "2024-03-20|semiconductor|commerce_preliminary_chips_terms_intel",
+      "merged_candidate_ids": [
+        "exp_semi_20240320_intel_chips_terms"
+      ],
+      "additional_sources": [
+        {
+          "source": "US Department of Commerce",
+          "url": "https://www.commerce.gov/news/press-releases/2024/03/biden-harris-administration-announces-preliminary-terms-intel-support",
+          "title": "Commerce announces preliminary terms with Intel"
+        }
+      ]
+    },
+    {
+      "candidate_id": "exp_semi_20240403_taiwan_earthquake",
+      "event_theme": "semiconductor_related_events",
+      "event_name": "Taiwan earthquake threatens global chip hub",
+      "first_trigger_date": "2024-04-03",
+      "first_trigger_title": "Taiwan earthquake threatens world's biggest chip hub",
+      "source": "Axios",
+      "url": "https://www.axios.com/2024/04/03/taiwan-earthquake-chip-maker-hub",
+      "summary": "A major Taiwan earthquake raised concerns about disruption to TSMC and the global semiconductor supply chain.",
+      "related_asset": "semiconductor",
+      "signal_direction": "bearish",
+      "reasoning": "Physical disruption risk in Taiwan can pressure semiconductor supply-chain sentiment.",
+      "signal_confidence": 0.45,
+      "first_trigger_confidence": 0.65,
+      "source_count": 1,
+      "source_quality": "financial_news",
+      "selection_criteria": [
+        "supply_chain",
+        "abnormal_price_movement",
+        "market_moving_financial_news"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "notes": "Expansion candidate; verify operational impact before production use.",
+      "dedupe_key": "2024-04-03|semiconductor|taiwan_earthquake_threatens_global_chip_",
+      "merged_candidate_ids": [
+        "exp_semi_20240403_taiwan_earthquake"
+      ],
+      "additional_sources": [
+        {
+          "source": "Axios",
+          "url": "https://www.axios.com/2024/04/03/taiwan-earthquake-chip-maker-hub",
+          "title": "Taiwan earthquake threatens world's biggest chip hub"
+        }
+      ]
+    },
+    {
+      "candidate_id": "exp_semi_20240408_tsmc_chips_terms",
+      "event_theme": "semiconductor_related_events",
+      "event_name": "Commerce announces preliminary CHIPS terms with TSMC Arizona",
+      "first_trigger_date": "2024-04-08",
+      "first_trigger_title": "Commerce announces preliminary terms with TSMC",
+      "source": "US Department of Commerce",
+      "url": "https://www.commerce.gov/news/press-releases/2024/04/biden-harris-administration-announces-preliminary-terms-tsmc-expanded",
+      "summary": "Commerce announced preliminary CHIPS Act terms with TSMC Arizona and expanded US advanced-node investment.",
+      "related_asset": "semiconductor",
+      "signal_direction": "bullish",
+      "reasoning": "Major industrial-policy support and advanced-node investment can support semiconductor sentiment.",
+      "signal_confidence": 0.4,
+      "first_trigger_confidence": 0.65,
+      "source_count": 1,
+      "source_quality": "official",
+      "selection_criteria": [
+        "major_company_industry_policy",
+        "market_moving_official_statement"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "notes": "Expansion candidate; source URL should be manually reviewed before production use.",
+      "dedupe_key": "2024-04-08|semiconductor|commerce_preliminary_chips_terms_tsmc_ar",
+      "merged_candidate_ids": [
+        "exp_semi_20240408_tsmc_chips_terms"
+      ],
+      "additional_sources": [
+        {
+          "source": "US Department of Commerce",
+          "url": "https://www.commerce.gov/news/press-releases/2024/04/biden-harris-administration-announces-preliminary-terms-tsmc-expanded",
+          "title": "Commerce announces preliminary terms with TSMC"
+        }
+      ]
+    },
+    {
+      "candidate_id": "exp_semi_20240514_china_section301_semis",
+      "event_theme": "semiconductor_related_events",
+      "event_name": "US raises Section 301 tariffs on Chinese semiconductors",
+      "first_trigger_date": "2024-05-14",
+      "first_trigger_title": "President Biden takes action to protect American workers and businesses from China's unfair trade practices",
+      "source": "US Department of Commerce",
+      "url": "https://www.commerce.gov/news/fact-sheets/2024/05/fact-sheet-president-biden-takes-action-protect-american-workers-and",
+      "summary": "The US announced increased tariffs on selected Chinese imports, including semiconductors.",
+      "related_asset": "semiconductor",
+      "signal_direction": "uncertain",
+      "reasoning": "Tariffs can support protected domestic capacity but also raise supply-chain and retaliation risk.",
+      "signal_confidence": 0.35,
+      "first_trigger_confidence": 0.65,
+      "source_count": 1,
+      "source_quality": "official",
+      "selection_criteria": [
+        "tariffs",
+        "major_company_industry_policy",
+        "market_moving_official_statement"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "notes": "Expansion candidate; source URL should be manually reviewed before production use.",
+      "dedupe_key": "2024-05-14|semiconductor|raises_section_301_tariffs_chinese_semic",
+      "merged_candidate_ids": [
+        "exp_semi_20240514_china_section301_semis"
+      ],
+      "additional_sources": [
+        {
+          "source": "US Department of Commerce",
+          "url": "https://www.commerce.gov/news/fact-sheets/2024/05/fact-sheet-president-biden-takes-action-protect-american-workers-and",
+          "title": "President Biden takes action to protect American workers and businesses from China's unfair trade practices"
+        }
+      ]
+    },
+    {
+      "candidate_id": "exp_semi_20240906_netherlands_asml_controls",
+      "event_theme": "semiconductor_related_events",
+      "event_name": "Netherlands expands ASML export licensing requirements for China",
+      "first_trigger_date": "2024-09-06",
+      "first_trigger_title": "ASML needs licence to service some equipment in China",
+      "source": "Reuters via Investing.com",
+      "url": "https://www.investing.com/news/economy-news/asml-needs-licence-to-service-some-equipment-in-china-dutch-government-says-3610146",
+      "summary": "The Dutch government expanded licensing obligations affecting some ASML equipment and China service activity.",
+      "related_asset": "semiconductor",
+      "signal_direction": "bearish",
+      "reasoning": "Additional equipment-service controls can constrain semiconductor supply chains and increase policy risk.",
+      "signal_confidence": 0.45,
+      "first_trigger_confidence": 0.6,
+      "source_count": 1,
+      "source_quality": "financial_news",
+      "selection_criteria": [
+        "export_controls",
+        "major_company_industry_policy",
+        "market_moving_financial_news"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "notes": "Expansion candidate; verify against Dutch government source before production use.",
+      "dedupe_key": "2024-09-06|semiconductor|netherlands_expands_asml_export_licensin",
+      "merged_candidate_ids": [
+        "exp_semi_20240906_netherlands_asml_controls"
+      ],
+      "additional_sources": [
+        {
+          "source": "Reuters via Investing.com",
+          "url": "https://www.investing.com/news/economy-news/asml-needs-licence-to-service-some-equipment-in-china-dutch-government-says-3610146",
+          "title": "ASML needs licence to service some equipment in China"
+        }
+      ]
+    },
+    {
+      "candidate_id": "exp_semi_20241202_bis_advanced_node_controls",
+      "event_theme": "semiconductor_related_events",
+      "event_name": "Commerce strengthens export controls on advanced semiconductor production",
+      "first_trigger_date": "2024-12-02",
+      "first_trigger_title": "Commerce strengthens export controls to restrict China's capability to produce advanced semiconductors",
+      "source": "Bureau of Industry and Security",
+      "url": "https://www.bis.gov/press-release/commerce-strengthens-export-controls-restrict-chinas-capability-produce-advanced-semiconductors-military",
+      "summary": "BIS announced new controls on semiconductor manufacturing equipment, software tools, HBM, and Entity List additions.",
+      "related_asset": "semiconductor",
+      "signal_direction": "bearish",
+      "reasoning": "Expanded export controls can increase semiconductor policy risk and restrict China-linked supply chains.",
+      "signal_confidence": 0.5,
+      "first_trigger_confidence": 0.7,
+      "source_count": 1,
+      "source_quality": "official",
+      "selection_criteria": [
+        "export_controls",
+        "major_company_industry_policy",
+        "market_moving_official_statement"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "notes": "Expansion candidate; source URL should be manually reviewed before production use.",
+      "dedupe_key": "2024-12-02|semiconductor|commerce_strengthens_export_controls_adv",
+      "merged_candidate_ids": [
+        "exp_semi_20241202_bis_advanced_node_controls"
+      ],
+      "additional_sources": [
+        {
+          "source": "Bureau of Industry and Security",
+          "url": "https://www.bis.gov/press-release/commerce-strengthens-export-controls-restrict-chinas-capability-produce-advanced-semiconductors-military",
+          "title": "Commerce strengthens export controls to restrict China's capability to produce advanced semiconductors"
+        }
+      ]
+    },
+    {
+      "candidate_id": "exp_semi_20250303_tsmc_trump_investment",
+      "event_theme": "semiconductor_related_events",
+      "event_name": "Trump announces TSMC 100 billion dollar US investment",
+      "first_trigger_date": "2025-03-03",
+      "first_trigger_title": "Another Historic Investment Secured Under President Trump",
+      "source": "White House",
+      "url": "https://www.whitehouse.gov/releases/2025/03/another-historic-investment-secured-under-president-trump/",
+      "summary": "Trump and TSMC announced a $100 billion investment in US semiconductor manufacturing.",
+      "related_asset": "semiconductor",
+      "signal_direction": "bullish",
+      "reasoning": "Large semiconductor manufacturing investment can support sector sentiment, though it may also shift supply-chain geography.",
+      "signal_confidence": 0.4,
+      "first_trigger_confidence": 0.65,
+      "source_count": 1,
+      "source_quality": "official",
+      "selection_criteria": [
+        "major_company_industry_policy",
+        "market_moving_official_statement"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "notes": "Current-term Trump input in a semiconductor theme. | Deduped candidate: exp_trump_20250303_tsmc_investment",
+      "dedupe_key": "2025-03-03|semiconductor|tsmc_100_billion_dollar_investment",
+      "merged_candidate_ids": [
+        "exp_semi_20250303_tsmc_trump_investment",
+        "exp_trump_20250303_tsmc_investment"
+      ],
+      "additional_sources": [
+        {
+          "source": "White House",
+          "url": "https://www.whitehouse.gov/releases/2025/03/another-historic-investment-secured-under-president-trump/",
+          "title": "Another Historic Investment Secured Under President Trump"
+        }
+      ],
+      "asset_impacts": [
+        {
+          "asset_id": "semiconductor",
+          "signal_direction": "bullish",
+          "signal_confidence": 0.4,
+          "reasoning": "Large semiconductor manufacturing investment can support sector sentiment, though it may also shift supply-chain geography.",
+          "impact_summary": "Trump and TSMC announced a $100 billion investment in US semiconductor manufacturing."
+        }
+      ]
+    },
+    {
+      "candidate_id": "exp_semi_20250829_bis_fab_loophole",
+      "event_theme": "semiconductor_related_events",
+      "event_name": "BIS closes export-control loophole for foreign-owned semiconductor fabs in China",
+      "first_trigger_date": "2025-08-29",
+      "first_trigger_title": "Department of Commerce closes export controls loophole for foreign-owned semiconductor fabs in China",
+      "source": "Bureau of Industry and Security",
+      "url": "https://media.bis.gov/press-release/department-commerce-closes-export-controls-loophole-foreign-owned-semiconductor-fabs-china",
+      "summary": "BIS closed a Validated End-User program loophole affecting foreign-owned semiconductor fabs in China.",
+      "related_asset": "semiconductor",
+      "signal_direction": "bearish",
+      "reasoning": "Closing export-control exemptions can increase supply-chain constraints for China-linked fabs.",
+      "signal_confidence": 0.45,
+      "first_trigger_confidence": 0.65,
+      "source_count": 1,
+      "source_quality": "official",
+      "selection_criteria": [
+        "export_controls",
+        "major_company_industry_policy",
+        "market_moving_official_statement"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "notes": "Current-term Trump input in a semiconductor theme. | Deduped candidate: exp_trump_20250829_bis_fab_loophole",
+      "dedupe_key": "2025-08-29|semiconductor|bis_closes_export_control_loophole_forei",
+      "merged_candidate_ids": [
+        "exp_semi_20250829_bis_fab_loophole",
+        "exp_trump_20250829_bis_fab_loophole"
+      ],
+      "additional_sources": [
+        {
+          "source": "Bureau of Industry and Security",
+          "url": "https://media.bis.gov/press-release/department-commerce-closes-export-controls-loophole-foreign-owned-semiconductor-fabs-china",
+          "title": "Department of Commerce closes export controls loophole for foreign-owned semiconductor fabs in China"
+        }
+      ],
+      "asset_impacts": [
+        {
+          "asset_id": "semiconductor",
+          "signal_direction": "bearish",
+          "signal_confidence": 0.45,
+          "reasoning": "Closing export-control exemptions can increase supply-chain constraints for China-linked fabs.",
+          "impact_summary": "BIS closed a Validated End-User program loophole affecting foreign-owned semiconductor fabs in China."
+        }
+      ]
+    },
+    {
+      "candidate_id": "exp_trump_20250120_energy_emergency_multi",
+      "event_theme": "trump_related_events",
+      "event_name": "Trump declares a national energy emergency",
+      "first_trigger_date": "2025-01-20",
+      "first_trigger_title": "Declaring a National Energy Emergency",
+      "source": "White House",
+      "url": "https://www.whitehouse.gov/presidential-actions/2025/01/declaring-a-national-energy-emergency/",
+      "summary": "Trump declared a national energy emergency focused on energy supply, permitting, and infrastructure.",
+      "signal_direction": "uncertain",
+      "signal_confidence": 0.35,
+      "first_trigger_confidence": 0.7,
+      "source_count": 1,
+      "source_quality": "official",
+      "selection_criteria": [
+        "supply",
+        "major_company_industry_policy",
+        "market_moving_official_statement"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "asset_impacts": [
+        {
+          "asset_id": "crude_oil",
+          "signal_direction": "bearish",
+          "signal_confidence": 0.35,
+          "reasoning": "Policies intended to expand US energy supply can be bearish for oil prices over time.",
+          "impact_summary": "Energy supply and infrastructure policy mapped to the A-share oil proxy."
+        },
+        {
+          "asset_id": "gold",
+          "signal_direction": "uncertain",
+          "signal_confidence": 0.25,
+          "reasoning": "The direct gold impact is weaker and depends on inflation, dollar, and risk channels.",
+          "impact_summary": "Energy policy may affect inflation expectations but is not a direct gold catalyst."
+        }
+      ],
+      "notes": "Current-term Trump multi-asset candidate.",
+      "dedupe_key": "2025-01-20|crude_oil+gold|declares_national_energy_emergency",
+      "merged_candidate_ids": [
+        "exp_trump_20250120_energy_emergency_multi"
+      ],
+      "additional_sources": [
+        {
+          "source": "White House",
+          "url": "https://www.whitehouse.gov/presidential-actions/2025/01/declaring-a-national-energy-emergency/",
+          "title": "Declaring a National Energy Emergency"
+        }
+      ]
+    },
+    {
+      "candidate_id": "exp_trump_20250120_unleashing_energy",
+      "event_theme": "trump_related_events",
+      "event_name": "Trump signs Unleashing American Energy executive order",
+      "first_trigger_date": "2025-01-20",
+      "first_trigger_title": "Unleashing American Energy",
+      "source": "White House",
+      "url": "https://www.whitehouse.gov/presidential-actions/2025/01/unleashing-american-energy/",
+      "summary": "Trump directed agencies to unwind energy restrictions and support US energy and natural resources production.",
+      "related_asset": "crude_oil",
+      "signal_direction": "bearish",
+      "reasoning": "A policy shift toward more supply can pressure oil-price expectations, though implementation lag is material.",
+      "signal_confidence": 0.35,
+      "first_trigger_confidence": 0.7,
+      "source_count": 1,
+      "source_quality": "official",
+      "selection_criteria": [
+        "supply",
+        "major_company_industry_policy",
+        "market_moving_official_statement"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "notes": "Current-term Trump event.",
+      "dedupe_key": "2025-01-20|crude_oil|signs_unleashing_american_energy_executi",
+      "merged_candidate_ids": [
+        "exp_trump_20250120_unleashing_energy"
+      ],
+      "additional_sources": [
+        {
+          "source": "White House",
+          "url": "https://www.whitehouse.gov/presidential-actions/2025/01/unleashing-american-energy/",
+          "title": "Unleashing American Energy"
+        }
+      ]
+    },
+    {
+      "candidate_id": "exp_trump_20250211_section232_metals",
+      "event_theme": "trump_related_events",
+      "event_name": "Trump restores Section 232 steel and aluminum tariffs",
+      "first_trigger_date": "2025-02-11",
+      "first_trigger_title": "President Donald J. Trump restores Section 232 tariffs",
+      "source": "White House",
+      "url": "https://www.whitehouse.gov/fact-sheets/2025/02/fact-sheet-president-donald-j-trump-restores-section-232-tariffs/",
+      "summary": "Trump restored and expanded Section 232 tariffs on steel and aluminum imports.",
+      "signal_direction": "uncertain",
+      "signal_confidence": 0.35,
+      "first_trigger_confidence": 0.7,
+      "source_count": 1,
+      "source_quality": "official",
+      "selection_criteria": [
+        "tariffs",
+        "major_company_industry_policy",
+        "market_moving_official_statement"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "asset_impacts": [
+        {
+          "asset_id": "gold",
+          "signal_direction": "bullish",
+          "signal_confidence": 0.35,
+          "reasoning": "Tariff escalation can raise policy uncertainty and safe-haven demand.",
+          "impact_summary": "Trade shock mapped to gold safe-haven proxy."
+        },
+        {
+          "asset_id": "semiconductor",
+          "signal_direction": "bearish",
+          "signal_confidence": 0.3,
+          "reasoning": "Broad tariff escalation can pressure globally exposed manufacturing supply chains.",
+          "impact_summary": "Tariff shock mapped to semiconductor supply-chain sentiment."
+        }
+      ],
+      "notes": "Current-term Trump multi-asset candidate.",
+      "dedupe_key": "2025-02-11|gold+semiconductor|restores_section_232_steel_aluminum_tari",
+      "merged_candidate_ids": [
+        "exp_trump_20250211_section232_metals"
+      ],
+      "additional_sources": [
+        {
+          "source": "White House",
+          "url": "https://www.whitehouse.gov/fact-sheets/2025/02/fact-sheet-president-donald-j-trump-restores-section-232-tariffs/",
+          "title": "President Donald J. Trump restores Section 232 tariffs"
+        }
+      ]
+    },
+    {
+      "candidate_id": "exp_trump_20250213_fair_reciprocal_plan",
+      "event_theme": "trump_related_events",
+      "event_name": "Trump announces Fair and Reciprocal Plan on trade",
+      "first_trigger_date": "2025-02-13",
+      "first_trigger_title": "President Donald J. Trump announces Fair and Reciprocal Plan on trade",
+      "source": "White House",
+      "url": "https://www.whitehouse.gov/fact-sheets/2025/02/fact-sheet-president-donald-j-trump-announces-fair-and-reciprocal-plan-on-trade/",
+      "summary": "Trump ordered development of a comprehensive plan to counter non-reciprocal trade arrangements.",
+      "signal_direction": "uncertain",
+      "signal_confidence": 0.35,
+      "first_trigger_confidence": 0.7,
+      "source_count": 1,
+      "source_quality": "official",
+      "selection_criteria": [
+        "tariffs",
+        "major_company_industry_policy",
+        "market_moving_official_statement"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "asset_impacts": [
+        {
+          "asset_id": "gold",
+          "signal_direction": "bullish",
+          "signal_confidence": 0.4,
+          "reasoning": "Reciprocal-tariff risk can increase uncertainty and safe-haven demand.",
+          "impact_summary": "Trade-policy uncertainty mapped to gold."
+        },
+        {
+          "asset_id": "crude_oil",
+          "signal_direction": "uncertain",
+          "signal_confidence": 0.3,
+          "reasoning": "Tariffs can reduce demand expectations but alter energy flows and inflation channels.",
+          "impact_summary": "Trade policy mapped to oil-demand uncertainty."
+        },
+        {
+          "asset_id": "semiconductor",
+          "signal_direction": "bearish",
+          "signal_confidence": 0.35,
+          "reasoning": "Tariffs can raise supply-chain and end-demand risk for semiconductor firms.",
+          "impact_summary": "Tariff risk mapped to semiconductor proxy."
+        }
+      ],
+      "notes": "Current-term Trump multi-asset candidate.",
+      "dedupe_key": "2025-02-13|crude_oil+gold+semiconductor|fair_reciprocal_plan_trade",
+      "merged_candidate_ids": [
+        "exp_trump_20250213_fair_reciprocal_plan"
+      ],
+      "additional_sources": [
+        {
+          "source": "White House",
+          "url": "https://www.whitehouse.gov/fact-sheets/2025/02/fact-sheet-president-donald-j-trump-announces-fair-and-reciprocal-plan-on-trade/",
+          "title": "President Donald J. Trump announces Fair and Reciprocal Plan on trade"
+        }
+      ]
+    },
+    {
+      "candidate_id": "exp_trump_20250306_auto_tariff_adjustment",
+      "event_theme": "trump_related_events",
+      "event_name": "Trump adjusts Canada and Mexico tariffs to reduce auto-industry disruption",
+      "first_trigger_date": "2025-03-06",
+      "first_trigger_title": "Trump adjusts tariffs on Canada and Mexico to minimize disruption to the automotive industry",
+      "source": "White House",
+      "url": "https://www.whitehouse.gov/fact-sheets/2025/03/fact-sheet-president-donald-j-trump-adjusts-tariffs-on-canada-and-mexico-to-minimize-disruption-to-the-automotive-industry/",
+      "summary": "The White House announced adjustments to tariffs on Canada and Mexico linked to automotive supply chains and energy products.",
+      "signal_direction": "uncertain",
+      "signal_confidence": 0.3,
+      "first_trigger_confidence": 0.65,
+      "source_count": 1,
+      "source_quality": "official",
+      "selection_criteria": [
+        "tariffs",
+        "demand",
+        "major_company_industry_policy"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "asset_impacts": [
+        {
+          "asset_id": "crude_oil",
+          "signal_direction": "uncertain",
+          "signal_confidence": 0.25,
+          "reasoning": "Adjustments affecting Canadian energy imports and auto demand create mixed oil-proxy effects.",
+          "impact_summary": "Tariff adjustment mapped to oil-demand and energy-flow channels."
+        },
+        {
+          "asset_id": "semiconductor",
+          "signal_direction": "bullish",
+          "signal_confidence": 0.25,
+          "reasoning": "Reduced auto-supply disruption can modestly support auto-chip demand sentiment.",
+          "impact_summary": "Auto tariff adjustment mapped to semiconductor demand."
+        }
+      ],
+      "notes": "Current-term Trump multi-asset candidate.",
+      "dedupe_key": "2025-03-06|crude_oil+semiconductor|adjusts_canada_mexico_tariffs_reduce_aut",
+      "merged_candidate_ids": [
+        "exp_trump_20250306_auto_tariff_adjustment"
+      ],
+      "additional_sources": [
+        {
+          "source": "White House",
+          "url": "https://www.whitehouse.gov/fact-sheets/2025/03/fact-sheet-president-donald-j-trump-adjusts-tariffs-on-canada-and-mexico-to-minimize-disruption-to-the-automotive-industry/",
+          "title": "Trump adjusts tariffs on Canada and Mexico to minimize disruption to the automotive industry"
+        }
+      ]
+    },
+    {
+      "candidate_id": "exp_trump_20250326_auto_tariffs",
+      "event_theme": "trump_related_events",
+      "event_name": "Trump imposes tariffs on imported automobiles and parts",
+      "first_trigger_date": "2025-03-26",
+      "first_trigger_title": "Adjusting imports of automobiles and automobile parts into the United States",
+      "source": "White House",
+      "url": "https://www.whitehouse.gov/presidential-actions/2025/03/adjusting-imports-of-automobiles-and-autombile-parts-into-the-united-states/",
+      "summary": "Trump imposed Section 232 tariffs on imported automobiles and auto parts.",
+      "signal_direction": "uncertain",
+      "signal_confidence": 0.35,
+      "first_trigger_confidence": 0.65,
+      "source_count": 1,
+      "source_quality": "official",
+      "selection_criteria": [
+        "tariffs",
+        "major_company_industry_policy",
+        "market_moving_official_statement"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "asset_impacts": [
+        {
+          "asset_id": "semiconductor",
+          "signal_direction": "bearish",
+          "signal_confidence": 0.35,
+          "reasoning": "Auto tariffs can disrupt auto supply chains and chip demand expectations.",
+          "impact_summary": "Auto tariff shock mapped to semiconductor demand."
+        },
+        {
+          "asset_id": "crude_oil",
+          "signal_direction": "uncertain",
+          "signal_confidence": 0.25,
+          "reasoning": "Auto tariffs can alter vehicle demand and fuel demand, but direction is unclear.",
+          "impact_summary": "Auto tariff shock mapped to oil-demand uncertainty."
+        }
+      ],
+      "notes": "Current-term Trump multi-asset candidate.",
+      "dedupe_key": "2025-03-26|crude_oil+semiconductor|imposes_tariffs_imported_automobiles_par",
+      "merged_candidate_ids": [
+        "exp_trump_20250326_auto_tariffs"
+      ],
+      "additional_sources": [
+        {
+          "source": "White House",
+          "url": "https://www.whitehouse.gov/presidential-actions/2025/03/adjusting-imports-of-automobiles-and-autombile-parts-into-the-united-states/",
+          "title": "Adjusting imports of automobiles and automobile parts into the United States"
+        }
+      ]
+    },
+    {
+      "candidate_id": "exp_trump_20250409_reciprocal_tariff_modification",
+      "event_theme": "trump_related_events",
+      "event_name": "Trump modifies reciprocal tariff rates after retaliation and alignment",
+      "first_trigger_date": "2025-04-09",
+      "first_trigger_title": "Modifying reciprocal tariff rates to reflect trading partner retaliation and alignment",
+      "source": "White House",
+      "url": "https://www.whitehouse.gov/presidential-actions/2025/04/modifying-reciprocal-tariff-rates-to-reflect-trading-partner-retaliation-and-alignment/",
+      "summary": "Trump modified reciprocal tariff rates after retaliation by China and alignment steps by other trading partners.",
+      "signal_direction": "uncertain",
+      "signal_confidence": 0.35,
+      "first_trigger_confidence": 0.65,
+      "source_count": 1,
+      "source_quality": "official",
+      "selection_criteria": [
+        "tariffs",
+        "market_moving_official_statement"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "asset_impacts": [
+        {
+          "asset_id": "gold",
+          "signal_direction": "uncertain",
+          "signal_confidence": 0.35,
+          "reasoning": "Tariff escalation supports safe-haven demand, but pause/adjustment effects can reduce stress.",
+          "impact_summary": "Tariff modification mapped to gold safe-haven uncertainty."
+        },
+        {
+          "asset_id": "semiconductor",
+          "signal_direction": "uncertain",
+          "signal_confidence": 0.3,
+          "reasoning": "Tariff modification changes supply-chain risk but direction depends on country exposure.",
+          "impact_summary": "Tariff modification mapped to semiconductor supply-chain uncertainty."
+        },
+        {
+          "asset_id": "crude_oil",
+          "signal_direction": "uncertain",
+          "signal_confidence": 0.25,
+          "reasoning": "Tariff changes can shift demand expectations and global growth risk.",
+          "impact_summary": "Tariff modification mapped to oil-demand uncertainty."
+        }
+      ],
+      "notes": "Current-term Trump multi-asset candidate.",
+      "dedupe_key": "2025-04-09|crude_oil+gold+semiconductor|modifies_reciprocal_tariff_rates_after_r",
+      "merged_candidate_ids": [
+        "exp_trump_20250409_reciprocal_tariff_modification"
+      ],
+      "additional_sources": [
+        {
+          "source": "White House",
+          "url": "https://www.whitehouse.gov/presidential-actions/2025/04/modifying-reciprocal-tariff-rates-to-reflect-trading-partner-retaliation-and-alignment/",
+          "title": "Modifying reciprocal tariff rates to reflect trading partner retaliation and alignment"
+        }
+      ]
+    },
+    {
+      "candidate_id": "exp_trump_20250429_domestic_auto_offset",
+      "event_theme": "trump_related_events",
+      "event_name": "Trump incentivizes domestic automobile production with tariff offsets",
+      "first_trigger_date": "2025-04-29",
+      "first_trigger_title": "President Donald J. Trump incentivizes domestic automobile production",
+      "source": "White House",
+      "url": "https://www.whitehouse.gov/fact-sheets/2025/04/fact-sheet-president-donald-j-trump-incentivizes-domestic-automobile-production/",
+      "summary": "Trump announced offsets to a portion of tariffs for parts used in US-assembled automobiles.",
+      "related_asset": "semiconductor",
+      "signal_direction": "uncertain",
+      "reasoning": "Auto tariff offsets can reduce supply-chain stress but may still reshape demand and sourcing.",
+      "signal_confidence": 0.25,
+      "first_trigger_confidence": 0.6,
+      "source_count": 1,
+      "source_quality": "official",
+      "selection_criteria": [
+        "tariffs",
+        "major_company_industry_policy"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "notes": "Current-term Trump event.",
+      "dedupe_key": "2025-04-29|semiconductor|incentivizes_domestic_automobile_product",
+      "merged_candidate_ids": [
+        "exp_trump_20250429_domestic_auto_offset"
+      ],
+      "additional_sources": [
+        {
+          "source": "White House",
+          "url": "https://www.whitehouse.gov/fact-sheets/2025/04/fact-sheet-president-donald-j-trump-incentivizes-domestic-automobile-production/",
+          "title": "President Donald J. Trump incentivizes domestic automobile production"
+        }
+      ]
+    },
+    {
+      "candidate_id": "exp_trump_20250530_made_in_usa_industrial_policy",
+      "event_theme": "trump_related_events",
+      "event_name": "Trump administration highlights Made in the USA industrial investment push",
+      "first_trigger_date": "2025-05-30",
+      "first_trigger_title": "Made in the USA: President Trump's vision is revitalizing American industry",
+      "source": "White House",
+      "url": "https://www.whitehouse.gov/releases/2025/05/made-in-the-usa-president-trumps-vision-is-revitalizing-american-industry/",
+      "summary": "The White House highlighted manufacturing, energy infrastructure, AI infrastructure, and semiconductor investment announcements.",
+      "signal_direction": "uncertain",
+      "signal_confidence": 0.3,
+      "first_trigger_confidence": 0.55,
+      "source_count": 1,
+      "source_quality": "official",
+      "selection_criteria": [
+        "major_company_industry_policy",
+        "demand",
+        "market_moving_official_statement"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "asset_impacts": [
+        {
+          "asset_id": "semiconductor",
+          "signal_direction": "bullish",
+          "signal_confidence": 0.3,
+          "reasoning": "Industrial and AI infrastructure investment can support semiconductor demand.",
+          "impact_summary": "Manufacturing and AI infrastructure investment mapped to semiconductor proxy."
+        },
+        {
+          "asset_id": "crude_oil",
+          "signal_direction": "bullish",
+          "signal_confidence": 0.25,
+          "reasoning": "Energy infrastructure and manufacturing growth can support energy-demand expectations.",
+          "impact_summary": "Industrial investment mapped to energy-demand channel."
+        }
+      ],
+      "notes": "Current-term Trump multi-asset candidate.",
+      "dedupe_key": "2025-05-30|crude_oil+semiconductor|administration_highlights_made_usa_indus",
+      "merged_candidate_ids": [
+        "exp_trump_20250530_made_in_usa_industrial_policy"
+      ],
+      "additional_sources": [
+        {
+          "source": "White House",
+          "url": "https://www.whitehouse.gov/releases/2025/05/made-in-the-usa-president-trumps-vision-is-revitalizing-american-industry/",
+          "title": "Made in the USA: President Trump's vision is revitalizing American industry"
+        }
+      ]
+    },
+    {
+      "candidate_id": "exp_trump_20250612_micron_investment",
+      "event_theme": "trump_related_events",
+      "event_name": "Trump administration announces Micron advanced memory investment",
+      "first_trigger_date": "2025-06-12",
+      "first_trigger_title": "Micron announces massive chips investment, onshoring production",
+      "source": "White House",
+      "url": "https://www.whitehouse.gov/releases/2025/06/micron-announces-massive-chips-investment-onshoring-production/",
+      "summary": "The Trump administration announced Micron's $200 billion investment commitment tied to advanced memory production.",
+      "related_asset": "semiconductor",
+      "signal_direction": "bullish",
+      "reasoning": "Large advanced-memory investment can support semiconductor industrial-policy sentiment.",
+      "signal_confidence": 0.4,
+      "first_trigger_confidence": 0.65,
+      "source_count": 1,
+      "source_quality": "official",
+      "selection_criteria": [
+        "major_company_industry_policy",
+        "market_moving_official_statement"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "notes": "Current-term Trump event.",
+      "dedupe_key": "2025-06-12|semiconductor|administration_micron_advanced_memory_in",
+      "merged_candidate_ids": [
+        "exp_trump_20250612_micron_investment"
+      ],
+      "additional_sources": [
+        {
+          "source": "White House",
+          "url": "https://www.whitehouse.gov/releases/2025/06/micron-announces-massive-chips-investment-onshoring-production/",
+          "title": "Micron announces massive chips investment, onshoring production"
+        }
+      ]
+    },
+    {
+      "candidate_id": "exp_trump_20250905_reciprocal_scope",
+      "event_theme": "trump_related_events",
+      "event_name": "Trump modifies reciprocal tariff scope and trade-deal implementation procedures",
+      "first_trigger_date": "2025-09-05",
+      "first_trigger_title": "Trump modifies the scope of reciprocal tariffs and establishes procedures for implementing trade deals",
+      "source": "White House",
+      "url": "https://www.whitehouse.gov/fact-sheets/2025/09/fact-sheet-president-donald-j-trump-modifies-the-scope-of-reciprocal-tariffs-and-establishes-procedures-for-implementing-trade-deals/",
+      "summary": "Trump modified reciprocal tariff scope and set a framework for implementing trade deals.",
+      "signal_direction": "uncertain",
+      "signal_confidence": 0.3,
+      "first_trigger_confidence": 0.6,
+      "source_count": 1,
+      "source_quality": "official",
+      "selection_criteria": [
+        "tariffs",
+        "market_moving_official_statement"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "asset_impacts": [
+        {
+          "asset_id": "gold",
+          "signal_direction": "uncertain",
+          "signal_confidence": 0.3,
+          "reasoning": "Tariff-scope changes can alter risk appetite in either direction.",
+          "impact_summary": "Tariff framework update mapped to gold risk channel."
+        },
+        {
+          "asset_id": "semiconductor",
+          "signal_direction": "uncertain",
+          "signal_confidence": 0.3,
+          "reasoning": "Procedures for trade deals can either ease or reinforce semiconductor supply-chain restrictions.",
+          "impact_summary": "Tariff framework update mapped to semiconductor supply-chain risk."
+        }
+      ],
+      "notes": "Current-term Trump multi-asset candidate.",
+      "dedupe_key": "2025-09-05|gold+semiconductor|modifies_reciprocal_tariff_scope_trade_d",
+      "merged_candidate_ids": [
+        "exp_trump_20250905_reciprocal_scope"
+      ],
+      "additional_sources": [
+        {
+          "source": "White House",
+          "url": "https://www.whitehouse.gov/fact-sheets/2025/09/fact-sheet-president-donald-j-trump-modifies-the-scope-of-reciprocal-tariffs-and-establishes-procedures-for-implementing-trade-deals/",
+          "title": "Trump modifies the scope of reciprocal tariffs and establishes procedures for implementing trade deals"
+        }
+      ]
+    },
+    {
+      "candidate_id": "exp_trump_20251017_medium_heavy_vehicle_tariffs",
+      "event_theme": "trump_related_events",
+      "event_name": "Trump imposes tariffs on medium and heavy-duty vehicles, parts, and buses",
+      "first_trigger_date": "2025-10-17",
+      "first_trigger_title": "Trump addresses the threat to national security from imports of medium and heavy-duty vehicles, parts, and buses",
+      "source": "White House",
+      "url": "https://www.whitehouse.gov/fact-sheets/2025/10/fact-sheet-president-donald-j-trump-addresses-the-threat-to-national-security-from-imports-of-medium-and-heavy-duty-vehicles-parts-and-buses/",
+      "summary": "Trump invoked Section 232 to impose tariffs on medium and heavy-duty vehicles, parts, and buses.",
+      "signal_direction": "uncertain",
+      "signal_confidence": 0.3,
+      "first_trigger_confidence": 0.6,
+      "source_count": 1,
+      "source_quality": "official",
+      "selection_criteria": [
+        "tariffs",
+        "major_company_industry_policy"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "asset_impacts": [
+        {
+          "asset_id": "semiconductor",
+          "signal_direction": "uncertain",
+          "signal_confidence": 0.25,
+          "reasoning": "Vehicle tariffs can reshape commercial vehicle demand and electronic component supply chains.",
+          "impact_summary": "Vehicle tariff shock mapped to semiconductor demand."
+        },
+        {
+          "asset_id": "crude_oil",
+          "signal_direction": "uncertain",
+          "signal_confidence": 0.25,
+          "reasoning": "Commercial vehicle tariffs can affect freight and fuel demand, but timing and direction are uncertain.",
+          "impact_summary": "Vehicle tariff shock mapped to fuel-demand uncertainty."
+        }
+      ],
+      "notes": "Current-term Trump multi-asset candidate.",
+      "dedupe_key": "2025-10-17|crude_oil+semiconductor|imposes_tariffs_medium_heavy_duty_vehicl",
+      "merged_candidate_ids": [
+        "exp_trump_20251017_medium_heavy_vehicle_tariffs"
+      ],
+      "additional_sources": [
+        {
+          "source": "White House",
+          "url": "https://www.whitehouse.gov/fact-sheets/2025/10/fact-sheet-president-donald-j-trump-addresses-the-threat-to-national-security-from-imports-of-medium-and-heavy-duty-vehicles-parts-and-buses/",
+          "title": "Trump addresses the threat to national security from imports of medium and heavy-duty vehicles, parts, and buses"
+        }
+      ]
+    },
+    {
+      "candidate_id": "exp_trump_20260319_us_japan_alliance",
+      "event_theme": "trump_related_events",
+      "event_name": "Trump announces US-Japan alliance economic-security initiatives",
+      "first_trigger_date": "2026-03-19",
+      "first_trigger_title": "Trump strengthens US-Japan alliance for the benefit of all Americans",
+      "source": "White House",
+      "url": "https://www.whitehouse.gov/fact-sheets/2026/03/fact-sheet-president-donald-j-trump-strengthens-u-s-japan-alliance-for-the-benefit-of-all-americans/",
+      "summary": "Trump and Japan announced initiatives linked to economic security, energy, and investment.",
+      "signal_direction": "uncertain",
+      "signal_confidence": 0.25,
+      "first_trigger_confidence": 0.55,
+      "source_count": 1,
+      "source_quality": "official",
+      "selection_criteria": [
+        "major_company_industry_policy",
+        "demand",
+        "market_moving_official_statement"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "asset_impacts": [
+        {
+          "asset_id": "semiconductor",
+          "signal_direction": "uncertain",
+          "signal_confidence": 0.25,
+          "reasoning": "Economic-security cooperation can affect technology supply chains but details require review.",
+          "impact_summary": "Alliance economic-security announcement mapped to semiconductor supply-chain policy."
+        },
+        {
+          "asset_id": "crude_oil",
+          "signal_direction": "bullish",
+          "signal_confidence": 0.25,
+          "reasoning": "Energy investment references can support demand/infrastructure expectations.",
+          "impact_summary": "Energy-investment component mapped to oil proxy."
+        }
+      ],
+      "notes": "Current-term Trump multi-asset candidate; some return windows may be unavailable because it is recent.",
+      "dedupe_key": "2026-03-19|crude_oil+semiconductor|japan_alliance_economic_security_initiat",
+      "merged_candidate_ids": [
+        "exp_trump_20260319_us_japan_alliance"
+      ],
+      "additional_sources": [
+        {
+          "source": "White House",
+          "url": "https://www.whitehouse.gov/fact-sheets/2026/03/fact-sheet-president-donald-j-trump-strengthens-u-s-japan-alliance-for-the-benefit-of-all-americans/",
+          "title": "Trump strengthens US-Japan alliance for the benefit of all Americans"
+        }
+      ]
+    },
+    {
+      "candidate_id": "exp_trump_20260402_metals_tariffs",
+      "event_theme": "trump_related_events",
+      "event_name": "Trump strengthens tariffs on steel, aluminum, and copper imports",
+      "first_trigger_date": "2026-04-02",
+      "first_trigger_title": "Trump strengthens tariffs on steel, aluminum, and copper imports",
+      "source": "White House",
+      "url": "https://www.whitehouse.gov/fact-sheets/2026/04/fact-sheet-president-donald-j-trump-strengthens-tariffs-on-steel-aluminum-and-copper-imports/",
+      "summary": "Trump strengthened tariffs on imported steel, aluminum, and copper products.",
+      "signal_direction": "uncertain",
+      "signal_confidence": 0.3,
+      "first_trigger_confidence": 0.6,
+      "source_count": 1,
+      "source_quality": "official",
+      "selection_criteria": [
+        "tariffs",
+        "major_company_industry_policy",
+        "market_moving_official_statement"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "asset_impacts": [
+        {
+          "asset_id": "gold",
+          "signal_direction": "bullish",
+          "signal_confidence": 0.3,
+          "reasoning": "Renewed tariff escalation can increase safe-haven demand.",
+          "impact_summary": "Metals tariff escalation mapped to gold risk channel."
+        },
+        {
+          "asset_id": "semiconductor",
+          "signal_direction": "bearish",
+          "signal_confidence": 0.25,
+          "reasoning": "Tariff escalation can increase manufacturing cost and supply-chain uncertainty.",
+          "impact_summary": "Metals tariff escalation mapped to semiconductor supply-chain risk."
+        }
+      ],
+      "notes": "Current-term Trump multi-asset candidate; longer return windows may be unavailable.",
+      "dedupe_key": "2026-04-02|gold+semiconductor|strengthens_tariffs_steel_aluminum_coppe",
+      "merged_candidate_ids": [
+        "exp_trump_20260402_metals_tariffs"
+      ],
+      "additional_sources": [
+        {
+          "source": "White House",
+          "url": "https://www.whitehouse.gov/fact-sheets/2026/04/fact-sheet-president-donald-j-trump-strengthens-tariffs-on-steel-aluminum-and-copper-imports/",
+          "title": "Trump strengthens tariffs on steel, aluminum, and copper imports"
+        }
+      ]
+    },
+    {
+      "candidate_id": "exp_trump_20260415_energy_infrastructure_dpa",
+      "event_theme": "trump_related_events",
+      "event_name": "Trump issues DPA determination for large-scale energy infrastructure",
+      "first_trigger_date": "2026-04-15",
+      "first_trigger_title": "Presidential Determination on large-scale energy and energy-related infrastructure",
+      "source": "White House",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/04/presidential-determination-pursuant-to-section-303-of-the-defense-production-act-of-1950-as-amended-on-development-manufacturing-and-deployment-of-large-scale-energy-and-energy-related-inf/",
+      "summary": "Trump issued a Defense Production Act determination related to energy and energy-related infrastructure.",
+      "related_asset": "crude_oil",
+      "signal_direction": "uncertain",
+      "reasoning": "Energy infrastructure support may affect supply and demand over time, but the near-term oil-price direction is unclear.",
+      "signal_confidence": 0.25,
+      "first_trigger_confidence": 0.55,
+      "source_count": 1,
+      "source_quality": "official",
+      "selection_criteria": [
+        "supply",
+        "major_company_industry_policy",
+        "market_moving_official_statement"
+      ],
+      "manual_check_required": true,
+      "news_verified": true,
+      "notes": "Current-term Trump event; longer return windows may be unavailable.",
+      "dedupe_key": "2026-04-15|crude_oil|issues_dpa_determination_large_scale_ene",
+      "merged_candidate_ids": [
+        "exp_trump_20260415_energy_infrastructure_dpa"
+      ],
+      "additional_sources": [
+        {
+          "source": "White House",
+          "url": "https://www.whitehouse.gov/presidential-actions/2026/04/presidential-determination-pursuant-to-section-303-of-the-defense-production-act-of-1950-as-amended-on-development-manufacturing-and-deployment-of-large-scale-energy-and-energy-related-inf/",
+          "title": "Presidential Determination on large-scale energy and energy-related infrastructure"
+        }
+      ]
+    }
+  ]
+}

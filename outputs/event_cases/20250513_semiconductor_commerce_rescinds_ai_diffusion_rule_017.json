@@ -1,0 +1,88 @@
+{
+  "event_id": "20250513_semiconductor_commerce_rescinds_ai_diffusion_rule_017",
+  "observation_id": "20250513_commerce_rescinds_ai_diffusion_rule_017_semiconductor_01",
+  "event_instance_id": "20250513_commerce_rescinds_ai_diffusion_rule_017",
+  "parent_event_id": "20250513_commerce_rescinds_ai_diffusion_rule_017",
+  "asset_impact_id": "20250513_commerce_rescinds_ai_diffusion_rule_017_semiconductor_01",
+  "event_importance_score": 0.8,
+  "source_reliability_score": 0.8,
+  "trigger_date_confidence": 0.6,
+  "mapping_confidence": 0.4,
+  "production_ready": false,
+  "market_scope": "A-share",
+  "event_theme": "trump_related_events",
+  "event_name": "Commerce rescinds AI Diffusion Rule",
+  "first_trigger": {
+    "date": "2025-05-13",
+    "title": "Commerce rescinds Biden-era AI Diffusion Rule",
+    "source": "Bureau of Industry and Security",
+    "url": "https://www.bis.gov/press-release/commerce-rescinds-ai-diffusion-rule-strengthens-chip-related-export-controls",
+    "summary": "The Commerce Department rescinded the AI Diffusion Rule while signaling stronger chip-related export-control enforcement.",
+    "confidence": 0.6,
+    "manual_check_required": true,
+    "additional_sources": [
+      {
+        "source": "Bureau of Industry and Security",
+        "url": "https://www.bis.gov/press-release/commerce-rescinds-ai-diffusion-rule-strengthens-chip-related-export-controls",
+        "title": "Commerce rescinds Biden-era AI Diffusion Rule"
+      }
+    ]
+  },
+  "asset": {
+    "asset_id": "semiconductor",
+    "asset_name": "国联安半导体ETF",
+    "asset_region": "China",
+    "asset_market": "A-share ETF",
+    "asset_code": "512480",
+    "exchange": "SH",
+    "data_source": "local_csv_or_akshare_or_eastmoney_or_manual_csv",
+    "proxy_reason": "用于观察全球半导体事件对A股半导体板块的影响",
+    "asset_proxy_reason": "用于观察全球半导体事件对A股半导体板块的影响"
+  },
+  "asset_impact": {
+    "asset_impact_id": "20250513_commerce_rescinds_ai_diffusion_rule_017_semiconductor_01",
+    "parent_event_id": "20250513_commerce_rescinds_ai_diffusion_rule_017",
+    "asset_id": "semiconductor",
+    "impact_summary": "The Commerce Department rescinded the AI Diffusion Rule while signaling stronger chip-related export-control enforcement.",
+    "mapping_confidence": 0.4
+  },
+  "signal": {
+    "direction": "uncertain",
+    "reasoning": "Rule changes can reshape AI-chip export policy and market expectations for semiconductor firms.",
+    "confidence": 0.4
+  },
+  "price_data": {
+    "frequency": "daily",
+    "source": "local_raw_prices:ASHARE_SEMICONDUCTOR_PROXY.csv",
+    "entry_rule": "first_china_trading_day_open_after_event",
+    "entry_date": "2025-05-14",
+    "entry_price": 1.046,
+    "price_check_required": false
+  },
+  "returns": {
+    "return_1d": -0.020076,
+    "return_3d": -0.017208,
+    "return_5d": -0.022945,
+    "return_10d": -0.053537,
+    "return_20d": -0.046845,
+    "return_60d": 0.048757,
+    "return_120d": 0.39675,
+    "max_return_120d": 0.549713,
+    "max_drawdown_120d": -0.128531
+  },
+  "audit": {
+    "news_verified": true,
+    "price_verified": true,
+    "source_count": 1,
+    "source_quality": "official",
+    "selection_criteria": [
+      "export_controls",
+      "major_company_industry_policy",
+      "market_moving_official_statement"
+    ],
+    "merged_candidate_ids": [
+      "raw_trump_20250513_ai_diffusion_rule"
+    ],
+    "notes": "Current-term Trump semiconductor event; source URL should be manually checked because agency URLs can move."
+  }
+}

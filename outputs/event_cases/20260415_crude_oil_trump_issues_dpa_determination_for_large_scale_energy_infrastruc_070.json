@@ -1,0 +1,88 @@
+{
+  "event_id": "20260415_crude_oil_trump_issues_dpa_determination_for_large_scale_energy_infrastruc_070",
+  "observation_id": "20260415_trump_issues_dpa_determination_for_large_scale_energy_infrastructure_070_crude_oil_01",
+  "event_instance_id": "20260415_trump_issues_dpa_determination_for_large_scale_energy_infrastructure_070",
+  "parent_event_id": "20260415_trump_issues_dpa_determination_for_large_scale_energy_infrastructure_070",
+  "asset_impact_id": "20260415_trump_issues_dpa_determination_for_large_scale_energy_infrastructure_070_crude_oil_01",
+  "event_importance_score": 0.785,
+  "source_reliability_score": 0.8,
+  "trigger_date_confidence": 0.55,
+  "mapping_confidence": 0.25,
+  "production_ready": false,
+  "market_scope": "A-share",
+  "event_theme": "trump_related_events",
+  "event_name": "Trump issues DPA determination for large-scale energy infrastructure",
+  "first_trigger": {
+    "date": "2026-04-15",
+    "title": "Presidential Determination on large-scale energy and energy-related infrastructure",
+    "source": "White House",
+    "url": "https://www.whitehouse.gov/presidential-actions/2026/04/presidential-determination-pursuant-to-section-303-of-the-defense-production-act-of-1950-as-amended-on-development-manufacturing-and-deployment-of-large-scale-energy-and-energy-related-inf/",
+    "summary": "Trump issued a Defense Production Act determination related to energy and energy-related infrastructure.",
+    "confidence": 0.55,
+    "manual_check_required": true,
+    "additional_sources": [
+      {
+        "source": "White House",
+        "url": "https://www.whitehouse.gov/presidential-actions/2026/04/presidential-determination-pursuant-to-section-303-of-the-defense-production-act-of-1950-as-amended-on-development-manufacturing-and-deployment-of-large-scale-energy-and-energy-related-inf/",
+        "title": "Presidential Determination on large-scale energy and energy-related infrastructure"
+      }
+    ]
+  },
+  "asset": {
+    "asset_id": "crude_oil",
+    "asset_name": "南方原油LOF",
+    "asset_region": "China",
+    "asset_market": "QDII-FOF-LOF",
+    "asset_code": "501018",
+    "exchange": "SH",
+    "data_source": "local_csv_or_akshare_or_eastmoney_or_manual_csv",
+    "proxy_reason": "用于观察全球原油事件对A股可交易原油相关资产的影响。重要 caveat: 南方原油LOF不是纯原油ETF，存在QDII/FOF/LOF结构、NAV滞后、折溢价以及海外市场交易时段差异，收益解释需谨慎。",
+    "asset_proxy_reason": "用于观察全球原油事件对A股可交易原油相关资产的影响。重要 caveat: 南方原油LOF不是纯原油ETF，存在QDII/FOF/LOF结构、NAV滞后、折溢价以及海外市场交易时段差异，收益解释需谨慎。"
+  },
+  "asset_impact": {
+    "asset_impact_id": "20260415_trump_issues_dpa_determination_for_large_scale_energy_infrastructure_070_crude_oil_01",
+    "parent_event_id": "20260415_trump_issues_dpa_determination_for_large_scale_energy_infrastructure_070",
+    "asset_id": "crude_oil",
+    "impact_summary": "Trump issued a Defense Production Act determination related to energy and energy-related infrastructure.",
+    "mapping_confidence": 0.25
+  },
+  "signal": {
+    "direction": "uncertain",
+    "reasoning": "Energy infrastructure support may affect supply and demand over time, but the near-term oil-price direction is unclear.",
+    "confidence": 0.25
+  },
+  "price_data": {
+    "frequency": "daily",
+    "source": "local_raw_prices:ASHARE_CRUDE_OIL_PROXY.csv",
+    "entry_rule": "first_china_trading_day_open_after_event",
+    "entry_date": "2026-04-16",
+    "entry_price": 2.256,
+    "price_check_required": true
+  },
+  "returns": {
+    "return_1d": -0.030585,
+    "return_3d": -0.111259,
+    "return_5d": -0.109929,
+    "return_10d": -0.031472,
+    "return_20d": -0.078901,
+    "return_60d": null,
+    "return_120d": null,
+    "max_return_120d": null,
+    "max_drawdown_120d": null
+  },
+  "audit": {
+    "news_verified": true,
+    "price_verified": true,
+    "source_count": 1,
+    "source_quality": "official",
+    "selection_criteria": [
+      "supply",
+      "major_company_industry_policy",
+      "market_moving_official_statement"
+    ],
+    "merged_candidate_ids": [
+      "exp_trump_20260415_energy_infrastructure_dpa"
+    ],
+    "notes": "Current-term Trump event; longer return windows may be unavailable. | Proxy caveat: 用于观察全球原油事件对A股可交易原油相关资产的影响。重要 caveat: 南方原油LOF不是纯原油ETF，存在QDII/FOF/LOF结构、NAV滞后、折溢价以及海外市场交易时段差异，收益解释需谨慎。 | Insufficient future bars for return_60d. | Insufficient future bars for return_120d. | Insufficient future bars for max_return_120d and max_drawdown_120d."
+  }
+}

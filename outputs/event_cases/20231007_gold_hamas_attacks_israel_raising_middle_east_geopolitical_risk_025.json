@@ -1,0 +1,87 @@
+{
+  "event_id": "20231007_gold_hamas_attacks_israel_raising_middle_east_geopolitical_risk_025",
+  "observation_id": "20231007_hamas_attacks_israel_raising_middle_east_geopolitical_risk_025_gold_01",
+  "event_instance_id": "20231007_hamas_attacks_israel_raising_middle_east_geopolitical_risk_025",
+  "parent_event_id": "20231007_hamas_attacks_israel_raising_middle_east_geopolitical_risk_025",
+  "asset_impact_id": "20231007_hamas_attacks_israel_raising_middle_east_geopolitical_risk_025_gold_01",
+  "event_importance_score": 0.74,
+  "source_reliability_score": 0.8,
+  "trigger_date_confidence": 0.65,
+  "mapping_confidence": 0.5,
+  "production_ready": false,
+  "market_scope": "A-share",
+  "event_theme": "gold_related_events",
+  "event_name": "Hamas attacks Israel, raising Middle East geopolitical risk",
+  "first_trigger": {
+    "date": "2023-10-07",
+    "title": "Remarks by President Biden on the terrorist attacks in Israel",
+    "source": "White House",
+    "url": "https://www.whitehouse.gov/briefing-room/speeches-remarks/2023/10/07/remarks-by-president-biden-on-the-terrorist-attacks-in-israel/",
+    "summary": "The Hamas attack on Israel created a geopolitical shock and raised demand for safe-haven assets.",
+    "confidence": 0.65,
+    "manual_check_required": true,
+    "additional_sources": [
+      {
+        "source": "White House",
+        "url": "https://www.whitehouse.gov/briefing-room/speeches-remarks/2023/10/07/remarks-by-president-biden-on-the-terrorist-attacks-in-israel/",
+        "title": "Remarks by President Biden on the terrorist attacks in Israel"
+      }
+    ]
+  },
+  "asset": {
+    "asset_id": "gold",
+    "asset_name": "华安黄金ETF",
+    "asset_region": "China",
+    "asset_market": "A-share ETF",
+    "asset_code": "518880",
+    "exchange": "SH",
+    "data_source": "local_csv_or_akshare_or_eastmoney_or_manual_csv",
+    "proxy_reason": "用于观察全球黄金事件对A股黄金相关资产的影响",
+    "asset_proxy_reason": "用于观察全球黄金事件对A股黄金相关资产的影响"
+  },
+  "asset_impact": {
+    "asset_impact_id": "20231007_hamas_attacks_israel_raising_middle_east_geopolitical_risk_025_gold_01",
+    "parent_event_id": "20231007_hamas_attacks_israel_raising_middle_east_geopolitical_risk_025",
+    "asset_id": "gold",
+    "impact_summary": "The Hamas attack on Israel created a geopolitical shock and raised demand for safe-haven assets.",
+    "mapping_confidence": 0.5
+  },
+  "signal": {
+    "direction": "bullish",
+    "reasoning": "Geopolitical conflict can increase safe-haven demand for gold.",
+    "confidence": 0.5
+  },
+  "price_data": {
+    "frequency": "daily",
+    "source": "local_raw_prices:ASHARE_GOLD_PROXY.csv",
+    "entry_rule": "first_china_trading_day_open_after_event",
+    "entry_date": "2023-10-09",
+    "entry_price": 4.4,
+    "price_check_required": false
+  },
+  "returns": {
+    "return_1d": -0.011818,
+    "return_3d": -0.002273,
+    "return_5d": 0.013636,
+    "return_10d": 0.039091,
+    "return_20d": 0.0425,
+    "return_60d": 0.060455,
+    "return_120d": 0.188864,
+    "max_return_120d": 0.188864,
+    "max_drawdown_120d": -0.027056
+  },
+  "audit": {
+    "news_verified": true,
+    "price_verified": true,
+    "source_count": 1,
+    "source_quality": "official",
+    "selection_criteria": [
+      "war_geopolitics",
+      "market_moving_official_statement"
+    ],
+    "merged_candidate_ids": [
+      "exp_gold_20231007_israel_hamas_attack"
+    ],
+    "notes": "Expansion candidate; source URL should be manually reviewed before production use."
+  }
+}

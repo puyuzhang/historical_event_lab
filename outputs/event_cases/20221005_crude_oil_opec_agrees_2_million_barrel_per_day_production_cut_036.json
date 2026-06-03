@@ -1,0 +1,88 @@
+{
+  "event_id": "20221005_crude_oil_opec_agrees_2_million_barrel_per_day_production_cut_036",
+  "observation_id": "20221005_opec_agrees_2_million_barrel_per_day_production_cut_036_crude_oil_01",
+  "event_instance_id": "20221005_opec_agrees_2_million_barrel_per_day_production_cut_036",
+  "parent_event_id": "20221005_opec_agrees_2_million_barrel_per_day_production_cut_036",
+  "asset_impact_id": "20221005_opec_agrees_2_million_barrel_per_day_production_cut_036_crude_oil_01",
+  "event_importance_score": 0.815,
+  "source_reliability_score": 0.65,
+  "trigger_date_confidence": 0.65,
+  "mapping_confidence": 0.55,
+  "production_ready": false,
+  "market_scope": "A-share",
+  "event_theme": "crude_oil_related_events",
+  "event_name": "OPEC+ agrees 2 million barrel per day production cut",
+  "first_trigger": {
+    "date": "2022-10-05",
+    "title": "OPEC+ agrees oil output cuts of 2 million barrels per day",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2022/10/05/white-house-races-to-block-expected-opec-production-cut.html",
+    "summary": "OPEC+ agreed a large production cut, drawing a White House response and moving oil-market expectations.",
+    "confidence": 0.65,
+    "manual_check_required": true,
+    "additional_sources": [
+      {
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2022/10/05/white-house-races-to-block-expected-opec-production-cut.html",
+        "title": "OPEC+ agrees oil output cuts of 2 million barrels per day"
+      }
+    ]
+  },
+  "asset": {
+    "asset_id": "crude_oil",
+    "asset_name": "南方原油LOF",
+    "asset_region": "China",
+    "asset_market": "QDII-FOF-LOF",
+    "asset_code": "501018",
+    "exchange": "SH",
+    "data_source": "local_csv_or_akshare_or_eastmoney_or_manual_csv",
+    "proxy_reason": "用于观察全球原油事件对A股可交易原油相关资产的影响。重要 caveat: 南方原油LOF不是纯原油ETF，存在QDII/FOF/LOF结构、NAV滞后、折溢价以及海外市场交易时段差异，收益解释需谨慎。",
+    "asset_proxy_reason": "用于观察全球原油事件对A股可交易原油相关资产的影响。重要 caveat: 南方原油LOF不是纯原油ETF，存在QDII/FOF/LOF结构、NAV滞后、折溢价以及海外市场交易时段差异，收益解释需谨慎。"
+  },
+  "asset_impact": {
+    "asset_impact_id": "20221005_opec_agrees_2_million_barrel_per_day_production_cut_036_crude_oil_01",
+    "parent_event_id": "20221005_opec_agrees_2_million_barrel_per_day_production_cut_036",
+    "asset_id": "crude_oil",
+    "impact_summary": "OPEC+ agreed a large production cut, drawing a White House response and moving oil-market expectations.",
+    "mapping_confidence": 0.55
+  },
+  "signal": {
+    "direction": "bullish",
+    "reasoning": "A large supply cut can raise expected crude-oil prices.",
+    "confidence": 0.55
+  },
+  "price_data": {
+    "frequency": "daily",
+    "source": "local_raw_prices:ASHARE_CRUDE_OIL_PROXY.csv",
+    "entry_rule": "first_china_trading_day_open_after_event",
+    "entry_date": "2022-10-10",
+    "entry_price": 1.288,
+    "price_check_required": false
+  },
+  "returns": {
+    "return_1d": -0.015528,
+    "return_3d": -0.02795,
+    "return_5d": -0.028727,
+    "return_10d": -0.034161,
+    "return_20d": 0.049689,
+    "return_60d": -0.049689,
+    "return_120d": -0.09705,
+    "max_return_120d": 0.056677,
+    "max_drawdown_120d": -0.243938
+  },
+  "audit": {
+    "news_verified": true,
+    "price_verified": true,
+    "source_count": 1,
+    "source_quality": "financial_news",
+    "selection_criteria": [
+      "supply",
+      "abnormal_price_movement",
+      "market_moving_financial_news"
+    ],
+    "merged_candidate_ids": [
+      "exp_oil_20221005_opec_2m_cut"
+    ],
+    "notes": "Expansion candidate. 501018 is only an A-share proxy, not direct crude exposure. | Proxy caveat: 用于观察全球原油事件对A股可交易原油相关资产的影响。重要 caveat: 南方原油LOF不是纯原油ETF，存在QDII/FOF/LOF结构、NAV滞后、折溢价以及海外市场交易时段差异，收益解释需谨慎。"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "event_id": "20220809_semiconductor_chips_and_science_act_signed_into_law_010",
+  "observation_id": "20220809_chips_and_science_act_signed_into_law_010_semiconductor_01",
+  "event_instance_id": "20220809_chips_and_science_act_signed_into_law_010",
+  "parent_event_id": "20220809_chips_and_science_act_signed_into_law_010",
+  "asset_impact_id": "20220809_chips_and_science_act_signed_into_law_010_semiconductor_01",
+  "event_importance_score": 0.76,
+  "source_reliability_score": 0.95,
+  "trigger_date_confidence": 0.75,
+  "mapping_confidence": 0.5,
+  "production_ready": false,
+  "market_scope": "A-share",
+  "event_theme": "semiconductor_related_events",
+  "event_name": "CHIPS and Science Act signed into law",
+  "first_trigger": {
+    "date": "2022-08-09",
+    "title": "FACT SHEET: CHIPS and Science Act will lower costs, create jobs, strengthen supply chains",
+    "source": "White House",
+    "url": "https://www.whitehouse.gov/briefing-room/statements-releases/2022/08/09/fact-sheet-chips-and-science-act-will-lower-costs-create-jobs-strengthen-supply-chains-and-counter-china/",
+    "summary": "The CHIPS and Science Act became law, creating major US semiconductor incentives and industrial policy support.",
+    "confidence": 0.75,
+    "manual_check_required": true,
+    "additional_sources": [
+      {
+        "source": "White House",
+        "url": "https://www.whitehouse.gov/briefing-room/statements-releases/2022/08/09/fact-sheet-chips-and-science-act-will-lower-costs-create-jobs-strengthen-supply-chains-and-counter-china/",
+        "title": "FACT SHEET: CHIPS and Science Act will lower costs, create jobs, strengthen supply chains"
+      }
+    ]
+  },
+  "asset": {
+    "asset_id": "semiconductor",
+    "asset_name": "国联安半导体ETF",
+    "asset_region": "China",
+    "asset_market": "A-share ETF",
+    "asset_code": "512480",
+    "exchange": "SH",
+    "data_source": "local_csv_or_akshare_or_eastmoney_or_manual_csv",
+    "proxy_reason": "用于观察全球半导体事件对A股半导体板块的影响",
+    "asset_proxy_reason": "用于观察全球半导体事件对A股半导体板块的影响"
+  },
+  "asset_impact": {
+    "asset_impact_id": "20220809_chips_and_science_act_signed_into_law_010_semiconductor_01",
+    "parent_event_id": "20220809_chips_and_science_act_signed_into_law_010",
+    "asset_id": "semiconductor",
+    "impact_summary": "The CHIPS and Science Act became law, creating major US semiconductor incentives and industrial policy support.",
+    "mapping_confidence": 0.5
+  },
+  "signal": {
+    "direction": "bullish",
+    "reasoning": "Major semiconductor industrial policy and subsidies can support domestic semiconductor investment.",
+    "confidence": 0.5
+  },
+  "price_data": {
+    "frequency": "daily",
+    "source": "local_raw_prices:ASHARE_SEMICONDUCTOR_PROXY.csv",
+    "entry_rule": "first_china_trading_day_open_after_event",
+    "entry_date": "2022-08-10",
+    "entry_price": 1.043,
+    "price_check_required": false
+  },
+  "returns": {
+    "return_1d": 0.024928,
+    "return_3d": -0.010547,
+    "return_5d": -0.017258,
+    "return_10d": -0.090125,
+    "return_20d": -0.084372,
+    "return_60d": -0.191755,
+    "return_120d": -0.123682,
+    "max_return_120d": 0.024928,
+    "max_drawdown_120d": -0.299345
+  },
+  "audit": {
+    "news_verified": true,
+    "price_verified": true,
+    "source_count": 2,
+    "source_quality": "official_plus_financial_news",
+    "selection_criteria": [
+      "major_company_industry_policy",
+      "supply_chain",
+      "market_moving_official_statement"
+    ],
+    "merged_candidate_ids": [
+      "raw_semi_20220809_chips_act"
+    ],
+    "notes": "Collected as a semiconductor policy milestone."
+  }
+}

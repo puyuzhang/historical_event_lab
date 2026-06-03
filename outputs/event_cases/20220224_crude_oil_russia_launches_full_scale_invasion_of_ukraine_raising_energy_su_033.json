@@ -1,0 +1,89 @@
+{
+  "event_id": "20220224_crude_oil_russia_launches_full_scale_invasion_of_ukraine_raising_energy_su_033",
+  "observation_id": "20220224_russia_launches_full_scale_invasion_of_ukraine_raising_energy_supply_ris_033_crude_oil_01",
+  "event_instance_id": "20220224_russia_launches_full_scale_invasion_of_ukraine_raising_energy_supply_ris_033",
+  "parent_event_id": "20220224_russia_launches_full_scale_invasion_of_ukraine_raising_energy_supply_ris_033",
+  "asset_impact_id": "20220224_russia_launches_full_scale_invasion_of_ukraine_raising_energy_supply_ris_033_crude_oil_01",
+  "event_importance_score": 0.89,
+  "source_reliability_score": 0.8,
+  "trigger_date_confidence": 0.75,
+  "mapping_confidence": 0.6,
+  "production_ready": false,
+  "market_scope": "A-share",
+  "event_theme": "crude_oil_related_events",
+  "event_name": "Russia launches full-scale invasion of Ukraine, raising energy supply risk",
+  "first_trigger": {
+    "date": "2022-02-24",
+    "title": "Remarks by President Biden on Russia's attack on Ukraine",
+    "source": "White House",
+    "url": "https://www.whitehouse.gov/briefing-room/speeches-remarks/2022/02/24/remarks-by-president-biden-on-russias-unprovoked-and-unjustified-attack-on-ukraine/",
+    "summary": "Russia's invasion of Ukraine raised global energy supply and sanctions risk.",
+    "confidence": 0.75,
+    "manual_check_required": true,
+    "additional_sources": [
+      {
+        "source": "White House",
+        "url": "https://www.whitehouse.gov/briefing-room/speeches-remarks/2022/02/24/remarks-by-president-biden-on-russias-unprovoked-and-unjustified-attack-on-ukraine/",
+        "title": "Remarks by President Biden on Russia's attack on Ukraine"
+      }
+    ]
+  },
+  "asset": {
+    "asset_id": "crude_oil",
+    "asset_name": "南方原油LOF",
+    "asset_region": "China",
+    "asset_market": "QDII-FOF-LOF",
+    "asset_code": "501018",
+    "exchange": "SH",
+    "data_source": "local_csv_or_akshare_or_eastmoney_or_manual_csv",
+    "proxy_reason": "用于观察全球原油事件对A股可交易原油相关资产的影响。重要 caveat: 南方原油LOF不是纯原油ETF，存在QDII/FOF/LOF结构、NAV滞后、折溢价以及海外市场交易时段差异，收益解释需谨慎。",
+    "asset_proxy_reason": "用于观察全球原油事件对A股可交易原油相关资产的影响。重要 caveat: 南方原油LOF不是纯原油ETF，存在QDII/FOF/LOF结构、NAV滞后、折溢价以及海外市场交易时段差异，收益解释需谨慎。"
+  },
+  "asset_impact": {
+    "asset_impact_id": "20220224_russia_launches_full_scale_invasion_of_ukraine_raising_energy_supply_ris_033_crude_oil_01",
+    "parent_event_id": "20220224_russia_launches_full_scale_invasion_of_ukraine_raising_energy_supply_ris_033",
+    "asset_id": "crude_oil",
+    "impact_summary": "Russia's invasion of Ukraine raised global energy supply and sanctions risk.",
+    "mapping_confidence": 0.6
+  },
+  "signal": {
+    "direction": "bullish",
+    "reasoning": "War involving a major energy exporter can increase crude-oil risk premia.",
+    "confidence": 0.6
+  },
+  "price_data": {
+    "frequency": "daily",
+    "source": "local_raw_prices:ASHARE_CRUDE_OIL_PROXY.csv",
+    "entry_rule": "first_china_trading_day_open_after_event",
+    "entry_date": "2022-02-25",
+    "entry_price": 1.104,
+    "price_check_required": false
+  },
+  "returns": {
+    "return_1d": -0.011775,
+    "return_3d": 0.066123,
+    "return_5d": 0.077899,
+    "return_10d": 0.131341,
+    "return_20d": 0.154891,
+    "return_60d": 0.246377,
+    "return_120d": 0.117754,
+    "max_return_120d": 0.355978,
+    "max_drawdown_120d": -0.284569
+  },
+  "audit": {
+    "news_verified": true,
+    "price_verified": true,
+    "source_count": 1,
+    "source_quality": "official",
+    "selection_criteria": [
+      "war_geopolitics",
+      "supply",
+      "sanctions",
+      "market_moving_official_statement"
+    ],
+    "merged_candidate_ids": [
+      "exp_oil_20220224_russia_ukraine"
+    ],
+    "notes": "Expansion candidate. 501018 is only an A-share proxy, not direct crude exposure. | Proxy caveat: 用于观察全球原油事件对A股可交易原油相关资产的影响。重要 caveat: 南方原油LOF不是纯原油ETF，存在QDII/FOF/LOF结构、NAV滞后、折溢价以及海外市场交易时段差异，收益解释需谨慎。"
+  }
+}

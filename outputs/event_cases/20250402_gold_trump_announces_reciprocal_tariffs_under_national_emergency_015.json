@@ -1,0 +1,94 @@
+{
+  "event_id": "20250402_gold_trump_announces_reciprocal_tariffs_under_national_emergency_015",
+  "observation_id": "20250402_trump_announces_reciprocal_tariffs_under_national_emergency_015_gold_01",
+  "event_instance_id": "20250402_trump_announces_reciprocal_tariffs_under_national_emergency_015",
+  "parent_event_id": "20250402_trump_announces_reciprocal_tariffs_under_national_emergency_015",
+  "asset_impact_id": "20250402_trump_announces_reciprocal_tariffs_under_national_emergency_015_gold_01",
+  "event_importance_score": 0.905,
+  "source_reliability_score": 0.95,
+  "trigger_date_confidence": 0.7,
+  "mapping_confidence": 0.45,
+  "production_ready": false,
+  "market_scope": "A-share",
+  "event_theme": "trump_related_events",
+  "event_name": "Trump announces reciprocal tariffs under national emergency",
+  "first_trigger": {
+    "date": "2025-04-02",
+    "title": "President Donald J. Trump declares national emergency to increase our competitive edge",
+    "source": "White House",
+    "url": "https://www.whitehouse.gov/fact-sheets/2025/04/fact-sheet-president-donald-j-trump-declares-national-emergency-to-increase-our-competitive-edge-protect-our-sovereignty-and-strengthen-our-national-and-economic-security/",
+    "summary": "The White House announced a national emergency and reciprocal tariff framework.",
+    "confidence": 0.7,
+    "manual_check_required": true,
+    "additional_sources": [
+      {
+        "source": "White House",
+        "url": "https://www.whitehouse.gov/fact-sheets/2025/04/fact-sheet-president-donald-j-trump-declares-national-emergency-to-increase-our-competitive-edge-protect-our-sovereignty-and-strengthen-our-national-and-economic-security/",
+        "title": "President Donald J. Trump declares national emergency to increase our competitive edge"
+      },
+      {
+        "source": "Reuters",
+        "url": "https://www.reuters.com/world/us/trump-reciprocal-tariffs-2025-04-02/",
+        "title": "President Trump announces reciprocal tariffs"
+      }
+    ]
+  },
+  "asset": {
+    "asset_id": "gold",
+    "asset_name": "华安黄金ETF",
+    "asset_region": "China",
+    "asset_market": "A-share ETF",
+    "asset_code": "518880",
+    "exchange": "SH",
+    "data_source": "local_csv_or_akshare_or_eastmoney_or_manual_csv",
+    "proxy_reason": "用于观察全球黄金事件对A股黄金相关资产的影响",
+    "asset_proxy_reason": "用于观察全球黄金事件对A股黄金相关资产的影响"
+  },
+  "asset_impact": {
+    "asset_impact_id": "20250402_trump_announces_reciprocal_tariffs_under_national_emergency_015_gold_01",
+    "parent_event_id": "20250402_trump_announces_reciprocal_tariffs_under_national_emergency_015",
+    "asset_id": "gold",
+    "impact_summary": "The White House announced a national emergency and reciprocal tariff framework.",
+    "mapping_confidence": 0.45
+  },
+  "signal": {
+    "direction": "bullish",
+    "reasoning": "Tariff shocks can increase uncertainty and safe-haven demand for gold.",
+    "confidence": 0.45
+  },
+  "price_data": {
+    "frequency": "daily",
+    "source": "local_raw_prices:ASHARE_GOLD_PROXY.csv",
+    "entry_rule": "first_china_trading_day_open_after_event",
+    "entry_date": "2025-04-03",
+    "entry_price": 7.135,
+    "price_check_required": false
+  },
+  "returns": {
+    "return_1d": -0.03616,
+    "return_3d": -0.017239,
+    "return_5d": 0.019341,
+    "return_10d": 0.062789,
+    "return_20d": 0.075123,
+    "return_60d": 0.043448,
+    "return_120d": 0.141696,
+    "max_return_120d": 0.147863,
+    "max_drawdown_120d": -0.115259
+  },
+  "audit": {
+    "news_verified": true,
+    "price_verified": true,
+    "source_count": 2,
+    "source_quality": "official_plus_financial_news",
+    "selection_criteria": [
+      "tariffs",
+      "market_moving_official_statement",
+      "abnormal_price_movement"
+    ],
+    "merged_candidate_ids": [
+      "raw_trump_20250402_reciprocal_tariffs",
+      "raw_trump_dup_20250402_reciprocal_tariffs"
+    ],
+    "notes": "Current-term Trump event; no first-term events are included. | Deduped candidate: raw_trump_dup_20250402_reciprocal_tariffs"
+  }
+}

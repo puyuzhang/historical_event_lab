@@ -1,0 +1,4 @@
+﻿asset_code,asset_name,file_path,first_date,last_date,row_count,duplicate_date_count,missing_open_count,missing_close_count,missing_high_low_count,missing_volume_count,suspected_price_anomalies,data_source,audit_passed
+518880,华安黄金ETF,D:\EventAgent\historical_event_lab\data\raw_prices\ASHARE_GOLD_PROXY.csv,2020-01-02,2026-06-03,1553,0,0,0,0,0,"{""count"":0,""blocking_count"":0,""items"":[]}",eastmoney:push2his,True
+501018,南方原油LOF,D:\EventAgent\historical_event_lab\data\raw_prices\ASHARE_CRUDE_OIL_PROXY.csv,2020-01-02,2026-06-03,1551,0,0,0,0,0,"{""count"":0,""blocking_count"":0,""items"":[]}",eastmoney:push2his,True
+512480,国联安半导体ETF,D:\EventAgent\historical_event_lab\data\raw_prices\ASHARE_SEMICONDUCTOR_PROXY.csv,2020-01-02,2026-06-03,1552,0,0,0,0,0,"{""count"":1,""blocking_count"":0,""items"":[{""date"":""2021-03-29"",""type"":""large_close_to_close_move_gt_30pct"",""return"":-0.489043,""blocking"":false}]}",eastmoney:push2his,True

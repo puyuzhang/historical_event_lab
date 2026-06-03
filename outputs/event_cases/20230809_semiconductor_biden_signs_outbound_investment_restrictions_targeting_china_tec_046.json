@@ -1,0 +1,88 @@
+{
+  "event_id": "20230809_semiconductor_biden_signs_outbound_investment_restrictions_targeting_china_tec_046",
+  "observation_id": "20230809_biden_signs_outbound_investment_restrictions_targeting_china_technology_046_semiconductor_01",
+  "event_instance_id": "20230809_biden_signs_outbound_investment_restrictions_targeting_china_technology_046",
+  "parent_event_id": "20230809_biden_signs_outbound_investment_restrictions_targeting_china_technology_046",
+  "asset_impact_id": "20230809_biden_signs_outbound_investment_restrictions_targeting_china_technology_046_semiconductor_01",
+  "event_importance_score": 0.805,
+  "source_reliability_score": 0.65,
+  "trigger_date_confidence": 0.6,
+  "mapping_confidence": 0.45,
+  "production_ready": false,
+  "market_scope": "A-share",
+  "event_theme": "semiconductor_related_events",
+  "event_name": "Biden signs outbound investment restrictions targeting China technology",
+  "first_trigger": {
+    "date": "2023-08-09",
+    "title": "Biden signs order limiting US investment in some Chinese tech",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2023/08/09/biden-to-sign-executive-order-aimed-at-restricting-china-investments.html",
+    "summary": "The United States announced outbound investment restrictions covering semiconductors, AI, and quantum technologies in China.",
+    "confidence": 0.6,
+    "manual_check_required": true,
+    "additional_sources": [
+      {
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2023/08/09/biden-to-sign-executive-order-aimed-at-restricting-china-investments.html",
+        "title": "Biden signs order limiting US investment in some Chinese tech"
+      }
+    ]
+  },
+  "asset": {
+    "asset_id": "semiconductor",
+    "asset_name": "国联安半导体ETF",
+    "asset_region": "China",
+    "asset_market": "A-share ETF",
+    "asset_code": "512480",
+    "exchange": "SH",
+    "data_source": "local_csv_or_akshare_or_eastmoney_or_manual_csv",
+    "proxy_reason": "用于观察全球半导体事件对A股半导体板块的影响",
+    "asset_proxy_reason": "用于观察全球半导体事件对A股半导体板块的影响"
+  },
+  "asset_impact": {
+    "asset_impact_id": "20230809_biden_signs_outbound_investment_restrictions_targeting_china_technology_046_semiconductor_01",
+    "parent_event_id": "20230809_biden_signs_outbound_investment_restrictions_targeting_china_technology_046",
+    "asset_id": "semiconductor",
+    "impact_summary": "The United States announced outbound investment restrictions covering semiconductors, AI, and quantum technologies in China.",
+    "mapping_confidence": 0.45
+  },
+  "signal": {
+    "direction": "bearish",
+    "reasoning": "Investment restrictions can limit capital and know-how transfer into semiconductor ecosystems linked to China.",
+    "confidence": 0.45
+  },
+  "price_data": {
+    "frequency": "daily",
+    "source": "local_raw_prices:ASHARE_SEMICONDUCTOR_PROXY.csv",
+    "entry_rule": "first_china_trading_day_open_after_event",
+    "entry_date": "2023-08-10",
+    "entry_price": 0.868,
+    "price_check_required": false
+  },
+  "returns": {
+    "return_1d": -0.020737,
+    "return_3d": -0.051843,
+    "return_5d": -0.063364,
+    "return_10d": -0.081797,
+    "return_20d": -0.034562,
+    "return_60d": 0.001152,
+    "return_120d": -0.334101,
+    "max_return_120d": 0.016129,
+    "max_drawdown_120d": -0.344671
+  },
+  "audit": {
+    "news_verified": true,
+    "price_verified": true,
+    "source_count": 1,
+    "source_quality": "financial_news",
+    "selection_criteria": [
+      "export_controls",
+      "major_company_industry_policy",
+      "market_moving_financial_news"
+    ],
+    "merged_candidate_ids": [
+      "exp_semi_20230809_outbound_investment_eo"
+    ],
+    "notes": "Expansion candidate; verify against official Executive Order text before production use."
+  }
+}

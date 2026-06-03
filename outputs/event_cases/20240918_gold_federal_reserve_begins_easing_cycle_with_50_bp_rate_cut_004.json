@@ -1,0 +1,87 @@
+{
+  "event_id": "20240918_gold_federal_reserve_begins_easing_cycle_with_50_bp_rate_cut_004",
+  "observation_id": "20240918_federal_reserve_begins_easing_cycle_with_50_bp_rate_cut_004_gold_01",
+  "event_instance_id": "20240918_federal_reserve_begins_easing_cycle_with_50_bp_rate_cut_004",
+  "parent_event_id": "20240918_federal_reserve_begins_easing_cycle_with_50_bp_rate_cut_004",
+  "asset_impact_id": "20240918_federal_reserve_begins_easing_cycle_with_50_bp_rate_cut_004_gold_01",
+  "event_importance_score": 0.835,
+  "source_reliability_score": 0.95,
+  "trigger_date_confidence": 0.7,
+  "mapping_confidence": 0.45,
+  "production_ready": false,
+  "market_scope": "A-share",
+  "event_theme": "gold_related_events",
+  "event_name": "Federal Reserve begins easing cycle with 50 bp rate cut",
+  "first_trigger": {
+    "date": "2024-09-18",
+    "title": "Federal Reserve issues FOMC statement",
+    "source": "Federal Reserve",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240918a.htm",
+    "summary": "The Federal Reserve lowered the target range for the federal funds rate by 50 basis points.",
+    "confidence": 0.7,
+    "manual_check_required": true,
+    "additional_sources": [
+      {
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240918a.htm",
+        "title": "Federal Reserve issues FOMC statement"
+      }
+    ]
+  },
+  "asset": {
+    "asset_id": "gold",
+    "asset_name": "华安黄金ETF",
+    "asset_region": "China",
+    "asset_market": "A-share ETF",
+    "asset_code": "518880",
+    "exchange": "SH",
+    "data_source": "local_csv_or_akshare_or_eastmoney_or_manual_csv",
+    "proxy_reason": "用于观察全球黄金事件对A股黄金相关资产的影响",
+    "asset_proxy_reason": "用于观察全球黄金事件对A股黄金相关资产的影响"
+  },
+  "asset_impact": {
+    "asset_impact_id": "20240918_federal_reserve_begins_easing_cycle_with_50_bp_rate_cut_004_gold_01",
+    "parent_event_id": "20240918_federal_reserve_begins_easing_cycle_with_50_bp_rate_cut_004",
+    "asset_id": "gold",
+    "impact_summary": "The Federal Reserve lowered the target range for the federal funds rate by 50 basis points.",
+    "mapping_confidence": 0.45
+  },
+  "signal": {
+    "direction": "bullish",
+    "reasoning": "Lower expected policy rates can reduce opportunity cost for holding gold.",
+    "confidence": 0.45
+  },
+  "price_data": {
+    "frequency": "daily",
+    "source": "local_raw_prices:ASHARE_GOLD_PROXY.csv",
+    "entry_rule": "first_china_trading_day_open_after_event",
+    "entry_date": "2024-09-19",
+    "entry_price": 5.591,
+    "price_check_required": false
+  },
+  "returns": {
+    "return_1d": 0.012878,
+    "return_3d": 0.018959,
+    "return_5d": 0.028617,
+    "return_10d": 0.015203,
+    "return_20d": 0.072259,
+    "return_60d": 0.052585,
+    "return_120d": 0.212663,
+    "max_return_120d": 0.217492,
+    "max_drawdown_120d": -0.074919
+  },
+  "audit": {
+    "news_verified": true,
+    "price_verified": true,
+    "source_count": 2,
+    "source_quality": "official_plus_financial_news",
+    "selection_criteria": [
+      "monetary_policy",
+      "market_moving_official_statement"
+    ],
+    "merged_candidate_ids": [
+      "raw_gold_20240918_fed_rate_cut"
+    ],
+    "notes": "Collected as a major gold-relevant monetary policy event."
+  }
+}

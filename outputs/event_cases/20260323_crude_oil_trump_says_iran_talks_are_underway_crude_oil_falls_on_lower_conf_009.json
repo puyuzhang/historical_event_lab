@@ -1,0 +1,88 @@
+{
+  "event_id": "20260323_crude_oil_trump_says_iran_talks_are_underway_crude_oil_falls_on_lower_conf_009",
+  "observation_id": "20260323_trump_says_iran_talks_are_underway_crude_oil_falls_on_lower_conflict_ris_009_crude_oil_01",
+  "event_instance_id": "20260323_trump_says_iran_talks_are_underway_crude_oil_falls_on_lower_conflict_ris_009",
+  "parent_event_id": "20260323_trump_says_iran_talks_are_underway_crude_oil_falls_on_lower_conflict_ris_009",
+  "asset_impact_id": "20260323_trump_says_iran_talks_are_underway_crude_oil_falls_on_lower_conflict_ris_009_crude_oil_01",
+  "event_importance_score": 0.81,
+  "source_reliability_score": 0.65,
+  "trigger_date_confidence": 0.55,
+  "mapping_confidence": 0.5,
+  "production_ready": false,
+  "market_scope": "A-share",
+  "event_theme": "crude_oil_related_events",
+  "event_name": "Trump says Iran talks are underway, crude oil falls on lower conflict risk",
+  "first_trigger": {
+    "date": "2026-03-23",
+    "title": "Oil craters, stocks rally as Trump says Iran talks are underway",
+    "source": "Reuters via MarketScreener",
+    "url": "https://www.marketscreener.com/news/oil-craters-stocks-rally-as-trump-says-iran-talks-are-underway-ce7c5fd8dc88f722",
+    "summary": "Financial news reported crude oil falling sharply after Trump said Iran talks were underway.",
+    "confidence": 0.55,
+    "manual_check_required": true,
+    "additional_sources": [
+      {
+        "source": "Reuters via MarketScreener",
+        "url": "https://www.marketscreener.com/news/oil-craters-stocks-rally-as-trump-says-iran-talks-are-underway-ce7c5fd8dc88f722",
+        "title": "Oil craters, stocks rally as Trump says Iran talks are underway"
+      }
+    ]
+  },
+  "asset": {
+    "asset_id": "crude_oil",
+    "asset_name": "南方原油LOF",
+    "asset_region": "China",
+    "asset_market": "QDII-FOF-LOF",
+    "asset_code": "501018",
+    "exchange": "SH",
+    "data_source": "local_csv_or_akshare_or_eastmoney_or_manual_csv",
+    "proxy_reason": "用于观察全球原油事件对A股可交易原油相关资产的影响。重要 caveat: 南方原油LOF不是纯原油ETF，存在QDII/FOF/LOF结构、NAV滞后、折溢价以及海外市场交易时段差异，收益解释需谨慎。",
+    "asset_proxy_reason": "用于观察全球原油事件对A股可交易原油相关资产的影响。重要 caveat: 南方原油LOF不是纯原油ETF，存在QDII/FOF/LOF结构、NAV滞后、折溢价以及海外市场交易时段差异，收益解释需谨慎。"
+  },
+  "asset_impact": {
+    "asset_impact_id": "20260323_trump_says_iran_talks_are_underway_crude_oil_falls_on_lower_conflict_ris_009_crude_oil_01",
+    "parent_event_id": "20260323_trump_says_iran_talks_are_underway_crude_oil_falls_on_lower_conflict_ris_009",
+    "asset_id": "crude_oil",
+    "impact_summary": "Financial news reported crude oil falling sharply after Trump said Iran talks were underway.",
+    "mapping_confidence": 0.5
+  },
+  "signal": {
+    "direction": "bearish",
+    "reasoning": "Reduced near-term conflict risk can lower crude-oil geopolitical risk premia.",
+    "confidence": 0.5
+  },
+  "price_data": {
+    "frequency": "daily",
+    "source": "local_raw_prices:ASHARE_CRUDE_OIL_PROXY.csv",
+    "entry_rule": "first_china_trading_day_open_after_event",
+    "entry_date": "2026-03-25",
+    "entry_price": 2.381,
+    "price_check_required": true
+  },
+  "returns": {
+    "return_1d": 0.0168,
+    "return_3d": 0.02268,
+    "return_5d": -0.123478,
+    "return_10d": 0.00462,
+    "return_20d": -0.156657,
+    "return_60d": null,
+    "return_120d": null,
+    "max_return_120d": null,
+    "max_drawdown_120d": null
+  },
+  "audit": {
+    "news_verified": true,
+    "price_verified": true,
+    "source_count": 1,
+    "source_quality": "financial_news",
+    "selection_criteria": [
+      "war_geopolitics",
+      "abnormal_price_movement",
+      "market_moving_financial_news"
+    ],
+    "merged_candidate_ids": [
+      "raw_oil_20260323_trump_iran_talks"
+    ],
+    "notes": "Included to exercise recent local price-return calculation. Verify against the original Reuters story before production use. | Proxy caveat: 用于观察全球原油事件对A股可交易原油相关资产的影响。重要 caveat: 南方原油LOF不是纯原油ETF，存在QDII/FOF/LOF结构、NAV滞后、折溢价以及海外市场交易时段差异，收益解释需谨慎。 | Insufficient future bars for return_60d. | Insufficient future bars for return_120d. | Insufficient future bars for max_return_120d and max_drawdown_120d."
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "event_id": "20221007_semiconductor_us_announces_advanced_computing_and_semiconductor_export_control_011",
+  "observation_id": "20221007_us_announces_advanced_computing_and_semiconductor_export_controls_on_chi_011_semiconductor_01",
+  "event_instance_id": "20221007_us_announces_advanced_computing_and_semiconductor_export_controls_on_chi_011",
+  "parent_event_id": "20221007_us_announces_advanced_computing_and_semiconductor_export_controls_on_chi_011",
+  "asset_impact_id": "20221007_us_announces_advanced_computing_and_semiconductor_export_controls_on_chi_011_semiconductor_01",
+  "event_importance_score": 0.915,
+  "source_reliability_score": 0.95,
+  "trigger_date_confidence": 0.75,
+  "mapping_confidence": 0.55,
+  "production_ready": false,
+  "market_scope": "A-share",
+  "event_theme": "semiconductor_related_events",
+  "event_name": "US announces advanced-computing and semiconductor export controls on China",
+  "first_trigger": {
+    "date": "2022-10-07",
+    "title": "Commerce implements new export controls on advanced computing and semiconductor manufacturing items",
+    "source": "Bureau of Industry and Security",
+    "url": "https://www.bis.doc.gov/index.php/documents/about-bis/newsroom/press-releases/3158-2022-10-07-bis-press-release-advanced-computing-and-semiconductor-manufacturing-controls-final/file",
+    "summary": "BIS announced export controls targeting advanced computing chips, supercomputer end uses, and semiconductor manufacturing items.",
+    "confidence": 0.75,
+    "manual_check_required": true,
+    "additional_sources": [
+      {
+        "source": "Bureau of Industry and Security",
+        "url": "https://www.bis.doc.gov/index.php/documents/about-bis/newsroom/press-releases/3158-2022-10-07-bis-press-release-advanced-computing-and-semiconductor-manufacturing-controls-final/file",
+        "title": "Commerce implements new export controls on advanced computing and semiconductor manufacturing items"
+      }
+    ]
+  },
+  "asset": {
+    "asset_id": "semiconductor",
+    "asset_name": "国联安半导体ETF",
+    "asset_region": "China",
+    "asset_market": "A-share ETF",
+    "asset_code": "512480",
+    "exchange": "SH",
+    "data_source": "local_csv_or_akshare_or_eastmoney_or_manual_csv",
+    "proxy_reason": "用于观察全球半导体事件对A股半导体板块的影响",
+    "asset_proxy_reason": "用于观察全球半导体事件对A股半导体板块的影响"
+  },
+  "asset_impact": {
+    "asset_impact_id": "20221007_us_announces_advanced_computing_and_semiconductor_export_controls_on_chi_011_semiconductor_01",
+    "parent_event_id": "20221007_us_announces_advanced_computing_and_semiconductor_export_controls_on_chi_011",
+    "asset_id": "semiconductor",
+    "impact_summary": "BIS announced export controls targeting advanced computing chips, supercomputer end uses, and semiconductor manufacturing items.",
+    "mapping_confidence": 0.55
+  },
+  "signal": {
+    "direction": "bearish",
+    "reasoning": "Export controls can restrict sales and increase supply-chain uncertainty for semiconductor companies.",
+    "confidence": 0.55
+  },
+  "price_data": {
+    "frequency": "daily",
+    "source": "local_raw_prices:ASHARE_SEMICONDUCTOR_PROXY.csv",
+    "entry_rule": "first_china_trading_day_open_after_event",
+    "entry_date": "2022-10-10",
+    "entry_price": 0.808,
+    "price_check_required": false
+  },
+  "returns": {
+    "return_1d": -0.07302,
+    "return_3d": -0.042079,
+    "return_5d": 0.002475,
+    "return_10d": 0.022277,
+    "return_20d": 0.095297,
+    "return_60d": 0.034653,
+    "return_120d": 0.289604,
+    "max_return_120d": 0.289604,
+    "max_drawdown_120d": -0.12851
+  },
+  "audit": {
+    "news_verified": true,
+    "price_verified": true,
+    "source_count": 2,
+    "source_quality": "official_plus_financial_news",
+    "selection_criteria": [
+      "export_controls",
+      "major_company_industry_policy",
+      "market_moving_official_statement"
+    ],
+    "merged_candidate_ids": [
+      "raw_semi_20221007_bis_export_controls"
+    ],
+    "notes": "Collected as a major semiconductor export-control event."
+  }
+}

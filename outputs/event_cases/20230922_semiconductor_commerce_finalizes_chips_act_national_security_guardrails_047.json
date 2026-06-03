@@ -1,0 +1,87 @@
+{
+  "event_id": "20230922_semiconductor_commerce_finalizes_chips_act_national_security_guardrails_047",
+  "observation_id": "20230922_commerce_finalizes_chips_act_national_security_guardrails_047_semiconductor_01",
+  "event_instance_id": "20230922_commerce_finalizes_chips_act_national_security_guardrails_047",
+  "parent_event_id": "20230922_commerce_finalizes_chips_act_national_security_guardrails_047",
+  "asset_impact_id": "20230922_commerce_finalizes_chips_act_national_security_guardrails_047_semiconductor_01",
+  "event_importance_score": 0.575,
+  "source_reliability_score": 0.8,
+  "trigger_date_confidence": 0.55,
+  "mapping_confidence": 0.35,
+  "production_ready": false,
+  "market_scope": "A-share",
+  "event_theme": "semiconductor_related_events",
+  "event_name": "Commerce finalizes CHIPS Act national security guardrails",
+  "first_trigger": {
+    "date": "2023-09-22",
+    "title": "CHIPS for America guardrails final rule",
+    "source": "NIST",
+    "url": "https://www.nist.gov/document/external-deck-guardrails-final-rule",
+    "summary": "Commerce finalized national security guardrails for CHIPS Act funding, restricting some expansion in countries of concern.",
+    "confidence": 0.55,
+    "manual_check_required": true,
+    "additional_sources": [
+      {
+        "source": "NIST",
+        "url": "https://www.nist.gov/document/external-deck-guardrails-final-rule",
+        "title": "CHIPS for America guardrails final rule"
+      }
+    ]
+  },
+  "asset": {
+    "asset_id": "semiconductor",
+    "asset_name": "国联安半导体ETF",
+    "asset_region": "China",
+    "asset_market": "A-share ETF",
+    "asset_code": "512480",
+    "exchange": "SH",
+    "data_source": "local_csv_or_akshare_or_eastmoney_or_manual_csv",
+    "proxy_reason": "用于观察全球半导体事件对A股半导体板块的影响",
+    "asset_proxy_reason": "用于观察全球半导体事件对A股半导体板块的影响"
+  },
+  "asset_impact": {
+    "asset_impact_id": "20230922_commerce_finalizes_chips_act_national_security_guardrails_047_semiconductor_01",
+    "parent_event_id": "20230922_commerce_finalizes_chips_act_national_security_guardrails_047",
+    "asset_id": "semiconductor",
+    "impact_summary": "Commerce finalized national security guardrails for CHIPS Act funding, restricting some expansion in countries of concern.",
+    "mapping_confidence": 0.35
+  },
+  "signal": {
+    "direction": "uncertain",
+    "reasoning": "Guardrails support domestic capacity but restrict China-linked expansion, creating mixed effects.",
+    "confidence": 0.35
+  },
+  "price_data": {
+    "frequency": "daily",
+    "source": "local_raw_prices:ASHARE_SEMICONDUCTOR_PROXY.csv",
+    "entry_rule": "first_china_trading_day_open_after_event",
+    "entry_date": "2023-09-25",
+    "entry_price": 0.815,
+    "price_check_required": false
+  },
+  "returns": {
+    "return_1d": -0.018405,
+    "return_3d": -0.006135,
+    "return_5d": 0.008589,
+    "return_10d": 0.011043,
+    "return_20d": 0.047853,
+    "return_60d": -0.053988,
+    "return_120d": -0.136196,
+    "max_return_120d": 0.082209,
+    "max_drawdown_120d": -0.344671
+  },
+  "audit": {
+    "news_verified": true,
+    "price_verified": true,
+    "source_count": 1,
+    "source_quality": "official",
+    "selection_criteria": [
+      "major_company_industry_policy",
+      "export_controls"
+    ],
+    "merged_candidate_ids": [
+      "exp_semi_20230922_chips_guardrails"
+    ],
+    "notes": "Expansion candidate; source URL should be manually reviewed before production use."
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "event_id": "20250201_crude_oil_trump_imposes_tariffs_on_imports_from_canada_mexico_and_china_014",
+  "observation_id": "20250201_trump_imposes_tariffs_on_imports_from_canada_mexico_and_china_014_crude_oil_01",
+  "event_instance_id": "20250201_trump_imposes_tariffs_on_imports_from_canada_mexico_and_china_014",
+  "parent_event_id": "20250201_trump_imposes_tariffs_on_imports_from_canada_mexico_and_china_014",
+  "asset_impact_id": "20250201_trump_imposes_tariffs_on_imports_from_canada_mexico_and_china_014_crude_oil_01",
+  "event_importance_score": 0.895,
+  "source_reliability_score": 0.95,
+  "trigger_date_confidence": 0.7,
+  "mapping_confidence": 0.35,
+  "production_ready": false,
+  "market_scope": "A-share",
+  "event_theme": "trump_related_events",
+  "event_name": "Trump imposes tariffs on imports from Canada, Mexico, and China",
+  "first_trigger": {
+    "date": "2025-02-01",
+    "title": "President Donald J. Trump imposes tariffs on imports from Canada, Mexico and China",
+    "source": "White House",
+    "url": "https://www.whitehouse.gov/fact-sheets/2025/02/fact-sheet-president-donald-j-trump-imposes-tariffs-on-imports-from-canada-mexico-and-china/",
+    "summary": "The White House announced tariffs on imports from Canada, Mexico, and China.",
+    "confidence": 0.7,
+    "manual_check_required": true,
+    "additional_sources": [
+      {
+        "source": "White House",
+        "url": "https://www.whitehouse.gov/fact-sheets/2025/02/fact-sheet-president-donald-j-trump-imposes-tariffs-on-imports-from-canada-mexico-and-china/",
+        "title": "President Donald J. Trump imposes tariffs on imports from Canada, Mexico and China"
+      }
+    ]
+  },
+  "asset": {
+    "asset_id": "crude_oil",
+    "asset_name": "南方原油LOF",
+    "asset_region": "China",
+    "asset_market": "QDII-FOF-LOF",
+    "asset_code": "501018",
+    "exchange": "SH",
+    "data_source": "local_csv_or_akshare_or_eastmoney_or_manual_csv",
+    "proxy_reason": "用于观察全球原油事件对A股可交易原油相关资产的影响。重要 caveat: 南方原油LOF不是纯原油ETF，存在QDII/FOF/LOF结构、NAV滞后、折溢价以及海外市场交易时段差异，收益解释需谨慎。",
+    "asset_proxy_reason": "用于观察全球原油事件对A股可交易原油相关资产的影响。重要 caveat: 南方原油LOF不是纯原油ETF，存在QDII/FOF/LOF结构、NAV滞后、折溢价以及海外市场交易时段差异，收益解释需谨慎。"
+  },
+  "asset_impact": {
+    "asset_impact_id": "20250201_trump_imposes_tariffs_on_imports_from_canada_mexico_and_china_014_crude_oil_01",
+    "parent_event_id": "20250201_trump_imposes_tariffs_on_imports_from_canada_mexico_and_china_014",
+    "asset_id": "crude_oil",
+    "impact_summary": "The White House announced tariffs on imports from Canada, Mexico, and China.",
+    "mapping_confidence": 0.35
+  },
+  "signal": {
+    "direction": "uncertain",
+    "reasoning": "Broad tariffs can affect demand expectations, energy costs, and cross-border commodity flows.",
+    "confidence": 0.35
+  },
+  "price_data": {
+    "frequency": "daily",
+    "source": "local_raw_prices:ASHARE_CRUDE_OIL_PROXY.csv",
+    "entry_rule": "first_china_trading_day_open_after_event",
+    "entry_date": "2025-02-05",
+    "entry_price": 1.298,
+    "price_check_required": false
+  },
+  "returns": {
+    "return_1d": -0.003852,
+    "return_3d": 0.004622,
+    "return_5d": 0.009245,
+    "return_10d": -0.002311,
+    "return_20d": -0.043914,
+    "return_60d": -0.113251,
+    "return_120d": -0.01926,
+    "max_return_120d": 0.110169,
+    "max_drawdown_120d": -0.180045
+  },
+  "audit": {
+    "news_verified": true,
+    "price_verified": true,
+    "source_count": 2,
+    "source_quality": "official_plus_financial_news",
+    "selection_criteria": [
+      "tariffs",
+      "demand",
+      "market_moving_official_statement"
+    ],
+    "merged_candidate_ids": [
+      "raw_trump_20250201_canada_mexico_china_tariffs"
+    ],
+    "notes": "Current-term Trump event; included for tariff coverage. | Proxy caveat: 用于观察全球原油事件对A股可交易原油相关资产的影响。重要 caveat: 南方原油LOF不是纯原油ETF，存在QDII/FOF/LOF结构、NAV滞后、折溢价以及海外市场交易时段差异，收益解释需谨慎。"
+  }
+}

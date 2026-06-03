@@ -1,0 +1,88 @@
+{
+  "event_id": "20230331_semiconductor_japan_restricts_chipmaking_equipment_exports_045",
+  "observation_id": "20230331_japan_restricts_chipmaking_equipment_exports_045_semiconductor_01",
+  "event_instance_id": "20230331_japan_restricts_chipmaking_equipment_exports_045",
+  "parent_event_id": "20230331_japan_restricts_chipmaking_equipment_exports_045",
+  "asset_impact_id": "20230331_japan_restricts_chipmaking_equipment_exports_045_semiconductor_01",
+  "event_importance_score": 0.805,
+  "source_reliability_score": 0.65,
+  "trigger_date_confidence": 0.6,
+  "mapping_confidence": 0.45,
+  "production_ready": false,
+  "market_scope": "A-share",
+  "event_theme": "semiconductor_related_events",
+  "event_name": "Japan restricts chipmaking equipment exports",
+  "first_trigger": {
+    "date": "2023-03-31",
+    "title": "Japan restricts chipmaking equipment exports as it aligns with US China curbs",
+    "source": "Reuters via Investing.com",
+    "url": "https://www.investing.com/news/stock-market-news/japan-to-restrict-chipmaking-equipment-exports-aligning-it-with-us-china-curbs-3045739",
+    "summary": "Japan announced restrictions on exports of semiconductor manufacturing equipment, aligning with US-led China curbs.",
+    "confidence": 0.6,
+    "manual_check_required": true,
+    "additional_sources": [
+      {
+        "source": "Reuters via Investing.com",
+        "url": "https://www.investing.com/news/stock-market-news/japan-to-restrict-chipmaking-equipment-exports-aligning-it-with-us-china-curbs-3045739",
+        "title": "Japan restricts chipmaking equipment exports as it aligns with US China curbs"
+      }
+    ]
+  },
+  "asset": {
+    "asset_id": "semiconductor",
+    "asset_name": "国联安半导体ETF",
+    "asset_region": "China",
+    "asset_market": "A-share ETF",
+    "asset_code": "512480",
+    "exchange": "SH",
+    "data_source": "local_csv_or_akshare_or_eastmoney_or_manual_csv",
+    "proxy_reason": "用于观察全球半导体事件对A股半导体板块的影响",
+    "asset_proxy_reason": "用于观察全球半导体事件对A股半导体板块的影响"
+  },
+  "asset_impact": {
+    "asset_impact_id": "20230331_japan_restricts_chipmaking_equipment_exports_045_semiconductor_01",
+    "parent_event_id": "20230331_japan_restricts_chipmaking_equipment_exports_045",
+    "asset_id": "semiconductor",
+    "impact_summary": "Japan announced restrictions on exports of semiconductor manufacturing equipment, aligning with US-led China curbs.",
+    "mapping_confidence": 0.45
+  },
+  "signal": {
+    "direction": "bearish",
+    "reasoning": "Multilateral equipment controls can tighten supply-chain and policy constraints for semiconductor manufacturing.",
+    "confidence": 0.45
+  },
+  "price_data": {
+    "frequency": "daily",
+    "source": "local_raw_prices:ASHARE_SEMICONDUCTOR_PROXY.csv",
+    "entry_rule": "first_china_trading_day_open_after_event",
+    "entry_date": "2023-04-03",
+    "entry_price": 0.991,
+    "price_check_required": false
+  },
+  "returns": {
+    "return_1d": 0.051463,
+    "return_3d": 0.112008,
+    "return_5d": 0.067608,
+    "return_10d": 0.058527,
+    "return_20d": -0.069627,
+    "return_60d": -0.073663,
+    "return_120d": -0.192735,
+    "max_return_120d": 0.112008,
+    "max_drawdown_120d": -0.294011
+  },
+  "audit": {
+    "news_verified": true,
+    "price_verified": true,
+    "source_count": 1,
+    "source_quality": "financial_news",
+    "selection_criteria": [
+      "export_controls",
+      "major_company_industry_policy",
+      "market_moving_financial_news"
+    ],
+    "merged_candidate_ids": [
+      "exp_semi_20230331_japan_chip_equipment_controls"
+    ],
+    "notes": "Expansion candidate; verify against original government publication before production use."
+  }
+}

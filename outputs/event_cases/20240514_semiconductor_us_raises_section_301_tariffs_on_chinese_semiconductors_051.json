@@ -1,0 +1,88 @@
+{
+  "event_id": "20240514_semiconductor_us_raises_section_301_tariffs_on_chinese_semiconductors_051",
+  "observation_id": "20240514_us_raises_section_301_tariffs_on_chinese_semiconductors_051_semiconductor_01",
+  "event_instance_id": "20240514_us_raises_section_301_tariffs_on_chinese_semiconductors_051",
+  "parent_event_id": "20240514_us_raises_section_301_tariffs_on_chinese_semiconductors_051",
+  "asset_impact_id": "20240514_us_raises_section_301_tariffs_on_chinese_semiconductors_051_semiconductor_01",
+  "event_importance_score": 0.795,
+  "source_reliability_score": 0.8,
+  "trigger_date_confidence": 0.65,
+  "mapping_confidence": 0.35,
+  "production_ready": false,
+  "market_scope": "A-share",
+  "event_theme": "semiconductor_related_events",
+  "event_name": "US raises Section 301 tariffs on Chinese semiconductors",
+  "first_trigger": {
+    "date": "2024-05-14",
+    "title": "President Biden takes action to protect American workers and businesses from China's unfair trade practices",
+    "source": "US Department of Commerce",
+    "url": "https://www.commerce.gov/news/fact-sheets/2024/05/fact-sheet-president-biden-takes-action-protect-american-workers-and",
+    "summary": "The US announced increased tariffs on selected Chinese imports, including semiconductors.",
+    "confidence": 0.65,
+    "manual_check_required": true,
+    "additional_sources": [
+      {
+        "source": "US Department of Commerce",
+        "url": "https://www.commerce.gov/news/fact-sheets/2024/05/fact-sheet-president-biden-takes-action-protect-american-workers-and",
+        "title": "President Biden takes action to protect American workers and businesses from China's unfair trade practices"
+      }
+    ]
+  },
+  "asset": {
+    "asset_id": "semiconductor",
+    "asset_name": "国联安半导体ETF",
+    "asset_region": "China",
+    "asset_market": "A-share ETF",
+    "asset_code": "512480",
+    "exchange": "SH",
+    "data_source": "local_csv_or_akshare_or_eastmoney_or_manual_csv",
+    "proxy_reason": "用于观察全球半导体事件对A股半导体板块的影响",
+    "asset_proxy_reason": "用于观察全球半导体事件对A股半导体板块的影响"
+  },
+  "asset_impact": {
+    "asset_impact_id": "20240514_us_raises_section_301_tariffs_on_chinese_semiconductors_051_semiconductor_01",
+    "parent_event_id": "20240514_us_raises_section_301_tariffs_on_chinese_semiconductors_051",
+    "asset_id": "semiconductor",
+    "impact_summary": "The US announced increased tariffs on selected Chinese imports, including semiconductors.",
+    "mapping_confidence": 0.35
+  },
+  "signal": {
+    "direction": "uncertain",
+    "reasoning": "Tariffs can support protected domestic capacity but also raise supply-chain and retaliation risk.",
+    "confidence": 0.35
+  },
+  "price_data": {
+    "frequency": "daily",
+    "source": "local_raw_prices:ASHARE_SEMICONDUCTOR_PROXY.csv",
+    "entry_rule": "first_china_trading_day_open_after_event",
+    "entry_date": "2024-05-15",
+    "entry_price": 0.685,
+    "price_check_required": false
+  },
+  "returns": {
+    "return_1d": -0.008759,
+    "return_3d": 0.007299,
+    "return_5d": 0.00438,
+    "return_10d": -0.011679,
+    "return_20d": 0.074453,
+    "return_60d": 0.017518,
+    "return_120d": 0.636496,
+    "max_return_120d": 0.636496,
+    "max_drawdown_120d": -0.196104
+  },
+  "audit": {
+    "news_verified": true,
+    "price_verified": true,
+    "source_count": 1,
+    "source_quality": "official",
+    "selection_criteria": [
+      "tariffs",
+      "major_company_industry_policy",
+      "market_moving_official_statement"
+    ],
+    "merged_candidate_ids": [
+      "exp_semi_20240514_china_section301_semis"
+    ],
+    "notes": "Expansion candidate; source URL should be manually reviewed before production use."
+  }
+}

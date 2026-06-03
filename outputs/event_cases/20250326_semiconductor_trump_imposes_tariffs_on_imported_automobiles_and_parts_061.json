@@ -1,0 +1,88 @@
+{
+  "event_id": "20250326_semiconductor_trump_imposes_tariffs_on_imported_automobiles_and_parts_061",
+  "observation_id": "20250326_trump_imposes_tariffs_on_imported_automobiles_and_parts_061_semiconductor_01",
+  "event_instance_id": "20250326_trump_imposes_tariffs_on_imported_automobiles_and_parts_061",
+  "parent_event_id": "20250326_trump_imposes_tariffs_on_imported_automobiles_and_parts_061",
+  "asset_impact_id": "20250326_trump_imposes_tariffs_on_imported_automobiles_and_parts_061_semiconductor_01",
+  "event_importance_score": 0.795,
+  "source_reliability_score": 0.8,
+  "trigger_date_confidence": 0.65,
+  "mapping_confidence": 0.35,
+  "production_ready": false,
+  "market_scope": "A-share",
+  "event_theme": "trump_related_events",
+  "event_name": "Trump imposes tariffs on imported automobiles and parts",
+  "first_trigger": {
+    "date": "2025-03-26",
+    "title": "Adjusting imports of automobiles and automobile parts into the United States",
+    "source": "White House",
+    "url": "https://www.whitehouse.gov/presidential-actions/2025/03/adjusting-imports-of-automobiles-and-autombile-parts-into-the-united-states/",
+    "summary": "Trump imposed Section 232 tariffs on imported automobiles and auto parts.",
+    "confidence": 0.65,
+    "manual_check_required": true,
+    "additional_sources": [
+      {
+        "source": "White House",
+        "url": "https://www.whitehouse.gov/presidential-actions/2025/03/adjusting-imports-of-automobiles-and-autombile-parts-into-the-united-states/",
+        "title": "Adjusting imports of automobiles and automobile parts into the United States"
+      }
+    ]
+  },
+  "asset": {
+    "asset_id": "semiconductor",
+    "asset_name": "国联安半导体ETF",
+    "asset_region": "China",
+    "asset_market": "A-share ETF",
+    "asset_code": "512480",
+    "exchange": "SH",
+    "data_source": "local_csv_or_akshare_or_eastmoney_or_manual_csv",
+    "proxy_reason": "用于观察全球半导体事件对A股半导体板块的影响",
+    "asset_proxy_reason": "用于观察全球半导体事件对A股半导体板块的影响"
+  },
+  "asset_impact": {
+    "asset_impact_id": "20250326_trump_imposes_tariffs_on_imported_automobiles_and_parts_061_semiconductor_01",
+    "parent_event_id": "20250326_trump_imposes_tariffs_on_imported_automobiles_and_parts_061",
+    "asset_id": "semiconductor",
+    "impact_summary": "Auto tariff shock mapped to semiconductor demand.",
+    "mapping_confidence": 0.35
+  },
+  "signal": {
+    "direction": "bearish",
+    "reasoning": "Auto tariffs can disrupt auto supply chains and chip demand expectations.",
+    "confidence": 0.35
+  },
+  "price_data": {
+    "frequency": "daily",
+    "source": "local_raw_prices:ASHARE_SEMICONDUCTOR_PROXY.csv",
+    "entry_rule": "first_china_trading_day_open_after_event",
+    "entry_date": "2025-03-27",
+    "entry_price": 1.051,
+    "price_check_required": false
+  },
+  "returns": {
+    "return_1d": -0.002854,
+    "return_3d": -0.000951,
+    "return_5d": -0.009515,
+    "return_10d": 0.003806,
+    "return_20d": -0.014272,
+    "return_60d": -0.021884,
+    "return_120d": 0.356803,
+    "max_return_120d": 0.356803,
+    "max_drawdown_120d": -0.128531
+  },
+  "audit": {
+    "news_verified": true,
+    "price_verified": true,
+    "source_count": 1,
+    "source_quality": "official",
+    "selection_criteria": [
+      "tariffs",
+      "major_company_industry_policy",
+      "market_moving_official_statement"
+    ],
+    "merged_candidate_ids": [
+      "exp_trump_20250326_auto_tariffs"
+    ],
+    "notes": "Current-term Trump multi-asset candidate."
+  }
+}

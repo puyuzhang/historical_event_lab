@@ -1,0 +1,88 @@
+{
+  "event_id": "20230312_gold_us_authorities_announce_systemic_risk_backstop_after_svb_failure_003",
+  "observation_id": "20230312_us_authorities_announce_systemic_risk_backstop_after_svb_failure_003_gold_01",
+  "event_instance_id": "20230312_us_authorities_announce_systemic_risk_backstop_after_svb_failure_003",
+  "parent_event_id": "20230312_us_authorities_announce_systemic_risk_backstop_after_svb_failure_003",
+  "asset_impact_id": "20230312_us_authorities_announce_systemic_risk_backstop_after_svb_failure_003_gold_01",
+  "event_importance_score": 0.91,
+  "source_reliability_score": 0.95,
+  "trigger_date_confidence": 0.7,
+  "mapping_confidence": 0.5,
+  "production_ready": false,
+  "market_scope": "A-share",
+  "event_theme": "gold_related_events",
+  "event_name": "US authorities announce systemic-risk backstop after SVB failure",
+  "first_trigger": {
+    "date": "2023-03-12",
+    "title": "Joint statement by Treasury, Federal Reserve, and FDIC",
+    "source": "Federal Reserve",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230312b.htm",
+    "summary": "US authorities announced emergency measures after Silicon Valley Bank failed, heightening financial-stability concerns.",
+    "confidence": 0.7,
+    "manual_check_required": true,
+    "additional_sources": [
+      {
+        "source": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230312b.htm",
+        "title": "Joint statement by Treasury, Federal Reserve, and FDIC"
+      }
+    ]
+  },
+  "asset": {
+    "asset_id": "gold",
+    "asset_name": "华安黄金ETF",
+    "asset_region": "China",
+    "asset_market": "A-share ETF",
+    "asset_code": "518880",
+    "exchange": "SH",
+    "data_source": "local_csv_or_akshare_or_eastmoney_or_manual_csv",
+    "proxy_reason": "用于观察全球黄金事件对A股黄金相关资产的影响",
+    "asset_proxy_reason": "用于观察全球黄金事件对A股黄金相关资产的影响"
+  },
+  "asset_impact": {
+    "asset_impact_id": "20230312_us_authorities_announce_systemic_risk_backstop_after_svb_failure_003_gold_01",
+    "parent_event_id": "20230312_us_authorities_announce_systemic_risk_backstop_after_svb_failure_003",
+    "asset_id": "gold",
+    "impact_summary": "US authorities announced emergency measures after Silicon Valley Bank failed, heightening financial-stability concerns.",
+    "mapping_confidence": 0.5
+  },
+  "signal": {
+    "direction": "bullish",
+    "reasoning": "Banking stress can increase safe-haven demand and reduce rate expectations, supporting gold.",
+    "confidence": 0.5
+  },
+  "price_data": {
+    "frequency": "daily",
+    "source": "local_raw_prices:ASHARE_GOLD_PROXY.csv",
+    "entry_rule": "first_china_trading_day_open_after_event",
+    "entry_date": "2023-03-13",
+    "entry_price": 4.106,
+    "price_check_required": false
+  },
+  "returns": {
+    "return_1d": 0.008768,
+    "return_3d": 0.016561,
+    "return_5d": 0.053824,
+    "return_10d": 0.034096,
+    "return_20d": 0.049927,
+    "return_60d": 0.065514,
+    "return_120d": 0.097906,
+    "max_return_120d": 0.097906,
+    "max_drawdown_120d": -0.026048
+  },
+  "audit": {
+    "news_verified": true,
+    "price_verified": true,
+    "source_count": 2,
+    "source_quality": "official_plus_financial_news",
+    "selection_criteria": [
+      "financial_stability",
+      "monetary_policy",
+      "market_moving_official_statement"
+    ],
+    "merged_candidate_ids": [
+      "raw_gold_20230312_banking_stress"
+    ],
+    "notes": "Collected as a market-moving financial-stability shock."
+  }
+}

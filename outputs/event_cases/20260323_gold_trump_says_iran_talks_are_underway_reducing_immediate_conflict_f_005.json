@@ -1,0 +1,88 @@
+{
+  "event_id": "20260323_gold_trump_says_iran_talks_are_underway_reducing_immediate_conflict_f_005",
+  "observation_id": "20260323_trump_says_iran_talks_are_underway_reducing_immediate_conflict_fears_005_gold_01",
+  "event_instance_id": "20260323_trump_says_iran_talks_are_underway_reducing_immediate_conflict_fears_005",
+  "parent_event_id": "20260323_trump_says_iran_talks_are_underway_reducing_immediate_conflict_fears_005",
+  "asset_impact_id": "20260323_trump_says_iran_talks_are_underway_reducing_immediate_conflict_fears_005_gold_01",
+  "event_importance_score": 0.8,
+  "source_reliability_score": 0.65,
+  "trigger_date_confidence": 0.55,
+  "mapping_confidence": 0.4,
+  "production_ready": false,
+  "market_scope": "A-share",
+  "event_theme": "gold_related_events",
+  "event_name": "Trump says Iran talks are underway, reducing immediate conflict fears",
+  "first_trigger": {
+    "date": "2026-03-23",
+    "title": "Oil craters, stocks rally as Trump says Iran talks are underway",
+    "source": "Reuters via MarketScreener",
+    "url": "https://www.marketscreener.com/news/oil-craters-stocks-rally-as-trump-says-iran-talks-are-underway-ce7c5fd8dc88f722",
+    "summary": "Financial news reported a market reaction after Trump said Iran talks were underway, reducing immediate geopolitical fears.",
+    "confidence": 0.55,
+    "manual_check_required": true,
+    "additional_sources": [
+      {
+        "source": "Reuters via MarketScreener",
+        "url": "https://www.marketscreener.com/news/oil-craters-stocks-rally-as-trump-says-iran-talks-are-underway-ce7c5fd8dc88f722",
+        "title": "Oil craters, stocks rally as Trump says Iran talks are underway"
+      }
+    ]
+  },
+  "asset": {
+    "asset_id": "gold",
+    "asset_name": "华安黄金ETF",
+    "asset_region": "China",
+    "asset_market": "A-share ETF",
+    "asset_code": "518880",
+    "exchange": "SH",
+    "data_source": "local_csv_or_akshare_or_eastmoney_or_manual_csv",
+    "proxy_reason": "用于观察全球黄金事件对A股黄金相关资产的影响",
+    "asset_proxy_reason": "用于观察全球黄金事件对A股黄金相关资产的影响"
+  },
+  "asset_impact": {
+    "asset_impact_id": "20260323_trump_says_iran_talks_are_underway_reducing_immediate_conflict_fears_005_gold_01",
+    "parent_event_id": "20260323_trump_says_iran_talks_are_underway_reducing_immediate_conflict_fears_005",
+    "asset_id": "gold",
+    "impact_summary": "Financial news reported a market reaction after Trump said Iran talks were underway, reducing immediate geopolitical fears.",
+    "mapping_confidence": 0.4
+  },
+  "signal": {
+    "direction": "bearish",
+    "reasoning": "A reduction in immediate geopolitical conflict risk can reduce safe-haven demand for gold.",
+    "confidence": 0.4
+  },
+  "price_data": {
+    "frequency": "daily",
+    "source": "local_raw_prices:ASHARE_GOLD_PROXY.csv",
+    "entry_rule": "first_china_trading_day_open_after_event",
+    "entry_date": "2026-03-24",
+    "entry_price": 9.21,
+    "price_check_required": true
+  },
+  "returns": {
+    "return_1d": 0.046797,
+    "return_3d": 0.030836,
+    "return_5d": 0.053094,
+    "return_10d": 0.098046,
+    "return_20d": 0.086211,
+    "return_60d": null,
+    "return_120d": null,
+    "max_return_120d": null,
+    "max_drawdown_120d": null
+  },
+  "audit": {
+    "news_verified": true,
+    "price_verified": true,
+    "source_count": 1,
+    "source_quality": "financial_news",
+    "selection_criteria": [
+      "war_geopolitics",
+      "abnormal_price_movement",
+      "market_moving_financial_news"
+    ],
+    "merged_candidate_ids": [
+      "raw_gold_20260323_trump_iran_talks"
+    ],
+    "notes": "Included to exercise recent local price-return calculation. Verify against the original Reuters story before production use. | Insufficient future bars for return_60d. | Insufficient future bars for return_120d. | Insufficient future bars for max_return_120d and max_drawdown_120d."
+  }
+}

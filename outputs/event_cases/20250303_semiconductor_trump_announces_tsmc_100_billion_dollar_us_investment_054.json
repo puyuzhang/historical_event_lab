@@ -1,0 +1,88 @@
+{
+  "event_id": "20250303_semiconductor_trump_announces_tsmc_100_billion_dollar_us_investment_054",
+  "observation_id": "20250303_trump_announces_tsmc_100_billion_dollar_us_investment_054_semiconductor_01",
+  "event_instance_id": "20250303_trump_announces_tsmc_100_billion_dollar_us_investment_054",
+  "parent_event_id": "20250303_trump_announces_tsmc_100_billion_dollar_us_investment_054",
+  "asset_impact_id": "20250303_trump_announces_tsmc_100_billion_dollar_us_investment_054_semiconductor_01",
+  "event_importance_score": 0.58,
+  "source_reliability_score": 0.8,
+  "trigger_date_confidence": 0.65,
+  "mapping_confidence": 0.4,
+  "production_ready": false,
+  "market_scope": "A-share",
+  "event_theme": "semiconductor_related_events",
+  "event_name": "Trump announces TSMC 100 billion dollar US investment",
+  "first_trigger": {
+    "date": "2025-03-03",
+    "title": "Another Historic Investment Secured Under President Trump",
+    "source": "White House",
+    "url": "https://www.whitehouse.gov/releases/2025/03/another-historic-investment-secured-under-president-trump/",
+    "summary": "Trump and TSMC announced a $100 billion investment in US semiconductor manufacturing.",
+    "confidence": 0.65,
+    "manual_check_required": true,
+    "additional_sources": [
+      {
+        "source": "White House",
+        "url": "https://www.whitehouse.gov/releases/2025/03/another-historic-investment-secured-under-president-trump/",
+        "title": "Another Historic Investment Secured Under President Trump"
+      }
+    ]
+  },
+  "asset": {
+    "asset_id": "semiconductor",
+    "asset_name": "国联安半导体ETF",
+    "asset_region": "China",
+    "asset_market": "A-share ETF",
+    "asset_code": "512480",
+    "exchange": "SH",
+    "data_source": "local_csv_or_akshare_or_eastmoney_or_manual_csv",
+    "proxy_reason": "用于观察全球半导体事件对A股半导体板块的影响",
+    "asset_proxy_reason": "用于观察全球半导体事件对A股半导体板块的影响"
+  },
+  "asset_impact": {
+    "asset_impact_id": "20250303_trump_announces_tsmc_100_billion_dollar_us_investment_054_semiconductor_01",
+    "parent_event_id": "20250303_trump_announces_tsmc_100_billion_dollar_us_investment_054",
+    "asset_id": "semiconductor",
+    "impact_summary": "Trump and TSMC announced a $100 billion investment in US semiconductor manufacturing.",
+    "mapping_confidence": 0.4
+  },
+  "signal": {
+    "direction": "bullish",
+    "reasoning": "Large semiconductor manufacturing investment can support sector sentiment, though it may also shift supply-chain geography.",
+    "confidence": 0.4
+  },
+  "price_data": {
+    "frequency": "daily",
+    "source": "local_raw_prices:ASHARE_SEMICONDUCTOR_PROXY.csv",
+    "entry_rule": "first_china_trading_day_open_after_event",
+    "entry_date": "2025-03-04",
+    "entry_price": 1.082,
+    "price_check_required": false
+  },
+  "returns": {
+    "return_1d": 0.042514,
+    "return_3d": 0.055453,
+    "return_5d": 0.046211,
+    "return_10d": 0.034196,
+    "return_20d": -0.029575,
+    "return_60d": -0.072089,
+    "return_120d": 0.215342,
+    "max_return_120d": 0.229205,
+    "max_drawdown_120d": -0.184801
+  },
+  "audit": {
+    "news_verified": true,
+    "price_verified": true,
+    "source_count": 1,
+    "source_quality": "official",
+    "selection_criteria": [
+      "major_company_industry_policy",
+      "market_moving_official_statement"
+    ],
+    "merged_candidate_ids": [
+      "exp_semi_20250303_tsmc_trump_investment",
+      "exp_trump_20250303_tsmc_investment"
+    ],
+    "notes": "Current-term Trump input in a semiconductor theme. | Deduped candidate: exp_trump_20250303_tsmc_investment"
+  }
+}

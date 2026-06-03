@@ -1,0 +1,88 @@
+{
+  "event_id": "20250213_gold_trump_announces_fair_and_reciprocal_plan_on_trade_059",
+  "observation_id": "20250213_trump_announces_fair_and_reciprocal_plan_on_trade_059_gold_01",
+  "event_instance_id": "20250213_trump_announces_fair_and_reciprocal_plan_on_trade_059",
+  "parent_event_id": "20250213_trump_announces_fair_and_reciprocal_plan_on_trade_059",
+  "asset_impact_id": "20250213_trump_announces_fair_and_reciprocal_plan_on_trade_059_gold_01",
+  "event_importance_score": 0.795,
+  "source_reliability_score": 0.8,
+  "trigger_date_confidence": 0.7,
+  "mapping_confidence": 0.4,
+  "production_ready": false,
+  "market_scope": "A-share",
+  "event_theme": "trump_related_events",
+  "event_name": "Trump announces Fair and Reciprocal Plan on trade",
+  "first_trigger": {
+    "date": "2025-02-13",
+    "title": "President Donald J. Trump announces Fair and Reciprocal Plan on trade",
+    "source": "White House",
+    "url": "https://www.whitehouse.gov/fact-sheets/2025/02/fact-sheet-president-donald-j-trump-announces-fair-and-reciprocal-plan-on-trade/",
+    "summary": "Trump ordered development of a comprehensive plan to counter non-reciprocal trade arrangements.",
+    "confidence": 0.7,
+    "manual_check_required": true,
+    "additional_sources": [
+      {
+        "source": "White House",
+        "url": "https://www.whitehouse.gov/fact-sheets/2025/02/fact-sheet-president-donald-j-trump-announces-fair-and-reciprocal-plan-on-trade/",
+        "title": "President Donald J. Trump announces Fair and Reciprocal Plan on trade"
+      }
+    ]
+  },
+  "asset": {
+    "asset_id": "gold",
+    "asset_name": "华安黄金ETF",
+    "asset_region": "China",
+    "asset_market": "A-share ETF",
+    "asset_code": "518880",
+    "exchange": "SH",
+    "data_source": "local_csv_or_akshare_or_eastmoney_or_manual_csv",
+    "proxy_reason": "用于观察全球黄金事件对A股黄金相关资产的影响",
+    "asset_proxy_reason": "用于观察全球黄金事件对A股黄金相关资产的影响"
+  },
+  "asset_impact": {
+    "asset_impact_id": "20250213_trump_announces_fair_and_reciprocal_plan_on_trade_059_gold_01",
+    "parent_event_id": "20250213_trump_announces_fair_and_reciprocal_plan_on_trade_059",
+    "asset_id": "gold",
+    "impact_summary": "Trade-policy uncertainty mapped to gold.",
+    "mapping_confidence": 0.4
+  },
+  "signal": {
+    "direction": "bullish",
+    "reasoning": "Reciprocal-tariff risk can increase uncertainty and safe-haven demand.",
+    "confidence": 0.4
+  },
+  "price_data": {
+    "frequency": "daily",
+    "source": "local_raw_prices:ASHARE_GOLD_PROXY.csv",
+    "entry_rule": "first_china_trading_day_open_after_event",
+    "entry_date": "2025-02-14",
+    "entry_price": 6.599,
+    "price_check_required": false
+  },
+  "returns": {
+    "return_1d": -0.015912,
+    "return_3d": -0.000152,
+    "return_5d": -0.004698,
+    "return_10d": -0.023488,
+    "return_20d": 0.011214,
+    "return_60d": 0.070162,
+    "return_120d": 0.137748,
+    "max_return_120d": 0.209577,
+    "max_drawdown_120d": -0.115259
+  },
+  "audit": {
+    "news_verified": true,
+    "price_verified": true,
+    "source_count": 1,
+    "source_quality": "official",
+    "selection_criteria": [
+      "tariffs",
+      "major_company_industry_policy",
+      "market_moving_official_statement"
+    ],
+    "merged_candidate_ids": [
+      "exp_trump_20250213_fair_reciprocal_plan"
+    ],
+    "notes": "Current-term Trump multi-asset candidate."
+  }
+}

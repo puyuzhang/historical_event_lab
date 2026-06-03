@@ -1,0 +1,22 @@
+{
+  "source": "StockAnalysis.com historical ETF price tables",
+  "captured_at": "2026-06-03",
+  "notes": "Short local price windows are included so the MVP can calculate some verified forward returns even when live Yahoo/yfinance network fetches are blocked. These files do not provide complete 60/120-trading-day coverage.",
+  "files": {
+    "gld.csv": {
+      "symbol": "GLD",
+      "url": "https://stockanalysis.com/etf/gld/history/",
+      "captured_lines": "historical data table lines 91-141"
+    },
+    "uso.csv": {
+      "symbol": "USO",
+      "url": "https://stockanalysis.com/etf/uso/history/",
+      "captured_lines": "historical data table lines 92-142"
+    },
+    "soxx.csv": {
+      "symbol": "SOXX",
+      "url": "https://stockanalysis.com/etf/soxx/history/",
+      "captured_lines": "historical data table lines 93-143"
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "event_id": "20220224_gold_russia_launches_full_scale_invasion_of_ukraine_002",
+  "observation_id": "20220224_russia_launches_full_scale_invasion_of_ukraine_002_gold_01",
+  "event_instance_id": "20220224_russia_launches_full_scale_invasion_of_ukraine_002",
+  "parent_event_id": "20220224_russia_launches_full_scale_invasion_of_ukraine_002",
+  "asset_impact_id": "20220224_russia_launches_full_scale_invasion_of_ukraine_002_gold_01",
+  "event_importance_score": 0.845,
+  "source_reliability_score": 0.95,
+  "trigger_date_confidence": 0.75,
+  "mapping_confidence": 0.55,
+  "production_ready": false,
+  "market_scope": "A-share",
+  "event_theme": "gold_related_events",
+  "event_name": "Russia launches full-scale invasion of Ukraine",
+  "first_trigger": {
+    "date": "2022-02-24",
+    "title": "Remarks by President Biden on Russia's attack on Ukraine",
+    "source": "White House",
+    "url": "https://www.whitehouse.gov/briefing-room/speeches-remarks/2022/02/24/remarks-by-president-biden-on-russias-unprovoked-and-unjustified-attack-on-ukraine/",
+    "summary": "Russia's invasion of Ukraine triggered a global geopolitical shock and safe-haven demand.",
+    "confidence": 0.75,
+    "manual_check_required": true,
+    "additional_sources": [
+      {
+        "source": "White House",
+        "url": "https://www.whitehouse.gov/briefing-room/speeches-remarks/2022/02/24/remarks-by-president-biden-on-russias-unprovoked-and-unjustified-attack-on-ukraine/",
+        "title": "Remarks by President Biden on Russia's attack on Ukraine"
+      }
+    ]
+  },
+  "asset": {
+    "asset_id": "gold",
+    "asset_name": "华安黄金ETF",
+    "asset_region": "China",
+    "asset_market": "A-share ETF",
+    "asset_code": "518880",
+    "exchange": "SH",
+    "data_source": "local_csv_or_akshare_or_eastmoney_or_manual_csv",
+    "proxy_reason": "用于观察全球黄金事件对A股黄金相关资产的影响",
+    "asset_proxy_reason": "用于观察全球黄金事件对A股黄金相关资产的影响"
+  },
+  "asset_impact": {
+    "asset_impact_id": "20220224_russia_launches_full_scale_invasion_of_ukraine_002_gold_01",
+    "parent_event_id": "20220224_russia_launches_full_scale_invasion_of_ukraine_002",
+    "asset_id": "gold",
+    "impact_summary": "Russia's invasion of Ukraine triggered a global geopolitical shock and safe-haven demand.",
+    "mapping_confidence": 0.55
+  },
+  "signal": {
+    "direction": "bullish",
+    "reasoning": "War/geopolitical escalation can raise safe-haven demand for gold.",
+    "confidence": 0.55
+  },
+  "price_data": {
+    "frequency": "daily",
+    "source": "local_raw_prices:ASHARE_GOLD_PROXY.csv",
+    "entry_rule": "first_china_trading_day_open_after_event",
+    "entry_date": "2022-02-25",
+    "entry_price": 3.8,
+    "price_check_required": false
+  },
+  "returns": {
+    "return_1d": -0.003421,
+    "return_3d": 0.009737,
+    "return_5d": 0.010789,
+    "return_10d": 0.036053,
+    "return_20d": 0.028158,
+    "return_60d": 0.030789,
+    "return_120d": -0.012368,
+    "max_return_120d": 0.068684,
+    "max_drawdown_120d": -0.113765
+  },
+  "audit": {
+    "news_verified": true,
+    "price_verified": true,
+    "source_count": 2,
+    "source_quality": "official_plus_financial_news",
+    "selection_criteria": [
+      "war_geopolitics",
+      "market_moving_official_statement"
+    ],
+    "merged_candidate_ids": [
+      "raw_gold_20220224_russia_ukraine"
+    ],
+    "notes": "Collected as a major geopolitical risk event for gold."
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "event_id": "20220831_semiconductor_us_restricts_nvidia_a100_and_h100_ai_chip_exports_to_china_044",
+  "observation_id": "20220831_us_restricts_nvidia_a100_and_h100_ai_chip_exports_to_china_044_semiconductor_01",
+  "event_instance_id": "20220831_us_restricts_nvidia_a100_and_h100_ai_chip_exports_to_china_044",
+  "parent_event_id": "20220831_us_restricts_nvidia_a100_and_h100_ai_chip_exports_to_china_044",
+  "asset_impact_id": "20220831_us_restricts_nvidia_a100_and_h100_ai_chip_exports_to_china_044_semiconductor_01",
+  "event_importance_score": 0.815,
+  "source_reliability_score": 0.75,
+  "trigger_date_confidence": 0.65,
+  "mapping_confidence": 0.55,
+  "production_ready": false,
+  "market_scope": "A-share",
+  "event_theme": "semiconductor_related_events",
+  "event_name": "US restricts Nvidia A100 and H100 AI-chip exports to China",
+  "first_trigger": {
+    "date": "2022-08-31",
+    "title": "Nvidia stock falls after US government restricts chip sales to China",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2022/08/31/nvidia-stock-falls-after-us-government-restricts-chip-sales-to-china.html",
+    "summary": "Nvidia disclosed a new license requirement affecting A100 and H100 exports to China and Russia.",
+    "confidence": 0.65,
+    "manual_check_required": true,
+    "additional_sources": [
+      {
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2022/08/31/nvidia-stock-falls-after-us-government-restricts-chip-sales-to-china.html",
+        "title": "Nvidia stock falls after US government restricts chip sales to China"
+      }
+    ]
+  },
+  "asset": {
+    "asset_id": "semiconductor",
+    "asset_name": "国联安半导体ETF",
+    "asset_region": "China",
+    "asset_market": "A-share ETF",
+    "asset_code": "512480",
+    "exchange": "SH",
+    "data_source": "local_csv_or_akshare_or_eastmoney_or_manual_csv",
+    "proxy_reason": "用于观察全球半导体事件对A股半导体板块的影响",
+    "asset_proxy_reason": "用于观察全球半导体事件对A股半导体板块的影响"
+  },
+  "asset_impact": {
+    "asset_impact_id": "20220831_us_restricts_nvidia_a100_and_h100_ai_chip_exports_to_china_044_semiconductor_01",
+    "parent_event_id": "20220831_us_restricts_nvidia_a100_and_h100_ai_chip_exports_to_china_044",
+    "asset_id": "semiconductor",
+    "impact_summary": "Nvidia disclosed a new license requirement affecting A100 and H100 exports to China and Russia.",
+    "mapping_confidence": 0.55
+  },
+  "signal": {
+    "direction": "bearish",
+    "reasoning": "AI-chip export restrictions can reduce China-related revenue and increase policy risk for semiconductor firms.",
+    "confidence": 0.55
+  },
+  "price_data": {
+    "frequency": "daily",
+    "source": "local_raw_prices:ASHARE_SEMICONDUCTOR_PROXY.csv",
+    "entry_rule": "first_china_trading_day_open_after_event",
+    "entry_date": "2022-09-01",
+    "entry_price": 0.931,
+    "price_check_required": false
+  },
+  "returns": {
+    "return_1d": -0.001074,
+    "return_3d": 0.001074,
+    "return_5d": 0.011815,
+    "return_10d": -0.027927,
+    "return_20d": -0.120301,
+    "return_60d": -0.066595,
+    "return_120d": -0.042965,
+    "max_return_120d": 0.025779,
+    "max_drawdown_120d": -0.215707
+  },
+  "audit": {
+    "news_verified": true,
+    "price_verified": true,
+    "source_count": 1,
+    "source_quality": "financial_news_plus_company_filing",
+    "selection_criteria": [
+      "export_controls",
+      "abnormal_price_movement",
+      "market_moving_financial_news"
+    ],
+    "merged_candidate_ids": [
+      "exp_semi_20220831_nvidia_a100_h100_restriction"
+    ],
+    "notes": "Expansion candidate; source should be checked against the original SEC filing before production use."
+  }
+}

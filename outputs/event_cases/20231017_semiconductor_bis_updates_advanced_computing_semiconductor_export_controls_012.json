@@ -1,0 +1,88 @@
+{
+  "event_id": "20231017_semiconductor_bis_updates_advanced_computing_semiconductor_export_controls_012",
+  "observation_id": "20231017_bis_updates_advanced_computing_semiconductor_export_controls_012_semiconductor_01",
+  "event_instance_id": "20231017_bis_updates_advanced_computing_semiconductor_export_controls_012",
+  "parent_event_id": "20231017_bis_updates_advanced_computing_semiconductor_export_controls_012",
+  "asset_impact_id": "20231017_bis_updates_advanced_computing_semiconductor_export_controls_012_semiconductor_01",
+  "event_importance_score": 0.91,
+  "source_reliability_score": 0.95,
+  "trigger_date_confidence": 0.7,
+  "mapping_confidence": 0.5,
+  "production_ready": false,
+  "market_scope": "A-share",
+  "event_theme": "semiconductor_related_events",
+  "event_name": "BIS updates advanced-computing semiconductor export controls",
+  "first_trigger": {
+    "date": "2023-10-17",
+    "title": "Commerce strengthens restrictions on advanced computing semiconductors",
+    "source": "US Department of Commerce",
+    "url": "https://www.commerce.gov/news/press-releases/2023/10/commerce-strengthens-restrictions-advanced-computing-semiconductors",
+    "summary": "Commerce announced updates to advanced-computing semiconductor export restrictions.",
+    "confidence": 0.7,
+    "manual_check_required": true,
+    "additional_sources": [
+      {
+        "source": "US Department of Commerce",
+        "url": "https://www.commerce.gov/news/press-releases/2023/10/commerce-strengthens-restrictions-advanced-computing-semiconductors",
+        "title": "Commerce strengthens restrictions on advanced computing semiconductors"
+      }
+    ]
+  },
+  "asset": {
+    "asset_id": "semiconductor",
+    "asset_name": "国联安半导体ETF",
+    "asset_region": "China",
+    "asset_market": "A-share ETF",
+    "asset_code": "512480",
+    "exchange": "SH",
+    "data_source": "local_csv_or_akshare_or_eastmoney_or_manual_csv",
+    "proxy_reason": "用于观察全球半导体事件对A股半导体板块的影响",
+    "asset_proxy_reason": "用于观察全球半导体事件对A股半导体板块的影响"
+  },
+  "asset_impact": {
+    "asset_impact_id": "20231017_bis_updates_advanced_computing_semiconductor_export_controls_012_semiconductor_01",
+    "parent_event_id": "20231017_bis_updates_advanced_computing_semiconductor_export_controls_012",
+    "asset_id": "semiconductor",
+    "impact_summary": "Commerce announced updates to advanced-computing semiconductor export restrictions.",
+    "mapping_confidence": 0.5
+  },
+  "signal": {
+    "direction": "bearish",
+    "reasoning": "Tighter export restrictions can increase revenue and compliance risk for semiconductor firms.",
+    "confidence": 0.5
+  },
+  "price_data": {
+    "frequency": "daily",
+    "source": "local_raw_prices:ASHARE_SEMICONDUCTOR_PROXY.csv",
+    "entry_rule": "first_china_trading_day_open_after_event",
+    "entry_date": "2023-10-18",
+    "entry_price": 0.822,
+    "price_check_required": false
+  },
+  "returns": {
+    "return_1d": 0.0,
+    "return_3d": -0.045012,
+    "return_5d": -0.020681,
+    "return_10d": 0.032847,
+    "return_20d": 0.068127,
+    "return_60d": -0.115572,
+    "return_120d": -0.206813,
+    "max_return_120d": 0.072993,
+    "max_drawdown_120d": -0.344671
+  },
+  "audit": {
+    "news_verified": true,
+    "price_verified": true,
+    "source_count": 2,
+    "source_quality": "official_plus_financial_news",
+    "selection_criteria": [
+      "export_controls",
+      "major_company_industry_policy",
+      "market_moving_official_statement"
+    ],
+    "merged_candidate_ids": [
+      "raw_semi_20231017_bis_export_controls_update"
+    ],
+    "notes": "Collected as an export-control update."
+  }
+}
